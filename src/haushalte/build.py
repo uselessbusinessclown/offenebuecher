@@ -131,9 +131,20 @@ def _authorities() -> pd.DataFrame:
     return combined.drop_duplicates("authority_id")
 
 
+def _read_budget() -> pd.DataFrame:
+    frames = [
+        _read_many("*.budget_lines.parquet", BUDGET_COLUMNS),
+        _read_many("*.pdf_lines.parquet", BUDGET_COLUMNS),
+    ]
+    frames = [frame for frame in frames if not frame.empty]
+    if not frames:
+        return pd.DataFrame(columns=BUDGET_COLUMNS)
+    return pd.concat(frames, ignore_index=True)
+
+
 def build() -> dict[str, int]:
     ensure_dirs()
-    budget = _read_many("*.budget_lines.parquet", BUDGET_COLUMNS)
+    budget = _read_budget()
     if not budget.empty:
         missing_io = budget["io"].fillna("").astype(str).str.strip().eq("")
         budget.loc[missing_io, "io"] = budget.loc[missing_io, "titel"].map(io_from_titel)

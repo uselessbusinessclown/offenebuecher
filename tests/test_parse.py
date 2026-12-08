@@ -153,6 +153,20 @@ def test_matrix_billion_euro_and_section(tmp_path: Path) -> None:
     assert by_name[("Beiträge für abhängig Beschäftigte", 2024)]["io"] == "E"
 
 
+def test_pdf_lines_require_titel_name_and_amount() -> None:
+    from haushalte.pdf_collect import usable_lines
+
+    kept, rejected = usable_lines(
+        [
+            {"titel": "421 01", "titel_name": "Bezuege", "amount_eur": 260000, "amount_scale": "tausend", "confidence": "medium"},
+            {"titel": "", "titel_name": "Summe", "amount_eur": 1, "amount_scale": "euro", "confidence": "low"},
+        ]
+    )
+    assert rejected == 1
+    assert kept[0]["titel"] == "42101"
+    assert kept[0]["extraction"] == "pdf"
+
+
 def test_title_group_sets_direction() -> None:
     from haushalte.rows import io_from_titel
 
