@@ -1,0 +1,12 @@
+url: https://www.service.bund.de/SharedDocs/CSV/Anschriftenverzeichnis-CSV.csv
+jurisdiction: bund-behoerden
+year: 2026
+stage: verzeichnis
+parser: authorities_address
+license: Datenlizenz Deutschland – Namensnennung, bereitgestellt über GovData und
+  service.bund.de.
+sha256: 0924ba7ff7b9b2db8bbfa466829bd4ecb6a1f81c2f55f44f919f31ed2344dfb2
+scale: null
+columns: {}
+amounts: {}
+retrieved_at: '2026-12-08T21:51:13.162770+00:00'

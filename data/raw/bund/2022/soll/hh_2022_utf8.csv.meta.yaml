@@ -1,0 +1,11 @@
+url: https://www.bundeshaushalt.de/static/daten/2022/soll/hh_2022_utf8.csv
+jurisdiction: bund
+year: 2022
+stage: soll
+parser: bund_csv
+license: Amtliches Werk (§ 5 UrhG). Verbindlich ist das Dokument auf bundeshaushalt.de.
+sha256: b9f575de4f4e79d72a1375af3da6c4107544355d033314e90950ee1d59b5d84b
+scale: tausend
+columns: {}
+amounts: {}
+retrieved_at: '2026-12-08T21:54:04.493588+00:00'

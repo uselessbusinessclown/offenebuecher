@@ -1,0 +1,22 @@
+url: https://opendata.hessen.de/dataset/2ff02078-380a-4f0e-b731-85721d542822/resource/06d734a1-b20e-4aaa-9d2b-c6c22beb400b/download/gesamtband-haushalt-2026-maschinell-auslesbar.csv
+jurisdiction: he
+year: 2026
+stage: soll
+parser: tabular
+license: Creative Commons Namensnennung (CC-BY). Open Data Hessen, Hessisches Ministerium
+  der Finanzen.
+sha256: 45fd3386b6851b1ce13a9395d522e0b177d3b91ba200e47c85d29245c17ed246
+scale: euro
+columns:
+  einzelplan: EP
+  einzelplan_name: EP_Text
+  kapitel: Kapitel
+  kapitel_name: Kapitel_Text
+  titelgruppe: Produkt
+  titelgruppe_name: Produkt_Text
+  titel: Grp.
+  titel_name: Grp._Text
+  funktion: Funktionskennziffer
+amounts:
+  2026: Ansatz 2026
+retrieved_at: '2026-12-08T22:08:07.440126+00:00'

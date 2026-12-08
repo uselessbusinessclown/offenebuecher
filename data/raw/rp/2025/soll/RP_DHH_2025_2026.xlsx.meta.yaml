@@ -1,0 +1,22 @@
+url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushalt_2025_2026/RP_DHH_2025_2026.xlsx
+jurisdiction: rp
+year: 2025
+stage: soll
+parser: tabular
+license: Creative Commons CC Zero License (cc-zero)
+sha256: 8813a4cdf9ece452be274cb04a8e4f080fb51b8dfeb225dc15e2d066ab85711a
+scale: euro
+columns:
+  einzelplan: EP
+  einzelplan_name: 1
+  kapitel: Kapitel
+  kapitel_name: 3
+  titelgruppe: TGr./MGr.
+  titelgruppe_name: 6
+  titel: Titel
+  funktion: FZ
+  titel_name: Zweckbestimmung
+amounts:
+  2025: Ansatz 2025 in EUR
+  2026: Ansatz 2026 in EUR
+retrieved_at: '2026-12-08T22:22:42.829578+00:00'

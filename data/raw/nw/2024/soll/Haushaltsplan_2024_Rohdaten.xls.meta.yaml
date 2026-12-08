@@ -1,0 +1,18 @@
+url: https://www.haushalt.fm.nrw.de/daten/hh2024.ges/daten/pdf/2024/Haushaltsplan_2024_Rohdaten.xls
+jurisdiction: nw
+year: 2024
+stage: soll
+parser: tabular
+license: Amtliches Werk, lizenzfrei nach § 5 Abs. 1 UrhG
+sha256: 8ba47fc1b6efeb6e4e058a8a7e570cbf446780baf3e52d31ad1087cae7233ce0
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  kapitel: Kapitel
+  titel: Gruppe
+  titelgruppe: Zählnummer
+  funktion: Funktion
+  titel_name: Zweckbestimmung
+amounts:
+  2024: Ansatz 2024 in Euro
+retrieved_at: '2026-12-08T22:22:41.344753+00:00'

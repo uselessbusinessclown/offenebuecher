@@ -1,0 +1,21 @@
+url: https://mdf.brandenburg.de/sixcms/media.php/9/MaschinenlesbarerHaushalt_2er%20NHH2024_b.xlsx
+jurisdiction: bb
+year: 2024
+stage: nachtrag
+parser: tabular
+license: Amtliches Werk des Landes Brandenburg, Ministerium der Finanzen und für Europa
+sha256: 7087a62c96efc990927edc025cb07c3b1d07083334fc37697e3bbd6bbec7eb3a
+scale: euro
+columns:
+  einzelplan: EP
+  einzelplan_name: Bezeichnung
+  kapitel: Kapitel
+  kapitel_name: Bezeichnung.1
+  titelgruppe: TGr./MGr.
+  titelgruppe_name: Bezeichnung.2
+  titel: Titel
+  titel_name: Zweckbestimmung
+  funktion: FZ
+amounts:
+  '2024': Ansatz 2024 in EUR
+retrieved_at: '2026-12-08T22:14:53.013168+00:00'

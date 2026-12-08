@@ -1,0 +1,22 @@
+url: https://mdf.brandenburg.de/sixcms/media.php/9/MaschinenlesbarerHaushalt%202027%202028.xlsx
+jurisdiction: bb
+year: 2027
+stage: entwurf
+parser: tabular
+license: Amtliches Werk des Landes Brandenburg, Ministerium der Finanzen und für Europa
+sha256: 223622975bad514eb9b99b3c6a5124fb0161ee550e8c030c67592485085c7378
+scale: euro
+columns:
+  einzelplan: EP
+  einzelplan_name: Bezeichnung
+  kapitel: Kapitel
+  kapitel_name: Bezeichnung.1
+  titelgruppe: TGr./MGr.
+  titelgruppe_name: Bezeichnung.2
+  titel: Titel
+  titel_name: Zweckbestimmung
+  funktion: FZ
+amounts:
+  '2027': Ansatz 2027 in EUR
+  '2028': Ansatz 2028 in EUR
+retrieved_at: '2026-12-08T22:14:53.015297+00:00'

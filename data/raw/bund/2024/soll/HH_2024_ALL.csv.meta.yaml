@@ -1,0 +1,11 @@
+url: https://www.bundeshaushalt.de/static/daten/2024/soll/HH_2024_ALL.csv
+jurisdiction: bund
+year: 2024
+stage: soll
+parser: bund_csv
+license: Amtliches Werk (§ 5 UrhG). Verbindlich ist das Dokument auf bundeshaushalt.de.
+sha256: 40a31380bac5160e93359ebee2e1ea944b71cf4a29dbf072b0e86a9f1b0b7334
+scale: tausend
+columns: {}
+amounts: {}
+retrieved_at: '2026-12-08T21:54:04.497869+00:00'

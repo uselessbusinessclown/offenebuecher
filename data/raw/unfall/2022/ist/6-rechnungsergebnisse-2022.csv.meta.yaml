@@ -1,0 +1,17 @@
+url: https://www.bmas.de/SharedDocs/Downloads/DE/Soziales/Unfallversicherung/6-rechnungsergebnisse-2022.csv?__blob=publicationFile&v=2
+jurisdiction: unfall
+year: 2022
+stage: ist
+parser: tabular
+license: Amtliches Werk oder die am Datensatz genannte Offenlizenz.
+sha256: e4c8e1cc38f8695a722ae8d1ae70e2b55b0ace1268faa4b31294494c3ee15320
+scale: null
+columns:
+  kapitel: 0
+  kapitel_name: 0
+  titelgruppe: 1
+  titelgruppe_name: 1
+  titel_name: 2
+amounts:
+  2022: 3
+retrieved_at: '2026-12-08T22:13:30.728581+00:00'

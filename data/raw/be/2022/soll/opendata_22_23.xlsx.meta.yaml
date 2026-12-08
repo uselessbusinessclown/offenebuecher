@@ -1,0 +1,22 @@
+url: https://www.berlin.de/sen/finanzen/service/daten/220707_opendata_22_23.xlsx
+jurisdiction: be
+year: 2022
+stage: soll
+parser: tabular
+license: Creative Commons Attribution (CC BY), Senatsverwaltung für Finanzen Berlin
+sha256: 7aef5d37a6e7b6e7e5b1816ed0544b1dea06f4de4cbce27f35fe553a9fdd944d
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  einzelplan_name: Einzelplanbezeichnung
+  kapitel: Kapitel
+  kapitel_name: Kapitelbezeichnung
+  titel: Titel
+  titel_name: Titelbezeichnung
+  funktion: Funktion
+  io: Titelart
+amounts: {}
+year_column: Jahr
+amount_column: Betrag
+sheet: null
+retrieved_at: '2026-12-08T22:27:36.466623+00:00'

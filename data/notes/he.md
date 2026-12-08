@@ -1,0 +1,3 @@
+Open Data Hessen und GovData haben einen maschinenlesbaren Haushaltsplan nur für 2026 (CC-BY, Hessisches Ministerium der Finanzen). Die CSV ist der Gesamtband auf Produkt- und Gruppenebene. Die Spalte Ansatz 2026 nennt die Einheit nicht. Der zugehörige Gesamtband schreibt „Erfolgsplan in Euro“ und „in Euro Ansatz 2026“. Ohne diese Einheit würde der Median von 209.200 als Tausend gelesen. Deshalb ist scale euro gesetzt.
+
+2020 bis 2025 und die Nachträge 2020 (zwei), 2024 und 2025 gibt es nur als PDF. Ein Probe-Einzelplan enthält keine kameralen Titelzeilen, die der PDF-Parser übernimmt. Ein Plan 2027 ist auf der Seite der Haushaltspläne nicht veröffentlicht.

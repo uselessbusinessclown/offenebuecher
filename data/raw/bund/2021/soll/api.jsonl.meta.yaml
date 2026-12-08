@@ -1,0 +1,6 @@
+url: https://www.bundeshaushalt.de/internalapi/budgetData?year=2021&quota=target&unit=single
+jurisdiction: bund
+year: 2021
+stage: soll
+parser: bund_api
+license: Amtliches Werk (§ 5 UrhG). Verbindlich ist das Dokument auf bundeshaushalt.de.

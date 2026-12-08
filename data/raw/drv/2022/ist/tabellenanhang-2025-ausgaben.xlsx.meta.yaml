@@ -1,0 +1,25 @@
+url: https://www.bmas.de/SharedDocs/Downloads/DE/Rente/tabellenanhang-rentenversicherungsbericht-2025.xlsx?__blob=publicationFile&v=1
+jurisdiction: drv
+year: 2022
+stage: ist
+parser: matrix
+license: Amtliches Werk oder die am Datensatz genannte Offenlizenz.
+sha256: b97e0494a70c791fd0a1ad4c987d8b3b3470b5e5a7f222377e0c7d1b007ea82d
+scale: million
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix:
+  sheet: A5.2 Ausgaben
+  groups:
+  - entity: Allgemeine Rentenversicherung
+    io: A
+    columns:
+      2022: 1
+  - entity: Knappschaftliche Rentenversicherung
+    io: A
+    columns:
+      2022: 4
+retrieved_at: '2026-12-08T22:42:32.814376+00:00'

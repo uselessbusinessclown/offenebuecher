@@ -1,0 +1,18 @@
+url: https://www.haushalt.fm.nrw.de/daten/hh2022.ges/daten/pdf/2022/Haushaltsplan_2022_Rohdaten.xls
+jurisdiction: nw
+year: 2022
+stage: soll
+parser: tabular
+license: Amtliches Werk, lizenzfrei nach § 5 Abs. 1 UrhG
+sha256: 7b08093490f032c7dd82c9999dbadd54f673efca9553c1409232a5d1b08920a5
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  kapitel: Kapitel
+  titel: Gruppe
+  titelgruppe: Zählnummer
+  funktion: Funktion
+  titel_name: Zweckbestimmung
+amounts:
+  2022: Ansatz 2022 in Euro
+retrieved_at: '2026-12-08T22:22:40.791667+00:00'

@@ -1,0 +1,22 @@
+url: https://mdf.brandenburg.de/sixcms/media.php/9/MaschinenlesbarerHaushalt%202023-24.xlsx
+jurisdiction: bb
+year: 2023
+stage: soll
+parser: tabular
+license: Amtliches Werk des Landes Brandenburg, Ministerium der Finanzen und für Europa
+sha256: 8382b4589940741063348992fd6a02319480705773dc22430e1f087928a35b72
+scale: euro
+columns:
+  einzelplan: EP
+  einzelplan_name: Bezeichnung
+  kapitel: Kapitel
+  kapitel_name: Bezeichnung.1
+  titelgruppe: TGr./MGr.
+  titelgruppe_name: Bezeichnung.2
+  titel: Titel
+  titel_name: Zweckbestimmung
+  funktion: FZ
+amounts:
+  '2023': Ansatz 2023 in EUR
+  '2024': Ansatz 2024 in EUR
+retrieved_at: '2026-12-08T22:14:53.010963+00:00'

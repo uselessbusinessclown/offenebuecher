@@ -1,0 +1,21 @@
+url: https://mdf.brandenburg.de/sixcms/media.php/9/Maschinenlesbarer%20Haushalt_NHH%202020.xlsx
+jurisdiction: bb
+year: 2020
+stage: nachtrag
+parser: tabular
+license: Amtliches Werk des Landes Brandenburg, Ministerium der Finanzen und für Europa
+sha256: 9810664beca146b181a84da01f83304572590c3ad17a5b7b8b107fbd3954c95f
+scale: euro
+columns:
+  einzelplan: EP
+  einzelplan_name: Bezeichnung
+  kapitel: Kapitel
+  kapitel_name: Bezeichnung.1
+  titelgruppe: TGr./MGr.
+  titelgruppe_name: Bezeichnung.2
+  titel: Titel
+  titel_name: Zweckbestimmung
+  funktion: FZ
+amounts:
+  '2020': Ansatz 2020 in EUR
+retrieved_at: '2026-12-08T22:14:53.006191+00:00'

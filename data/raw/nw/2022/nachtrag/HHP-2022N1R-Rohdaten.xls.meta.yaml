@@ -1,0 +1,18 @@
+url: https://www.haushalt.fm.nrw.de/daten/hh2022_1.ges/daten/pdf/2022/HHP-2022N1R-Rohdaten.xls
+jurisdiction: nw
+year: 2022
+stage: nachtrag
+parser: tabular
+license: Amtliches Werk, lizenzfrei nach § 5 Abs. 1 UrhG
+sha256: 11602bcb6e63fb6fd9612accf6cf826d01a4d83c621b9dc18307720f64ea87d6
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  kapitel: Kapitel
+  titel: Gruppe
+  titelgruppe: Zählnummer
+  funktion: Funktion
+  titel_name: Zweckbestimmung
+amounts:
+  2022: Ansatz 2022 in Euro
+retrieved_at: '2026-12-08T22:22:40.900926+00:00'

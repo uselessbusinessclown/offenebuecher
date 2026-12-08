@@ -1,0 +1,134 @@
+id: hb
+name: Landeshaushalt Bremen
+license: Creative Commons Namensnennung (CC BY 3.0). Transparenzportal Bremen, Der Senator für Finanzen.
+parser: tabular
+documents: []
+gaps:
+  - year: 2020
+    stage: soll
+    reason: Kamerale Haushaltsdaten Land Bremen als CSV im Transparenzportal (GovData). Der Download liefert HTTP 403, HTML wird nicht gespeichert. Stadtgemeinde liegt in einer zweiten CSV. Bremerhaven führt einen eigenen Haushalt und ist nicht enthalten.
+    url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2020.csv
+  - year: 2020
+    stage: soll
+    reason: Kamerale Haushaltsdaten Stadtgemeinde Bremen als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2020.csv
+  - year: 2020
+    stage: ist
+    reason: IST-Daten Land Bremen 2020 als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2020_Land_Bremen.csv
+  - year: 2020
+    stage: ist
+    reason: IST-Daten Stadtgemeinde Bremen 2020 als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2020_Stadtgemeinde_Bremen.csv
+  - year: 2021
+    stage: soll
+    reason: Kamerale Haushaltsdaten Land Bremen 2021 als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2021.csv
+  - year: 2021
+    stage: soll
+    reason: Kamerale Haushaltsdaten Stadtgemeinde Bremen 2021 als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2021.csv
+  - year: 2021
+    stage: ist
+    reason: IST-Daten Land Bremen 2021 als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2021_Land_Bremen.csv
+  - year: 2021
+    stage: ist
+    reason: IST-Daten Stadtgemeinde Bremen 2021 als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2021_Stadtgemeinde_Bremen.csv
+  - year: 2022
+    stage: soll
+    reason: Doppelhaushalt 2022/2023 Land Bremen als eine CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2022und2023.csv
+  - year: 2023
+    stage: soll
+    reason: Doppelhaushalt 2022/2023 Land Bremen als eine CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2022und2023.csv
+  - year: 2022
+    stage: soll
+    reason: Doppelhaushalt 2022/2023 Stadtgemeinde Bremen als eine CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2022und2023.csv
+  - year: 2023
+    stage: soll
+    reason: Doppelhaushalt 2022/2023 Stadtgemeinde Bremen als eine CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2022und2023.csv
+  - year: 2022
+    stage: ist
+    reason: IST-Daten Land Bremen 2022 als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2022_Land_Bremen.csv
+  - year: 2022
+    stage: ist
+    reason: IST-Daten Stadtgemeinde Bremen 2022 als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2022_Stadtgemeinde_Bremen.csv
+  - year: 2023
+    stage: ist
+    reason: IST-Daten Land Bremen 2023 als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2023_Land_Bremen.csv
+  - year: 2023
+    stage: ist
+    reason: IST-Daten Stadtgemeinde Bremen 2023 als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2023_Stadtgemeinde_Bremen.csv
+  - year: 2024
+    stage: soll
+    reason: Beschlossene kamerale Haushaltsdaten Land Bremen 2024 als CSV bei finanzen.bremen.de. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2024.csv
+  - year: 2024
+    stage: soll
+    reason: Beschlossene kamerale Haushaltsdaten Stadtgemeinde Bremen 2024 als CSV. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2024.csv
+  - year: 2024
+    stage: entwurf
+    reason: Entwurf Doppelhaushalt 2024/2025 Land Bremen als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2024_und_2025.csv
+  - year: 2025
+    stage: entwurf
+    reason: Entwurf Doppelhaushalt 2024/2025 Land Bremen als eine CSV. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2024_und_2025.csv
+  - year: 2024
+    stage: entwurf
+    reason: Entwurf Doppelhaushalt 2024/2025 Stadtgemeinde Bremen als CSV. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2024_und_2025.csv
+  - year: 2025
+    stage: entwurf
+    reason: Entwurf Doppelhaushalt 2024/2025 Stadtgemeinde Bremen als eine CSV. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2024_und_2025.csv
+  - year: 2024
+    stage: ist
+    reason: IST-Daten Land Bremen 2024 als CSV bei finanzen.bremen.de. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2024_Land_Bremen.csv
+  - year: 2024
+    stage: ist
+    reason: IST-Daten Stadtgemeinde Bremen 2024 als CSV. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2024_Stadtgemeinde_Bremen.csv
+  - year: 2025
+    stage: soll
+    reason: Beschlossene kamerale Haushaltsdaten Land Bremen 2025 als CSV bei finanzen.bremen.de. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2025.csv
+  - year: 2025
+    stage: soll
+    reason: Beschlossene kamerale Haushaltsdaten Stadtgemeinde Bremen 2025 als CSV. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2025.csv
+  - year: 2025
+    stage: ist
+    reason: IST-Daten Land Bremen 2025 als CSV bei finanzen.bremen.de. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2025_Land_Bremen.csv
+  - year: 2025
+    stage: ist
+    reason: IST-Daten Stadtgemeinde Bremen 2025 als CSV. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2025_Stadtgemeinde_Bremen.csv
+  - year: 2026
+    stage: soll
+    reason: Doppelhaushalt 2026/2027 Land Bremen als eine CSV bei finanzen.bremen.de. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2026_und_2027.csv
+  - year: 2027
+    stage: soll
+    reason: Doppelhaushalt 2026/2027 Land Bremen als eine CSV bei finanzen.bremen.de. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2026_und_2027.csv
+  - year: 2026
+    stage: soll
+    reason: Doppelhaushalt 2026/2027 Stadtgemeinde Bremen als eine CSV. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2026_und_2027.csv
+  - year: 2027
+    stage: soll
+    reason: Doppelhaushalt 2026/2027 Stadtgemeinde Bremen als eine CSV. Der Download liefert HTTP 403, HTML wird nicht gespeichert.
+    url: https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2026_und_2027.csv

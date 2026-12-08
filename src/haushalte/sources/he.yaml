@@ -1,0 +1,64 @@
+id: he
+name: Landeshaushalt Hessen
+license: Creative Commons Namensnennung (CC-BY). Open Data Hessen, Hessisches Ministerium der Finanzen.
+parser: tabular
+documents:
+  - url: https://opendata.hessen.de/dataset/2ff02078-380a-4f0e-b731-85721d542822/resource/06d734a1-b20e-4aaa-9d2b-c6c22beb400b/download/gesamtband-haushalt-2026-maschinell-auslesbar.csv
+    year: 2026
+    stage: soll
+    parser: tabular
+    filename: gesamtband-haushalt-2026-maschinell-auslesbar.csv
+    scale: euro
+    columns:
+      einzelplan: EP
+      einzelplan_name: EP_Text
+      kapitel: Kapitel
+      kapitel_name: Kapitel_Text
+      titelgruppe: Produkt
+      titelgruppe_name: Produkt_Text
+      titel: Grp.
+      titel_name: Grp._Text
+      funktion: Funktionskennziffer
+    amounts:
+      2026: Ansatz 2026
+gaps:
+  - year: 2020
+    stage: soll
+    reason: Auf GovData und Open Data Hessen gibt es keinen Haushaltsplan-CSV vor 2026. Veröffentlicht ist der Gesamtband als PDF (doppischer Produktplan). Der PDF-Parser erkennt darin keine Titelzeilen.
+    url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2021-07/gesamtband_haushalt_2020.pdf
+  - year: 2020
+    stage: nachtrag
+    reason: Nachtragshaushalt 2020 nur als PDF, ohne CSV/XLSX. Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2021-07/nachtrag_2020_enddruck.pdf
+  - year: 2020
+    stage: nachtrag
+    reason: Zweiter Nachtragshaushalt 2020 nur als PDF, ohne CSV/XLSX. Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2021-07/nachtragshaushalt_ii_2020.pdf
+  - year: 2021
+    stage: soll
+    reason: Kein Haushaltsplan-CSV auf GovData oder Open Data Hessen. Veröffentlicht ist der Gesamtband als PDF. Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2021-08/gesamtband_haushalt_2021.pdf
+  - year: 2022
+    stage: soll
+    reason: Kein Haushaltsplan-CSV auf GovData oder Open Data Hessen. Veröffentlicht ist der Gesamtband als PDF. Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2022-03/gesamtband_haushalt_2022.pdf
+  - year: 2023
+    stage: soll
+    reason: Doppelhaushalt 2023/2024 nur als ein Gesamtband-PDF, ohne CSV/XLSX. Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2023-02/gesamtband_enddruck.pdf
+  - year: 2024
+    stage: soll
+    reason: Doppelhaushalt 2023/2024 nur als ein Gesamtband-PDF, ohne CSV/XLSX. Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2023-02/gesamtband_enddruck.pdf
+  - year: 2024
+    stage: nachtrag
+    reason: Nachtragshaushalt 2024 nur als PDF, ohne CSV/XLSX. Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2024-07/nachtragshaushalt_2024_gesamtband.pdf
+  - year: 2025
+    stage: soll
+    reason: Kein Haushaltsplan-CSV auf GovData oder Open Data Hessen. Veröffentlicht ist der Gesamtband als PDF. Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2025-05/gesamtband_haushalt_2025.pdf
+  - year: 2025
+    stage: nachtrag
+    reason: Nachtragshaushalt 2025 nur als PDF, ohne CSV/XLSX. Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2025-12/nachtragshaushalt_2025_gesamtband.pdf

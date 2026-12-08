@@ -1,0 +1,22 @@
+url: https://www.berlin.de/sen/finanzen/service/daten/doppelhaushalt_22_23_nachtrag.csv
+jurisdiction: be
+year: 2022
+stage: nachtrag
+parser: tabular
+license: Creative Commons Attribution (CC BY), Senatsverwaltung für Finanzen Berlin
+sha256: ba038467364b2836f4c46b420d6c1e9b5270b8ff4ea27093dfd2821bd4656b27
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  einzelplan_name: Einzelplanbezeichnung
+  kapitel: Kapitel
+  kapitel_name: Kapitelbezeichnung
+  titel: Titel
+  titel_name: Titelbezeichnung
+  funktion: Funktion
+  io: Titelart
+amounts: {}
+year_column: Jahr
+amount_column: Betrag
+sheet: null
+retrieved_at: '2026-12-08T22:27:37.748793+00:00'

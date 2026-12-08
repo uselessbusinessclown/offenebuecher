@@ -1,0 +1,34 @@
+id: pflege
+name: Soziale Pflegeversicherung
+license: Amtliches Werk (§ 5 UrhG), Bundesministerium für Gesundheit
+parser: matrix
+documents:
+  - url: https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/Pflegeversicherung/Finanzentwicklung/03-Finanzentwicklung-der-sozialen-Pflegeversicherung__2025.xlsx
+    year: 2020
+    stage: ist
+    parser: matrix
+    filename: finanzentwicklung-2007-2021.xlsx
+    scale: milliarden
+    matrix:
+      sheet: "2007-2021"
+      year_row: 3
+      years: [2020, 2021]
+      entity: Soziale Pflegeversicherung
+  - url: https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/Pflegeversicherung/Finanzentwicklung/03-Finanzentwicklung-der-sozialen-Pflegeversicherung__2025.xlsx
+    year: 2022
+    stage: ist
+    parser: matrix
+    filename: finanzentwicklung-2022-2025.xlsx
+    scale: milliarden
+    matrix:
+      sheet: "2022-2025"
+      year_row: 3
+      entity: Soziale Pflegeversicherung
+gaps:
+  - year: 2026
+    stage: ist
+    reason: Die Finanzentwicklung auf der BMG-Seite reicht bis 2025 (Stand 20. Juli 2026). Ein Ergebnis 2026 ist nicht veröffentlicht.
+    url: https://www.bundesgesundheitsministerium.de/themen/pflege/pflegeversicherung-zahlen-und-fakten
+  - stage: ist
+    reason: Einzelne Pflegekassen werden nicht abgegriffen. Die gespeicherten Zeilen sind die zentrale BMG-Finanzentwicklung in Mrd. Euro, einschließlich der dort gedruckten Summen- und davon-Zeilen.
+    url: https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/Pflegeversicherung/Finanzentwicklung/03-Finanzentwicklung-der-sozialen-Pflegeversicherung__2025.xlsx

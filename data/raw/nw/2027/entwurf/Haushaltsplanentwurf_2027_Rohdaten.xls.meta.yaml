@@ -1,0 +1,18 @@
+url: https://www.haushalt.fm.nrw.de/daten/hh2027.ges/daten/pdf/2027/Haushaltsplanentwurf_2027_Rohdaten.xls
+jurisdiction: nw
+year: 2027
+stage: entwurf
+parser: tabular
+license: Amtliches Werk, lizenzfrei nach § 5 Abs. 1 UrhG
+sha256: 597374ac700e16923ec2c315c7fc9fa8e9b8d6ad4e530d9bbf07938eea7958a4
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  kapitel: Kapitel
+  titel: Gruppe
+  titelgruppe: Zählnummer
+  funktion: Funktion
+  titel_name: Zweckbestimmung
+amounts:
+  2027: Ansatz 2027 in Euro
+retrieved_at: '2026-12-08T22:22:41.893769+00:00'

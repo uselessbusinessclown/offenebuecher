@@ -1,0 +1,73 @@
+id: unfall
+name: Gesetzliche Unfallversicherung
+license: Amtliches Werk oder die am Datensatz genannte Offenlizenz.
+parser: tabular
+documents:
+  - url: https://www.bmas.de/SharedDocs/Downloads/DE/Soziales/Unfallversicherung/6-rechnungsergebnisse.csv?__blob=publicationFile&v=2
+    year: 2021
+    stage: ist
+    parser: tabular
+    filename: 6-rechnungsergebnisse.csv
+    columns:
+      kapitel: 0
+      kapitel_name: 0
+      titelgruppe: 1
+      titelgruppe_name: 1
+      titel_name: 2
+    amounts:
+      2021: 3
+  - url: https://www.bmas.de/SharedDocs/Downloads/DE/Soziales/Unfallversicherung/6-rechnungsergebnisse-2022.csv?__blob=publicationFile&v=2
+    year: 2022
+    stage: ist
+    parser: tabular
+    filename: 6-rechnungsergebnisse-2022.csv
+    columns:
+      kapitel: 0
+      kapitel_name: 0
+      titelgruppe: 1
+      titelgruppe_name: 1
+      titel_name: 2
+    amounts:
+      2022: 3
+  - url: https://www.bmas.de/SharedDocs/Downloads/DE/Soziales/Unfallversicherung/6-rechnungsergebnisse-2023.csv?__blob=publicationFile&v=2
+    year: 2023
+    stage: ist
+    parser: tabular
+    filename: 6-rechnungsergebnisse-2023.csv
+    columns:
+      kapitel: 0
+      kapitel_name: 0
+      titelgruppe: 1
+      titelgruppe_name: 1
+      titel_name: 2
+    amounts:
+      2023: 3
+  - url: https://www.bmas.de/SharedDocs/Downloads/DE/Soziales/Unfallversicherung/6-rechnungsergebnisse-2024.csv?__blob=publicationFile&v=2
+    year: 2024
+    stage: ist
+    parser: tabular
+    filename: 6-rechnungsergebnisse-2024.csv
+    columns:
+      kapitel: 0
+      kapitel_name: 0
+      titelgruppe: 1
+      titelgruppe_name: 1
+      titel_name: 2
+    amounts:
+      2024: 3
+gaps:
+  - year: 2020
+    stage: ist
+    reason: Die BMAS-Übersicht der statistischen und finanziellen Berichte verlinkt die Berichtsjahre 2021 bis 2024. Die Seite für 2020 antwortet mit HTTP 404. Eine geratene CSV-Adresse liefert einen leeren Body.
+    url: https://www.bmas.de/DE/Service/Statistiken-Open-Data/Statistiken-der-gesetzlichen-Unfallversicherung/statistiken-der-gesetzlichen-unfallversicherung-art.html
+  - year: 2025
+    stage: ist
+    reason: Berichtsjahr 2025 ist auf der BMAS-Seite nicht verlinkt (HTTP 404). Veröffentlicht sind die zentralen Rechnungsergebnisse bis 2024.
+    url: https://www.bmas.de/DE/Service/Statistiken-Open-Data/Statistiken-der-gesetzlichen-Unfallversicherung/berichtsjahr-2025.html
+  - year: 2026
+    stage: ist
+    reason: Eine Jahres-CSV 2026 gibt es noch nicht. Die unterjährige BMAS-Übersicht (Haushaltsjahr 2026 bis Oktober, kumuliert, in 1.000 Euro) ist ein einseitiges PDF. Der PDF-Parser zieht daraus keine Titelzeilen.
+    url: https://www.bmas.de/SharedDocs/Downloads/DE/Soziale-Sicherung/einnahmen-und-ausgaben-der-gesetzlichen-unfallversicherung-guv.pdf?__blob=publicationFile&v=94
+  - stage: ist
+    reason: Einzelne Berufsgenossenschaften und Unfallkassen werden nicht von ihren eigenen Seiten abgegriffen. Die zentrale BMAS-Datei führt sie als weitere Spalten; übernommen ist nur die Summenspalte sämtliche Versicherungsträger.
+    url: https://www.bmas.de/DE/Service/Statistiken-Open-Data/Statistiken-der-gesetzlichen-Unfallversicherung/berichtsjahr-2024.html

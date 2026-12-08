@@ -1,0 +1,23 @@
+url: https://www.finanzen.sachsen.de/download/Sachsen_DHH_2021_2022neu.csv
+jurisdiction: sn
+year: 2021
+stage: soll
+parser: tabular
+license: Amtliches Werk des Landes
+sha256: 5290d8a75624a0183cd8f03586b77ad63ebbeda60bc26313af9152ac0d498b65
+scale: tausend
+columns:
+  einzelplan: 0
+  einzelplan_name: 1
+  kapitel: 2
+  kapitel_name: 3
+  io: 4
+  titelgruppe: 5
+  titelgruppe_name: 6
+  titel: 7
+  funktion: 8
+  titel_name: 10
+amounts:
+  2021: 11
+  2022: 12
+retrieved_at: '2026-12-08T22:24:02.284097+00:00'

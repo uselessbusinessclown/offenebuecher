@@ -1,0 +1,22 @@
+url: https://www.finanzen.sachsen.de/download/Ist_2022.csv
+jurisdiction: sn
+year: 2022
+stage: ist
+parser: tabular
+license: Amtliches Werk des Landes
+sha256: 9dcca477a67d934421aeb625e530b5c2ec542c4cefde599ded9365ad9ac739a4
+scale: tausend
+columns:
+  einzelplan: 0
+  einzelplan_name: 1
+  kapitel: 2
+  kapitel_name: 3
+  io: 4
+  titelgruppe: 5
+  titelgruppe_name: 6
+  titel: 7
+  funktion: 8
+  titel_name: 10
+amounts:
+  2022: 11
+retrieved_at: '2026-12-08T22:24:02.612960+00:00'

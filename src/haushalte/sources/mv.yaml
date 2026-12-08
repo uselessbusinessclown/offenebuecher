@@ -1,0 +1,54 @@
+id: mv
+name: Landeshaushalt Mecklenburg-Vorpommern
+license: Amtliches Werk des Landes. Finanzministerium Mecklenburg-Vorpommern.
+parser: tabular
+documents: []
+gaps:
+  - year: 2020
+    stage: soll
+    reason: Kein CSV/XLSX beim Finanzministerium oder auf GovData. Einzelpläne und Gesamtplan 2020/2021 sind PDF (Beträge in TEUR, Titel wie 421.01). Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://land-mv.de/sites/default/files/2026-10/Gesamtplan_200304.pdf
+  - year: 2021
+    stage: soll
+    reason: Kein CSV/XLSX. Doppelhaushalt 2020/2021 nur als PDF-Gesamtplan und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://land-mv.de/sites/default/files/2026-10/Gesamtplan_200304.pdf
+  - year: 2020
+    stage: nachtrag
+    reason: Nachtrag zum Haushaltsplan 2020/2021 nur als PDF, ohne Tabelle. Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://land-mv.de/sites/default/files/documents/Nachtrag%202020-2021_04062021.pdf
+  - year: 2021
+    stage: nachtrag
+    reason: Nachtrag zum Haushaltsplan 2020/2021 nur als PDF, ohne Tabelle. Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://land-mv.de/sites/default/files/documents/Nachtrag%202020-2021_04062021.pdf
+  - year: 2022
+    stage: soll
+    reason: Kein CSV/XLSX. Doppelhaushalt 2022/2023 nur als PDF-Gesamtband und Einzelpläne (Beträge in TEUR). Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://land-mv.de/sites/default/files/2026-10/IN_GB230215_Gesamtband.pdf
+  - year: 2023
+    stage: soll
+    reason: Kein CSV/XLSX. Doppelhaushalt 2022/2023 nur als PDF-Gesamtband und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://land-mv.de/sites/default/files/2026-10/IN_GB230215_Gesamtband.pdf
+  - year: 2023
+    stage: nachtrag
+    reason: Nachtrag zum Haushaltsplan 2023 nur als PDF-Gesamtplan, ohne Tabelle. Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://land-mv.de/sites/default/files/documents/IN_NT230215_Nachtrag_2023.pdf
+  - year: 2024
+    stage: soll
+    reason: Kein CSV/XLSX. Doppelhaushalt 2024/2025 nur als PDF-Gesamtband und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://land-mv.de/sites/default/files/2026-10/Gesamtband_IN15042024.pdf
+  - year: 2025
+    stage: soll
+    reason: Kein CSV/XLSX. Doppelhaushalt 2024/2025 nur als PDF-Gesamtband und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://land-mv.de/sites/default/files/2026-10/Gesamtband_IN15042024.pdf
+  - year: 2025
+    stage: nachtrag
+    reason: Nachtrag zum Haushaltsplan 2025 nur als PDF, ohne Tabelle. Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://land-mv.de/sites/default/files/documents/IN_NT250820_Nachtrag_2025.pdf
+  - year: 2026
+    stage: soll
+    reason: Kein CSV/XLSX. Doppelhaushalt 2026/2027 nur als PDF-Gesamtplan und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://land-mv.de/sites/default/files/2026-09/Haushaltsplan%202026%202027.pdf
+  - year: 2027
+    stage: soll
+    reason: Kein CSV/XLSX. Doppelhaushalt 2026/2027 nur als PDF-Gesamtplan und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen.
+    url: https://land-mv.de/sites/default/files/2026-09/Haushaltsplan%202026%202027.pdf

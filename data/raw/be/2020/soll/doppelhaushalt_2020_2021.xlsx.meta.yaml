@@ -1,0 +1,24 @@
+url: https://berlin.de/sen/finanzen/dokumentendownload/haushalt/doppelhaushalt_2020_2021.xlsx
+jurisdiction: be
+year: 2020
+stage: soll
+parser: tabular
+license: Creative Commons Attribution (CC BY), Senatsverwaltung für Finanzen Berlin
+sha256: 4ad3e0258adbcc5ed89cd53f3bd505ea6fca414f480b06f8cad839ade61a86fe
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  einzelplan_name: Einzelplanbezeichnung
+  kapitel: Kapitel
+  kapitel_name: Kapitelbezeichnung
+  titel: Titel
+  titel_name: Titelbezeichnung
+  funktion: Funktion
+  io: Titelart
+amounts:
+  '2020': Ansatz 2020 in €
+  '2021': Ansatz 2021 in €
+year_column: null
+amount_column: null
+sheet: null
+retrieved_at: '2026-12-08T22:27:28.719489+00:00'

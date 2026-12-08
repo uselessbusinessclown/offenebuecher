@@ -1,0 +1,18 @@
+url: https://www.haushalt.fm.nrw.de/daten/hh2025.ges/daten/pdf/2025/Haushaltsplan_2025_Rohdaten.xls
+jurisdiction: nw
+year: 2025
+stage: soll
+parser: tabular
+license: Amtliches Werk, lizenzfrei nach § 5 Abs. 1 UrhG
+sha256: f115e916d8f754304c89e27775c0fa40f48c110e9e78fc7949683e66ca9eedc4
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  kapitel: Kapitel
+  titel: Gruppe
+  titelgruppe: Zählnummer
+  funktion: Funktion
+  titel_name: Zweckbestimmung
+amounts:
+  2025: Ansatz 2025 in Euro
+retrieved_at: '2026-12-08T22:22:41.673884+00:00'

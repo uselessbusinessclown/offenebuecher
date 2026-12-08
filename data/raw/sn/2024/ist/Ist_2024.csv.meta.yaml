@@ -1,0 +1,22 @@
+url: https://www.finanzen.sachsen.de/download/Ist_2024.csv
+jurisdiction: sn
+year: 2024
+stage: ist
+parser: tabular
+license: Amtliches Werk des Landes
+sha256: 140be47cf521dfa58c9011df71d5c96fd395cb8ad088db805e8bcb692aa86e3d
+scale: tausend
+columns:
+  einzelplan: 0
+  einzelplan_name: 1
+  kapitel: 2
+  kapitel_name: 3
+  io: 4
+  titelgruppe: 5
+  titelgruppe_name: 6
+  titel: 7
+  funktion: 8
+  titel_name: 10
+amounts:
+  2024: 11
+retrieved_at: '2026-12-08T22:24:03.130964+00:00'

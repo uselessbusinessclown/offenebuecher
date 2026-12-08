@@ -1,0 +1,23 @@
+url: https://www.berlin.de/sen/finanzen/dokumentendownload/haushalt/opendata_2020_1_nachtrag.xlsx
+jurisdiction: be
+year: 2020
+stage: nachtrag
+parser: tabular
+license: Creative Commons Attribution (CC BY), Senatsverwaltung für Finanzen Berlin
+sha256: cab424872995c7ae60e87d79a04cc35ea74e8d10077fd9e47a040700e5ca33f9
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  einzelplan_name: Einzelplanbezeichnung
+  kapitel: Kapitel
+  kapitel_name: Kapitelbezeichnung
+  titel: Titel
+  titel_name: Titelbezeichnung
+  funktion: Funktion
+  io: Titelart
+amounts:
+  '2020': Betrag
+year_column: null
+amount_column: null
+sheet: null
+retrieved_at: '2026-12-08T22:27:28.723592+00:00'

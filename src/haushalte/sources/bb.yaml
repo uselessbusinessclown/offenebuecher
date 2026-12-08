@@ -1,0 +1,116 @@
+id: bb
+name: Landeshaushalt Brandenburg
+license: Amtliches Werk des Landes Brandenburg, Ministerium der Finanzen und für Europa
+parser: tabular
+scale: euro
+columns:
+  einzelplan: EP
+  einzelplan_name: Bezeichnung
+  kapitel: Kapitel
+  kapitel_name: Bezeichnung.1
+  titelgruppe: TGr./MGr.
+  titelgruppe_name: Bezeichnung.2
+  titel: Titel
+  titel_name: Zweckbestimmung
+  funktion: FZ
+documents:
+  - url: https://mdf.brandenburg.de/sixcms/media.php/9/Maschinenlesbarer%20Haushalt_NHH%202020.xlsx
+    year: 2020
+    stage: nachtrag
+    parser: tabular
+    filename: MaschinenlesbarerHaushalt_NHH_2020.xlsx
+    scale: euro
+    amounts:
+      "2020": Ansatz 2020 in EUR
+  - url: https://mdf.brandenburg.de/sixcms/media.php/9/MaschinenlesbarerHaushalt_2021.xlsx
+    year: 2021
+    stage: soll
+    parser: tabular
+    filename: MaschinenlesbarerHaushalt_2021.xlsx
+    scale: euro
+    amounts:
+      "2021": Ansatz 2021 in EUR
+  - url: https://mdf.brandenburg.de/sixcms/media.php/9/00_MaschinenlesbarerHaushalt_NHH%202021.xlsx
+    year: 2021
+    stage: nachtrag
+    parser: tabular
+    filename: MaschinenlesbarerHaushalt_NHH_2021.xlsx
+    scale: euro
+    amounts:
+      "2021": Ansatz 2021 in EUR
+  - url: https://mdf.brandenburg.de/sixcms/media.php/9/MaschinenlesbarerHaushalt%202022.xlsx
+    year: 2022
+    stage: soll
+    parser: tabular
+    filename: MaschinenlesbarerHaushalt_2022.xlsx
+    scale: euro
+    amounts:
+      "2022": Ansatz 2022 in EUR
+  - url: https://mdf.brandenburg.de/sixcms/media.php/9/MaschinenlesbarerHaushalt%202023-24.xlsx
+    year: 2023
+    stage: soll
+    parser: tabular
+    filename: MaschinenlesbarerHaushalt_2023-24.xlsx
+    scale: euro
+    amounts:
+      "2023": Ansatz 2023 in EUR
+      "2024": Ansatz 2024 in EUR
+  - url: https://mdf.brandenburg.de/sixcms/media.php/9/MaschinenlesbarerHaushalt_NHH_2024_beschl.xlsx
+    year: 2024
+    stage: nachtrag
+    parser: tabular
+    filename: MaschinenlesbarerHaushalt_NHH_2024.xlsx
+    scale: euro
+    amounts:
+      "2024": Ansatz 2024 in EUR
+  - url: https://mdf.brandenburg.de/sixcms/media.php/9/MaschinenlesbarerHaushalt_2er%20NHH2024_b.xlsx
+    year: 2024
+    stage: nachtrag
+    parser: tabular
+    filename: MaschinenlesbarerHaushalt_2NHH_2024.xlsx
+    scale: euro
+    amounts:
+      "2024": Ansatz 2024 in EUR
+  - url: https://mdf.brandenburg.de/sixcms/media.php/9/MaschinenlesbarerHaushalt%202025-26.xlsx
+    year: 2025
+    stage: soll
+    parser: tabular
+    filename: MaschinenlesbarerHaushalt_2025-26.xlsx
+    scale: euro
+    amounts:
+      "2025": Ansatz 2025 in EUR
+      "2026": Ansatz 2026 in EUR
+  - url: https://mdf.brandenburg.de/sixcms/media.php/9/MaschinenlesbarerHaushalt%202027%202028.xlsx
+    year: 2027
+    stage: entwurf
+    parser: tabular
+    filename: MaschinenlesbarerHaushalt_2027-2028.xlsx
+    scale: euro
+    amounts:
+      "2027": Ansatz 2027 in EUR
+      "2028": Ansatz 2028 in EUR
+gaps:
+  - year: 2020
+    stage: soll
+    reason: Der ursprüngliche Doppelhaushalt 2019/2020 ist nur als PDF-Einzelpläne veröffentlicht. Maschinenlesbar liegt der Nachtrag 2020 vor, nicht der Stammhaushalt. Eine Stichprobe eines PDF-Einzelplans liefert keine Titelzeilen (Titel und Betrag stehen in einer Zeile).
+    url: https://mdf.brandenburg.de/mdf/de/themen/haushalt-und-finanzen/landeshaushalt/landeshaushalte-haushaltsplaene-und-rechnungen/
+  - year: 2020
+    stage: ist
+    reason: Haushaltsrechnung 2020 nur als PDF, keine Tabelle. Der PDF-Parser liest diese Titelzeilen nicht.
+    url: https://mdf.brandenburg.de/sixcms/media.php/9/Haushaltsrechnung%202020.pdf
+  - year: 2021
+    stage: ist
+    reason: Haushaltsrechnung 2021 nur als PDF, keine Tabelle.
+    url: https://mdf.brandenburg.de/sixcms/media.php/9/Haushaltsrechnung%202021.pdf
+  - year: 2022
+    stage: ist
+    reason: Haushaltsrechnung 2022 nur als PDF, keine Tabelle.
+    url: https://mdf.brandenburg.de/sixcms/media.php/9/Haushaltsrechnung%202022.pdf
+  - year: 2023
+    stage: ist
+    reason: Haushaltsrechnung 2023 nur als PDF, keine Tabelle.
+    url: https://mdf.brandenburg.de/sixcms/media.php/9/Haushaltsrechnung%202023.pdf
+  - year: 2024
+    stage: ist
+    reason: Haushaltsrechnung 2024 nur als PDF, keine Tabelle.
+    url: https://mdf.brandenburg.de/sixcms/media.php/9/Haushaltsrechnung%202024.pdf

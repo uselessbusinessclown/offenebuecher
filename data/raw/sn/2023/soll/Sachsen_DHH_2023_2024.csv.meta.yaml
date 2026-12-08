@@ -1,0 +1,23 @@
+url: https://www.finanzen.sachsen.de/download/Sachsen_DHH_2023_2024.csv
+jurisdiction: sn
+year: 2023
+stage: soll
+parser: tabular
+license: Amtliches Werk des Landes
+sha256: 9d8e783934843275e078e2dd14bc4524497ec3bbfd5786730cc88b00a7a0f9a3
+scale: tausend
+columns:
+  einzelplan: 0
+  einzelplan_name: 1
+  kapitel: 2
+  kapitel_name: 3
+  io: 4
+  titelgruppe: 5
+  titelgruppe_name: 6
+  titel: 7
+  funktion: 8
+  titel_name: 10
+amounts:
+  2023: 11
+  2024: 12
+retrieved_at: '2026-12-08T22:24:02.787159+00:00'

@@ -1,0 +1,74 @@
+id: bw
+name: Landeshaushalt Baden-Württemberg
+license: Amtliches Werk des Landes Baden-Württemberg, Ministerium für Finanzen
+parser: tabular
+documents: []
+gaps:
+  - year: 2020
+    stage: soll
+    reason: Staatshaushaltsplan 2020/2021 nur als PDF-Einzelpläne. Open Data Baden-Württemberg führt unter diesem Titel den Gemeindehaushalt der Stadt Karlsruhe, nicht den Landeshaushalt. Stichprobe Einzelplan 11 (2025/2026) ergibt 0 Titelzeilen; Titel, Funktion und Beträge in Tsd. EUR stehen in einer Zeile.
+    url: https://fm.baden-wuerttemberg.de/de/landesfinanzen/landeshaushalt-archiv/haushaltsplaene-seit-2015/haushalt-2021/2021
+  - year: 2021
+    stage: soll
+    reason: Derselbe PDF-Doppelhaushalt 2020/2021, keine Tabelle.
+    url: https://fm.baden-wuerttemberg.de/de/landesfinanzen/landeshaushalt-archiv/haushaltsplaene-seit-2015/haushalt-2021/2021
+  - year: 2020
+    stage: nachtrag
+    reason: 1. und 2. Nachtrag 2020/2021 nur als PDF. Dateien N2020-21.pdf und 2N2020-21.pdf auf derselben Archivseite.
+    url: https://fm.baden-wuerttemberg.de/fileadmin/redaktion/m-fm/intern/Bilder/Haushalt_Finanzen_Steuern/Haushalt_2022/Haushaltsplan_20-21/N2020-21.pdf
+  - year: 2021
+    stage: nachtrag
+    reason: 1. und 2. Nachtrag 2020/2021 sowie 3. Nachtrag 2021 nur als PDF (N2020-21.pdf, 2N2020-21.pdf, 3N2020-21.pdf).
+    url: https://fm.baden-wuerttemberg.de/fileadmin/redaktion/m-fm/intern/Bilder/Haushalt_Finanzen_Steuern/Haushalt_2022/Haushaltsplan_20-21/3N2020-21.pdf
+  - year: 2022
+    stage: soll
+    reason: Staatshaushaltsplan 2022 nur als PDF-Einzelpläne. Auf der Seite ist kein Nachtrag verlinkt.
+    url: https://fm.baden-wuerttemberg.de/de/landesfinanzen/landeshaushalt-archiv/haushaltsplaene-seit-2015/haushalt-2022
+  - year: 2023
+    stage: soll
+    reason: Staatshaushaltsplan 2023/2024 nur als PDF-Einzelpläne. Auf der Seite ist kein Nachtrag verlinkt.
+    url: https://fm.baden-wuerttemberg.de/de/landesfinanzen/landeshaushalt-archiv/haushaltsplaene-seit-2015/haushalt-2023/2024
+  - year: 2024
+    stage: soll
+    reason: Derselbe PDF-Doppelhaushalt 2023/2024, keine Tabelle.
+    url: https://fm.baden-wuerttemberg.de/de/landesfinanzen/landeshaushalt-archiv/haushaltsplaene-seit-2015/haushalt-2023/2024
+  - year: 2025
+    stage: soll
+    reason: Staatshaushaltsplan 2025/2026 nur als PDF-Vorheft und PDF-Einzelpläne.
+    url: https://fm.baden-wuerttemberg.de/de/landesfinanzen/landeshaushalt-2025/2026/einzelplaene
+  - year: 2026
+    stage: soll
+    reason: Derselbe PDF-Doppelhaushalt 2025/2026, keine Tabelle.
+    url: https://fm.baden-wuerttemberg.de/de/landesfinanzen/landeshaushalt-2025/2026/einzelplaene
+  - year: 2025
+    stage: nachtrag
+    reason: Nachtragshaushalt 2025/2026 nur als PDF.
+    url: https://fm.baden-wuerttemberg.de/fileadmin/redaktion/m-fm/intern/Bilder/Haushalt_Finanzen_Steuern/Haushalt_25_26/Nachtrag_2025-26.pdf
+  - year: 2026
+    stage: nachtrag
+    reason: Dieselbe PDF des Nachtrags 2025/2026.
+    url: https://fm.baden-wuerttemberg.de/fileadmin/redaktion/m-fm/intern/Bilder/Haushalt_Finanzen_Steuern/Haushalt_25_26/Nachtrag_2025-26.pdf
+  - year: 2027
+    stage: entwurf
+    reason: Regierungsentwurf 2027 nur als PDF-Vorheft und PDF-Einzelpläne.
+    url: https://fm.baden-wuerttemberg.de/de/landesfinanzen/landeshaushalt-2027
+  - year: 2020
+    stage: ist
+    reason: Haushaltsrechnung 2020 nur als PDF.
+    url: https://fm.baden-wuerttemberg.de/fileadmin/redaktion/m-fm/intern/Dateien_Downloads/Haushalt_Finanzen/Haushaltsrechnungen/Haushaltsrechnung_2021/haushaltsrechnung_2020.pdf
+  - year: 2021
+    stage: ist
+    reason: Haushaltsrechnung 2021 nur als PDF.
+    url: https://fm.baden-wuerttemberg.de/fileadmin/redaktion/m-fm/intern/Dateien_Downloads/Haushalt_Finanzen/Haushaltsrechnungen/Haushaltsrechnung_2021/2021_Haushaltsrechnung_des_Landes_BW_gesamt.pdf
+  - year: 2022
+    stage: ist
+    reason: Haushaltsrechnung 2022 nur als PDF.
+    url: https://fm.baden-wuerttemberg.de/fileadmin/redaktion/m-fm/intern/Dateien_Downloads/Haushalt_Finanzen/Haushaltsrechnungen/Haushaltsrechnung-2022.pdf
+  - year: 2023
+    stage: ist
+    reason: Haushaltsrechnung 2023 nur als PDF.
+    url: https://fm.baden-wuerttemberg.de/fileadmin/redaktion/m-fm/intern/Dateien_Downloads/Haushalt_Finanzen/Haushaltsrechnungen/Haushaltsrechnung_2021/Haushaltsrechnung_2023.pdf
+  - year: 2024
+    stage: ist
+    reason: Haushaltsrechnung 2024 nur als PDF. Eine Rechnung 2025 ist auf der Archivseite nicht verlinkt.
+    url: https://fm.baden-wuerttemberg.de/fileadmin/redaktion/m-fm/intern/Dateien_Downloads/Haushalt_Finanzen/Haushaltsrechnungen/Haushaltsrechnung_2024.pdf

@@ -1,0 +1,6 @@
+url: https://www.bundeshaushalt.de/static/daten/2024/soll/epl60.pdf
+jurisdiction: bund
+year: 2024
+stage: soll
+parser: pdf_text
+license: Amtliches Werk (§ 5 UrhG). Verbindlich ist das Dokument auf bundeshaushalt.de.

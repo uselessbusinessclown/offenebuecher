@@ -1,0 +1,144 @@
+id: sh
+name: Landeshaushalt Schleswig-Holstein
+license: Amtliches Werk, lizenzfrei nach §5 Abs. 1 UrhG
+parser: tabular
+scale: tausend
+documents:
+  - url: https://opendata.schleswig-holstein.de/data/fm/Haushalt_2020.csv
+    year: 2020
+    stage: soll
+    parser: tabular
+    filename: Haushalt_2020.csv
+    columns:
+      kapitel: 0
+      titel: 1
+      funktion: 2
+      titel_name: 3
+    amounts:
+      2020: 6
+  - url: https://opendata.schleswig-holstein.de/data/fm/Titelliste_2021.csv
+    year: 2021
+    stage: soll
+    parser: tabular
+    filename: Titelliste_2021.csv
+    columns:
+      einzelplan: 0
+      kapitel: 1
+      titel: 2
+      titel_name: 3
+    amounts:
+      2021: 6
+  - url: https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HH2023/Haushaltcsv.csv?__blob=publicationFile&v=1
+    year: 2023
+    stage: soll
+    parser: tabular
+    filename: Haushaltcsv.csv
+    columns:
+      einzelplan: 0
+      kapitel: 1
+      titelgruppe: 2
+      titel: 3
+      titel_name: 4
+    amounts:
+      2023: 7
+  - url: https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HHE2024/hh2024csv.csv?__blob=publicationFile&v=5
+    year: 2024
+    stage: soll
+    parser: tabular
+    filename: hh2024csv.csv
+    columns:
+      einzelplan: 0
+      kapitel: 1
+      titel: 2
+      funktion: 3
+      titel_name: 4
+    amounts:
+      2024: 7
+  - url: https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HHE2025/hh2025csv.csv?__blob=publicationFile&v=5
+    year: 2025
+    stage: soll
+    parser: tabular
+    filename: hh2025csv.csv
+    columns:
+      einzelplan: 0
+      kapitel: 1
+      titel: 2
+      funktion: 3
+      titel_name: 4
+    amounts:
+      2025: 7
+  - url: https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HHE2026/hh2026csv.csv?__blob=publicationFile&v=5
+    year: 2026
+    stage: soll
+    parser: tabular
+    filename: hh2026csv.csv
+    columns:
+      einzelplan: 0
+      kapitel: 1
+      titel: 2
+      funktion: 3
+      titel_name: 4
+    amounts:
+      2026: 7
+  - url: https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HHE2027/hh2027csv.csv?__blob=publicationFile&v=1
+    year: 2027
+    stage: entwurf
+    parser: tabular
+    filename: hh2027csv.csv
+    columns:
+      einzelplan: 0
+      kapitel: 1
+      titel: 2
+      funktion: 3
+      titel_name: 4
+    amounts:
+      2027: 8
+gaps:
+  - year: 2022
+    stage: soll
+    reason: Die Titelliste 2022 liegt nur als ZIP (hh22_zip.zip) auf der Haushaltsseite. www.schleswig-holstein.de schließt den TLS-Handshake aus dieser Umgebung nicht ab, und die Wayback Machine hat keine Kopie der ZIP. Der Parser liest ZIP-Archive nicht.
+    url: https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HH2022/hh22_zip.zip?__blob=publicationFile&v=1
+  - year: 2022
+    stage: nachtrag
+    reason: Vier Nachtragshaushaltsgesetze 2022 nur als PDF, keine eigene Titeltabelle.
+    url: https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/haushalt_ep_2022
+  - year: 2023
+    stage: nachtrag
+    reason: Nachtragshaushaltsgesetze 2023 nur als PDF, keine eigene Titeltabelle neben Haushaltcsv.csv.
+    url: https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/haushalt_ep_2023
+  - year: 2024
+    stage: nachtrag
+    reason: Haushaltsnachtrag 2024 nur als PDF, keine eigene Titeltabelle neben hh2024csv.csv.
+    url: https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/haushalt_ep_2024
+  - year: 2025
+    stage: nachtrag
+    reason: Nachträge 2025 nur als PDF, keine eigene Titeltabelle neben hh2025csv.csv.
+    url: https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/haushalt_ep_2025
+  - year: 2026
+    stage: nachtrag
+    reason: Nachträge 2026 nur als PDF, keine eigene Titeltabelle neben hh2026csv.csv.
+    url: https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/haushalt_ep_2026
+  - year: 2020
+    stage: ist
+    reason: Im Open-Data-Portal des Finanzministeriums enden die Datensätze zur Haushaltsrechnung 2017. Keine Titeltabelle des Ist ab 2020.
+    url: https://opendata.schleswig-holstein.de/dataset/?q=Haushaltsrechnung&organization=finanzministerium
+  - year: 2021
+    stage: ist
+    reason: Keine Titeltabelle der Haushaltsrechnung. Letzter Datensatz im Portal ist 2017.
+    url: https://opendata.schleswig-holstein.de/dataset/?q=Haushaltsrechnung&organization=finanzministerium
+  - year: 2022
+    stage: ist
+    reason: Keine Titeltabelle der Haushaltsrechnung. Letzter Datensatz im Portal ist 2017.
+    url: https://opendata.schleswig-holstein.de/dataset/?q=Haushaltsrechnung&organization=finanzministerium
+  - year: 2023
+    stage: ist
+    reason: Keine Titeltabelle der Haushaltsrechnung. Letzter Datensatz im Portal ist 2017.
+    url: https://opendata.schleswig-holstein.de/dataset/?q=Haushaltsrechnung&organization=finanzministerium
+  - year: 2024
+    stage: ist
+    reason: Keine Titeltabelle der Haushaltsrechnung. Letzter Datensatz im Portal ist 2017.
+    url: https://opendata.schleswig-holstein.de/dataset/?q=Haushaltsrechnung&organization=finanzministerium
+  - year: 2025
+    stage: ist
+    reason: Keine Titeltabelle der Haushaltsrechnung. Letzter Datensatz im Portal ist 2017.
+    url: https://opendata.schleswig-holstein.de/dataset/?q=Haushaltsrechnung&organization=finanzministerium

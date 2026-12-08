@@ -1,0 +1,18 @@
+url: https://www.haushalt.fm.nrw.de/daten/haushaltsrechnung/hh2021.ges/daten/pdf/2021/Haushaltsrechnung-2021-Rohdaten.xls
+jurisdiction: nw
+year: 2021
+stage: ist
+parser: tabular
+license: Amtliches Werk, lizenzfrei nach § 5 Abs. 1 UrhG
+sha256: 19f7c58298db9fbcdae085daba23171137f205fb4eca2a4b24926825d5f48d63
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  kapitel: Kapitel
+  titel: Gruppe
+  titelgruppe: Zählnummer
+  funktion: Funktion
+  titel_name: Zweckbestimmung
+amounts:
+  2021: Ist-Betrag in Euro
+retrieved_at: '2026-12-08T22:22:40.680867+00:00'

@@ -1,0 +1,110 @@
+id: drv
+name: Deutsche Rentenversicherung
+license: Amtliches Werk oder die am Datensatz genannte Offenlizenz.
+parser: matrix
+documents:
+  - url: https://www.bmas.de/SharedDocs/Downloads/DE/Rente/tabellenanhang-rentenversicherungsbericht-2026.xlsx?__blob=publicationFile&v=3
+    year: 2023
+    stage: ist
+    parser: matrix
+    filename: tabellenanhang-2026-einnahmen.xlsx
+    scale: million
+    matrix:
+      sheet: "A6.1 Einnahmen"
+      groups:
+        - entity: Allgemeine Rentenversicherung
+          io: E
+          columns: {2023: 1, 2024: 2, 2025: 3}
+        - entity: Knappschaftliche Rentenversicherung
+          io: E
+          columns: {2023: 4, 2024: 5, 2025: 6}
+  - url: https://www.bmas.de/SharedDocs/Downloads/DE/Rente/tabellenanhang-rentenversicherungsbericht-2026.xlsx?__blob=publicationFile&v=3
+    year: 2023
+    stage: ist
+    parser: matrix
+    filename: tabellenanhang-2026-ausgaben.xlsx
+    scale: million
+    matrix:
+      sheet: "A6.2 Ausgaben"
+      groups:
+        - entity: Allgemeine Rentenversicherung
+          io: A
+          columns: {2023: 1, 2024: 2, 2025: 3}
+        - entity: Knappschaftliche Rentenversicherung
+          io: A
+          columns: {2023: 4, 2024: 5, 2025: 6}
+  - url: https://www.bmas.de/SharedDocs/Downloads/DE/Rente/tabellenanhang-rentenversicherungsbericht-2025.xlsx?__blob=publicationFile&v=1
+    year: 2022
+    stage: ist
+    parser: matrix
+    filename: tabellenanhang-2025-einnahmen.xlsx
+    scale: million
+    matrix:
+      sheet: "A5.1 Einnahmen"
+      groups:
+        - entity: Allgemeine Rentenversicherung
+          io: E
+          columns: {2022: 1}
+        - entity: Knappschaftliche Rentenversicherung
+          io: E
+          columns: {2022: 4}
+  - url: https://www.bmas.de/SharedDocs/Downloads/DE/Rente/tabellenanhang-rentenversicherungsbericht-2025.xlsx?__blob=publicationFile&v=1
+    year: 2022
+    stage: ist
+    parser: matrix
+    filename: tabellenanhang-2025-ausgaben.xlsx
+    scale: million
+    matrix:
+      sheet: "A5.2 Ausgaben"
+      groups:
+        - entity: Allgemeine Rentenversicherung
+          io: A
+          columns: {2022: 1}
+        - entity: Knappschaftliche Rentenversicherung
+          io: A
+          columns: {2022: 4}
+gaps:
+  - year: 2020
+    stage: soll
+    reason: Ein zentraler Haushaltsplan der gesetzlichen Rentenversicherung ist nicht als maschinelle Datei veröffentlicht. Einzelne Rentenversicherungsträger werden nicht abgegriffen.
+    url: https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Traeger/Bund/Wir_ueber_uns_und_Presse/vorwort_haushaltsplan.pdf?__blob=publicationFile&v=3
+  - year: 2021
+    stage: soll
+    reason: Kein zentraler maschineller Haushaltsplan. Veröffentlichungen einzelner Träger werden nicht gesammelt.
+    url: https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Traeger/Bund/Wir_ueber_uns_und_Presse/vorwort_haushaltsplan.pdf?__blob=publicationFile&v=3
+  - year: 2022
+    stage: soll
+    reason: Kein zentraler maschineller Haushaltsplan. Veröffentlichungen einzelner Träger werden nicht gesammelt.
+    url: https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Traeger/Bund/Wir_ueber_uns_und_Presse/vorwort_haushaltsplan.pdf?__blob=publicationFile&v=3
+  - year: 2023
+    stage: soll
+    reason: Kein zentraler maschineller Haushaltsplan. Veröffentlichungen einzelner Träger werden nicht gesammelt.
+    url: https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Traeger/Bund/Wir_ueber_uns_und_Presse/vorwort_haushaltsplan.pdf?__blob=publicationFile&v=3
+  - year: 2024
+    stage: soll
+    reason: Die DRV Bund veröffentlicht ein Vorwort mit Gesamtübersicht zum Haushaltsplan 2024 als Fließtext-PDF in TEUR, nicht den Titelplan. Der PDF-Parser ist dafür nicht ausgelegt. Regionale Träger werden nicht einzeln abgegriffen.
+    url: https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Traeger/Bund/Wir_ueber_uns_und_Presse/vorwort_haushaltsplan.pdf?__blob=publicationFile&v=3
+  - year: 2025
+    stage: soll
+    reason: Kein zentraler maschineller Haushaltsplan für 2025 gefunden. Geratene Dateinamen des Vorworts antworten mit HTTP 404.
+    url: https://www.deutsche-rentenversicherung.de/Bund/DE/Ueber-uns/Selbstverwaltung/Vertreterversammlung/2024/04-12-2024
+  - year: 2026
+    stage: soll
+    reason: Die Vertreterversammlung hat den Haushaltsplan 2026 beraten. Eine zentrale Titeldatei ist nicht veröffentlicht.
+    url: https://www.deutsche-rentenversicherung.de/Bund/DE/Ueber-uns/Selbstverwaltung/Vertreterversammlung/2025/09-12-2025
+  - year: 2020
+    stage: ist
+    reason: Der statistische und finanzielle Bericht verlinkt auf der BMAS-Seite nur das Excel 2024. Geratene Dateinamen für 2020 liefern einen leeren Body. Der Rentenversicherungsbericht 2020 liegt nur als PDF vor, ohne CSV.
+    url: https://www.bmas.de/SharedDocs/Downloads/DE/Rente/rentenversicherungsbericht-2020.pdf?__blob=publicationFile&v=2
+  - year: 2021
+    stage: ist
+    reason: Weder der statistische und finanzielle Bericht noch ein Tabellenanhang des Rentenversicherungsberichts ist für 2021 verlinkt. Die Berichtsseite rentenversicherungsbericht-2021 antwortet mit HTTP 404.
+    url: https://www.bmas.de/DE/Service/Statistiken-Open-Data/Statistischer-und-finanzieller-Bericht-der-gesetzlichen-Rentenversicherung/statistischer-und-finanzieller-bericht-gesetzlichen-rentenversicherung-art.html
+  - year: 2023
+    stage: ist
+    reason: Titelpläne einzelner Rentenversicherungsträger werden nicht gesammelt. Die gespeicherte Übersicht ist der Tabellenanhang des Rentenversicherungsberichts 2026, Blätter A6.1 und A6.2, in Mio. Euro, getrennt nach allgemeiner und knappschaftlicher Versicherung. Die Summenspalte der gesamten gesetzlichen Rentenversicherung ist die Summe dieser beiden Zweige und wird nicht noch einmal gespeichert.
+    url: https://www.bmas.de/SharedDocs/Downloads/DE/Rente/tabellenanhang-rentenversicherungsbericht-2026.xlsx?__blob=publicationFile&v=3
+  - year: 2026
+    stage: ist
+    reason: Die unterjährige BMAS-Übersicht (Haushaltsjahr 2026 bis Oktober, kumuliert, in 1.000 Euro) ist ein einseitiges PDF. Der PDF-Parser erkennt die Einheit, zieht aber keine Titelzeilen.
+    url: https://www.bmas.de/SharedDocs/Downloads/DE/Soziale-Sicherung/einnahmen-und-ausgaben-der-gesetzlichen-rentenversicherung-grv.pdf?__blob=publicationFile&v=99

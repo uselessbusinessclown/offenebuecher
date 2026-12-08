@@ -1,0 +1,74 @@
+id: st
+name: Landeshaushalt Sachsen-Anhalt
+license: Amtliches Werk des Landes
+parser: tabular
+documents: []
+gaps:
+  - year: 2020
+    stage: soll
+    reason: Doppelhaushalt 2020/2021 nur als PDF. Keine CSV, XLSX oder ODS auf der Seite des Ministeriums der Finanzen und nicht auf ckan.govdata.de. Titel, Funktion und Beträge stehen in einer Zeile; der PDF-Parser erwartet die Titelnummer allein und liefert daraus keine Haushaltszeilen.
+    url: https://mf.sachsen-anhalt.de/api/media/Haushaltsplan%20f%C3%BCr%20Haushaltsjahre%202020%20-%202021-e3b0c442.pdf?collection=document
+  - year: 2021
+    stage: soll
+    reason: Doppelhaushalt 2020/2021 nur als PDF, keine Tabelle.
+    url: https://mf.sachsen-anhalt.de/api/media/Haushaltsplan%20f%C3%BCr%20Haushaltsjahre%202020%20-%202021-e3b0c442.pdf?collection=document
+  - year: 2020
+    stage: nachtrag
+    reason: Nachtragshaushalt 2020 nur als PDF, keine Tabelle.
+    url: https://mf.sachsen-anhalt.de/api/media/Nachtragshaushalt%202020-e3b0c442.pdf?collection=document
+  - year: 2021
+    stage: nachtrag
+    reason: Nachtragshaushalt 2021 nur als PDF, keine Tabelle.
+    url: https://mf.sachsen-anhalt.de/api/media/Nachtragshaushalt%202021-e3b0c442.pdf?collection=document
+  - year: 2022
+    stage: soll
+    reason: Haushaltsplan 2022 nur als PDF, keine Tabelle.
+    url: https://mf.sachsen-anhalt.de/api/media/Haushaltsplan%202022-e3b0c442.pdf?collection=document
+  - year: 2023
+    stage: soll
+    reason: Haushaltsplan 2023 nur als PDF, keine Tabelle.
+    url: https://mf.sachsen-anhalt.de/api/media/Haushaltsplan%202023_Stand-April-2023-e3b0c442.pdf?collection=document
+  - year: 2023
+    stage: nachtrag
+    reason: Nachtragshaushalt 2023 nur als PDF, keine Tabelle.
+    url: https://mf.sachsen-anhalt.de/api/media/Nachtragshaushalt%202023-e3b0c442.pdf?collection=document
+  - year: 2024
+    stage: soll
+    reason: Haushaltsplan 2024 nur als PDF, keine Tabelle.
+    url: https://mf.sachsen-anhalt.de/api/media/Haushaltsplan%202024-e3b0c442.pdf?collection=document
+  - year: 2025
+    stage: soll
+    reason: Doppelhaushalt 2025/2026 nur als PDF, keine Tabelle.
+    url: https://mf.sachsen-anhalt.de/api/media/Haushaltsplan%202025%202026.pdf?collection=document
+  - year: 2026
+    stage: soll
+    reason: Doppelhaushalt 2025/2026 nur als PDF, keine Tabelle.
+    url: https://mf.sachsen-anhalt.de/api/media/Haushaltsplan%202025%202026.pdf?collection=document
+  - year: 2027
+    stage: soll
+    reason: Auf der Seite Haushaltspläne des Ministeriums der Finanzen ist kein Plan 2027 veröffentlicht. Der letzte Plan ist der Doppelhaushalt 2025/2026.
+    url: https://mf.sachsen-anhalt.de/finanzen/page/haushaltsplaene
+  - year: 2020
+    stage: ist
+    reason: Haushaltsrechnung 2020 nur als PDF, keine Tabelle. Kein Prüfbericht.
+    url: https://mf.sachsen-anhalt.de/api/media/Haushaltsrechnung_2020-e3b0c442.pdf?collection=document
+  - year: 2021
+    stage: ist
+    reason: Haushaltsrechnung 2021 nur als PDF, keine Tabelle.
+    url: https://mf.sachsen-anhalt.de/api/media/Haushaltsrechnung%202021-e3b0c442.pdf?collection=document
+  - year: 2022
+    stage: ist
+    reason: Haushaltsrechnung 2022 nur als PDF, keine Tabelle.
+    url: https://mf.sachsen-anhalt.de/api/media/Haushaltsrechnung%202022-e3b0c442.pdf?collection=document
+  - year: 2023
+    stage: ist
+    reason: Haushaltsrechnung 2023 nur als PDF, keine Tabelle.
+    url: https://mf.sachsen-anhalt.de/api/media/Haushaltsrechnung%202023-e3b0c442.pdf?collection=document
+  - year: 2024
+    stage: ist
+    reason: Haushaltsrechnung 2024 nur als PDF, keine Tabelle.
+    url: https://mf.sachsen-anhalt.de/api/media/Haushaltsrechnung_2024_final-e3b0c442.pdf?collection=document
+  - year: 2025
+    stage: ist
+    reason: Keine Haushaltsrechnung 2025 auf der Seite Haushaltspläne.
+    url: https://mf.sachsen-anhalt.de/finanzen/page/haushaltsplaene

@@ -1,0 +1,17 @@
+url: https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HH2023/Haushaltcsv.csv?__blob=publicationFile&v=1
+jurisdiction: sh
+year: 2023
+stage: soll
+parser: tabular
+license: Amtliches Werk, lizenzfrei nach §5 Abs. 1 UrhG
+sha256: a67461a4029d010b220928ebbd51002322c5d0426476a2eb4dad505cba674bbc
+scale: tausend
+columns:
+  einzelplan: 0
+  kapitel: 1
+  titelgruppe: 2
+  titel: 3
+  titel_name: 4
+amounts:
+  2023: 7
+retrieved_at: '2026-12-08T22:24:00.321334+00:00'

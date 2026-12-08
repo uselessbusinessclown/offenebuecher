@@ -1,0 +1,94 @@
+id: rp
+name: Landeshaushalt Rheinland-Pfalz
+license: Creative Commons CC Zero License (cc-zero)
+parser: tabular
+scale: euro
+documents:
+  - url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushalt_2025_2026/RP_DHH_2025_2026.xlsx
+    year: 2025
+    stage: soll
+    parser: tabular
+    filename: RP_DHH_2025_2026.xlsx
+    scale: euro
+    columns:
+      einzelplan: EP
+      einzelplan_name: 1
+      kapitel: Kapitel
+      kapitel_name: 3
+      titelgruppe: TGr./MGr.
+      titelgruppe_name: 6
+      titel: Titel
+      funktion: FZ
+      titel_name: Zweckbestimmung
+    amounts:
+      2025: Ansatz 2025 in EUR
+      2026: Ansatz 2026 in EUR
+gaps:
+  - year: 2020
+    stage: soll
+    reason: Doppelhaushalt 2019/2020 nur als PDF. Keine CSV/XLSX-Titeldatei auf fm.rlp.de oder Open.RLP.
+    url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/HH_1920_gesamt.pdf
+  - year: 2020
+    stage: nachtrag
+    reason: Erster und zweiter Nachtragshaushalt 2020 nur als PDF.
+    url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/2_NHH_2020_gesamt.pdf
+  - year: 2020
+    stage: ist
+    reason: Haushaltsrechnung 2020 nur als PDF, keine Titeltabelle.
+    url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsrechnung/RLP_Haushaltsrechnung_2020_Datei_nicht_barrierefrei.pdf
+  - year: 2021
+    stage: soll
+    reason: Haushaltsplan 2021 nur als PDF. Keine CSV/XLSX-Titeldatei.
+    url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/HH2021_gesamt.pdf
+  - year: 2021
+    stage: ist
+    reason: Haushaltsrechnung 2021 nur als PDF, keine Titeltabelle.
+    url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsrechnung/RLP_Haushaltsrechnung_2021_Datei_nicht_barrierefrei.pdf
+  - year: 2022
+    stage: soll
+    reason: Haushaltsplan 2022 nur als PDF. Keine CSV/XLSX-Titeldatei.
+    url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/2022_final_Haushalt_2022.pdf
+  - year: 2022
+    stage: ist
+    reason: Haushaltsrechnung 2022 nur als PDF, keine Titeltabelle.
+    url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsrechnung/RLP_Haushaltsrechnung_2022.pdf
+  - year: 2023
+    stage: soll
+    reason: Doppelhaushalt 2023/2024 nur als PDF. Keine CSV/XLSX-Titeldatei.
+    url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/HH2324_gesamt.pdf
+  - year: 2023
+    stage: ist
+    reason: Haushaltsrechnung 2023 nur als PDF, keine Titeltabelle.
+    url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsrechnung/RLP_Haushaltsrechnung_2023.pdf
+  - year: 2024
+    stage: soll
+    reason: Doppelhaushalt 2023/2024 nur als PDF. Keine CSV/XLSX-Titeldatei.
+    url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/HH2324_gesamt.pdf
+  - year: 2024
+    stage: ist
+    reason: Haushaltsrechnung 2024 nur als PDF, keine Titeltabelle.
+    url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsrechnung/RLP_Haushaltsrechnung_2024.pdf
+  - year: 2025
+    stage: nachtrag
+    reason: Nachtragshaushalt 2025/2026 nur als PDF (Gesamtplan und geänderte Einzelpläne), keine Titeltabelle.
+    url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Nachtragshaushalt_2025_2026/1_NHH_25_26_gesamt.pdf
+  - year: 2025
+    stage: ist
+    reason: Keine Haushaltsrechnung 2025. Veröffentlicht ist nur eine Eckwerte-Übersicht zum vorläufigen Ist.
+    url: https://fm.rlp.de/themen/finanzen/landeshaushalt/haushaltsrechnung
+  - year: 2026
+    stage: nachtrag
+    reason: Nachtragshaushalt 2025/2026 nur als PDF, keine Titeltabelle.
+    url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Nachtragshaushalt_2025_2026/1_NHH_25_26_gesamt.pdf
+  - year: 2026
+    stage: ist
+    reason: Haushaltsrechnung 2026 noch nicht veröffentlicht.
+    url: https://fm.rlp.de/themen/finanzen/landeshaushalt/haushaltsrechnung
+  - year: 2027
+    stage: entwurf
+    reason: Kein veröffentlichter Haushaltsplan 2027/2028. Vorhanden ist die Ministerratsvorlage als PDF, keine Titeltabelle.
+    url: https://upload.open.rlp.de/eakte/b59840a2-8e55-466c-84d2-9fc89407e43c/resource/3e83f4fe-cdb2-4c84-a293-74b02f7f1967/download/top-03-aufstellung-des-haushaltsplans-fur-die-haushaltsjahre-2027-2028.pdf
+  - year: 2028
+    stage: entwurf
+    reason: Kein veröffentlichter Haushaltsplan 2027/2028. Vorhanden ist die Ministerratsvorlage als PDF, keine Titeltabelle.
+    url: https://upload.open.rlp.de/eakte/b59840a2-8e55-466c-84d2-9fc89407e43c/resource/3e83f4fe-cdb2-4c84-a293-74b02f7f1967/download/top-03-aufstellung-des-haushaltsplans-fur-die-haushaltsjahre-2027-2028.pdf

@@ -1,0 +1,97 @@
+id: be
+name: Landeshaushalt Berlin
+license: Creative Commons Attribution (CC BY), Senatsverwaltung für Finanzen Berlin
+parser: tabular
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  einzelplan_name: Einzelplanbezeichnung
+  kapitel: Kapitel
+  kapitel_name: Kapitelbezeichnung
+  titel: Titel
+  titel_name: Titelbezeichnung
+  funktion: Funktion
+  io: Titelart
+documents:
+  - url: https://berlin.de/sen/finanzen/dokumentendownload/haushalt/doppelhaushalt_2020_2021.xlsx
+    year: 2020
+    stage: soll
+    parser: tabular
+    filename: doppelhaushalt_2020_2021.xlsx
+    scale: euro
+    amounts:
+      "2020": Ansatz 2020 in €
+      "2021": Ansatz 2021 in €
+  - url: https://www.berlin.de/sen/finanzen/dokumentendownload/haushalt/opendata_2020_1_nachtrag.xlsx
+    year: 2020
+    stage: nachtrag
+    parser: tabular
+    filename: opendata_2020_1_nachtrag.xlsx
+    scale: euro
+    amounts:
+      "2020": Betrag
+  - url: https://www.berlin.de/sen/finanzen/service/daten/220707_opendata_22_23.xlsx
+    year: 2022
+    stage: soll
+    parser: tabular
+    filename: opendata_22_23.xlsx
+    scale: euro
+    year_column: Jahr
+    amount_column: Betrag
+  - url: https://www.berlin.de/sen/finanzen/service/daten/doppelhaushalt_22_23_nachtrag.csv
+    year: 2022
+    stage: nachtrag
+    parser: tabular
+    filename: doppelhaushalt_22_23_nachtrag.csv
+    scale: euro
+    year_column: Jahr
+    amount_column: Betrag
+  - url: https://www.berlin.de/sen/finanzen/service/daten/csv-opendata_doppelhaushalt_2024_2025.csv
+    year: 2024
+    stage: soll
+    parser: tabular
+    filename: doppelhaushalt_2024_2025.csv
+    scale: euro
+    year_column: Jahr
+    amount_column: Betrag
+  - url: https://www.berlin.de/sen/finanzen/service/daten/tabopendata_24_25_4_nachtrag.csv
+    year: 2024
+    stage: nachtrag
+    parser: tabular
+    filename: nachtrag_24_25_4.csv
+    scale: euro
+    year_column: Jahr
+    amount_column: Betrag
+  - url: https://www.berlin.de/sen/finanzen/service/daten/260223_doppelhaushalt_2026_2027.csv
+    year: 2026
+    stage: soll
+    parser: tabular
+    filename: doppelhaushalt_2026_2027.csv
+    scale: euro
+    year_column: Jahr
+    amount_column: Betrag
+gaps:
+  - year: 2020
+    stage: ist
+    reason: Die Open-Data-Haushalte führen BetragTyp nur mit dem Wert Soll. Eine tabellarische Haushaltsrechnung liegt im GovData-Abbild von Berlin Open Data nicht.
+    url: https://www.berlin.de/sen/finanzen/haushalt/
+  - year: 2021
+    stage: ist
+    reason: Keine tabellarische Haushaltsrechnung im GovData-Abbild von Berlin Open Data. Die Open-Data-Pläne enthalten nur Soll.
+    url: https://www.berlin.de/sen/finanzen/haushalt/
+  - year: 2022
+    stage: ist
+    reason: Keine tabellarische Haushaltsrechnung im GovData-Abbild von Berlin Open Data. Die Open-Data-Pläne enthalten nur Soll.
+    url: https://www.berlin.de/sen/finanzen/haushalt/
+  - year: 2023
+    stage: ist
+    reason: Keine tabellarische Haushaltsrechnung im GovData-Abbild von Berlin Open Data. Die Open-Data-Pläne enthalten nur Soll.
+    url: https://www.berlin.de/sen/finanzen/haushalt/
+  - year: 2024
+    stage: ist
+    reason: Keine tabellarische Haushaltsrechnung im GovData-Abbild von Berlin Open Data. Die Open-Data-Pläne enthalten nur Soll.
+    url: https://www.berlin.de/sen/finanzen/haushalt/
+  - year: 2025
+    stage: ist
+    reason: Keine tabellarische Haushaltsrechnung im GovData-Abbild von Berlin Open Data. Die Open-Data-Pläne enthalten nur Soll.
+    url: https://www.berlin.de/sen/finanzen/haushalt/

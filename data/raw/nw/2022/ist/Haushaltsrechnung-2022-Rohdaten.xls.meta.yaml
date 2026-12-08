@@ -1,0 +1,18 @@
+url: https://www.haushalt.fm.nrw.de/daten/haushaltsrechnung/hh2022.ges/daten/pdf/2022/Haushaltsrechnung-2022-Rohdaten.xls
+jurisdiction: nw
+year: 2022
+stage: ist
+parser: tabular
+license: Amtliches Werk, lizenzfrei nach § 5 Abs. 1 UrhG
+sha256: 32f8be4055e1fd6e0b73288059bcb66284f23abd5632dc947cf0d9e1f9c96ea5
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  kapitel: Kapitel
+  titel: Gruppe
+  titelgruppe: Zählnummer
+  funktion: Funktion
+  titel_name: Zweckbestimmung
+amounts:
+  2022: Ist-Betrag in Euro
+retrieved_at: '2026-12-08T22:22:41.009656+00:00'

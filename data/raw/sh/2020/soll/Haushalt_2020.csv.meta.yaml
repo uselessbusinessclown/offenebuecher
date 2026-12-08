@@ -1,0 +1,16 @@
+url: https://opendata.schleswig-holstein.de/data/fm/Haushalt_2020.csv
+jurisdiction: sh
+year: 2020
+stage: soll
+parser: tabular
+license: Amtliches Werk, lizenzfrei nach §5 Abs. 1 UrhG
+sha256: 8b4e972b5d795588e8eba3faa849075b5f1fa902cec066b38d68a2e31d1aac81
+scale: tausend
+columns:
+  kapitel: 0
+  titel: 1
+  funktion: 2
+  titel_name: 3
+amounts:
+  2020: 6
+retrieved_at: '2026-12-08T22:24:00.093805+00:00'

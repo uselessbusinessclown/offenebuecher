@@ -1,0 +1,23 @@
+url: https://www.finanzen.sachsen.de/download/Sachsen_DHH_2025_2026.csv
+jurisdiction: sn
+year: 2025
+stage: soll
+parser: tabular
+license: Amtliches Werk des Landes
+sha256: 29cde7a394048c49825bfaa73caf07dc22758643dfd485f7bb7aebf3dc48b904
+scale: tausend
+columns:
+  einzelplan: 0
+  einzelplan_name: 1
+  kapitel: 2
+  kapitel_name: 3
+  io: 4
+  titelgruppe: 5
+  titelgruppe_name: 6
+  titel: 7
+  funktion: 8
+  titel_name: 10
+amounts:
+  2025: 11
+  2026: 12
+retrieved_at: '2026-12-08T22:24:03.284124+00:00'

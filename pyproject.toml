@@ -1,0 +1,37 @@
+[project]
+name = "haushalte"
+version = "0.1.0"
+description = "Öffentliche Haushalte von Bund, Ländern und Sozialversicherung seit 2020."
+readme = "README.md"
+authors = [
+    { name = "Cursor Agent", email = "cursoragent@cursor.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "duckdb>=2.0.1",
+    "httpx>=0.29.0",
+    "lxml>=6.2.1",
+    "odfpy>=1.4.1",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "pdfplumber>=0.11.11",
+    "pyarrow>=26.0.1",
+    "pytest>=9.2.0",
+    "pyyaml>=6.0.4",
+]
+
+[project.scripts]
+haushalte = "haushalte.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "fpdf2>=2.9.0",
+]

@@ -1,0 +1,21 @@
+url: https://mdf.brandenburg.de/sixcms/media.php/9/MaschinenlesbarerHaushalt%202022.xlsx
+jurisdiction: bb
+year: 2022
+stage: soll
+parser: tabular
+license: Amtliches Werk des Landes Brandenburg, Ministerium der Finanzen und für Europa
+sha256: 86800e08039f445a6f3444b4cdbcc959195b485d2b865f4062b7e9b0d573a038
+scale: euro
+columns:
+  einzelplan: EP
+  einzelplan_name: Bezeichnung
+  kapitel: Kapitel
+  kapitel_name: Bezeichnung.1
+  titelgruppe: TGr./MGr.
+  titelgruppe_name: Bezeichnung.2
+  titel: Titel
+  titel_name: Zweckbestimmung
+  funktion: FZ
+amounts:
+  '2022': Ansatz 2022 in EUR
+retrieved_at: '2026-12-08T22:14:53.009927+00:00'

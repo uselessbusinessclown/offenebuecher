@@ -1,0 +1,15 @@
+id: bund-behoerden
+name: Behördenverzeichnis des Bundes
+license: Datenlizenz Deutschland – Namensnennung, bereitgestellt über GovData und service.bund.de.
+parser: authorities_abbr
+documents:
+  - url: https://www.service.bund.de/SharedDocs/CSV/Abkuerzungsverzeichnis-des-Bundes-ODS.ods
+    year: 2026
+    stage: verzeichnis
+    parser: authorities_abbr
+    filename: abkuerzungsverzeichnis.ods
+  - url: https://www.service.bund.de/SharedDocs/CSV/Anschriftenverzeichnis-CSV.csv
+    year: 2026
+    stage: verzeichnis
+    parser: authorities_address
+    filename: anschriftenverzeichnis.csv

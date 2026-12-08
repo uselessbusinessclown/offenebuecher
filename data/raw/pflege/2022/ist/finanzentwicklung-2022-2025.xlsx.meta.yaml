@@ -1,0 +1,18 @@
+url: https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/Pflegeversicherung/Finanzentwicklung/03-Finanzentwicklung-der-sozialen-Pflegeversicherung__2025.xlsx
+jurisdiction: pflege
+year: 2022
+stage: ist
+parser: matrix
+license: Amtliches Werk (§ 5 UrhG), Bundesministerium für Gesundheit
+sha256: 68e783734667022ed084f11275a860c61673d7fec09c71b9c54422ef175689c3
+scale: milliarden
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix:
+  sheet: 2022-2025
+  year_row: 3
+  entity: Soziale Pflegeversicherung
+retrieved_at: '2026-12-08T22:42:33.313703+00:00'

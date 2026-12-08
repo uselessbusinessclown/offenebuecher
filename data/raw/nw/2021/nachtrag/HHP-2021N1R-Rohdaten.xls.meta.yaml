@@ -1,0 +1,18 @@
+url: https://www.haushalt.fm.nrw.de/daten/hh2021_1.ges/daten/pdf/2021/HHP-2021N1R-Rohdaten.xls
+jurisdiction: nw
+year: 2021
+stage: nachtrag
+parser: tabular
+license: Amtliches Werk, lizenzfrei nach § 5 Abs. 1 UrhG
+sha256: cef1366aa125b3737a9b426fa136ccddf8319d8eb0c4116d6ac2e613150c7ec2
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  kapitel: Kapitel
+  titel: Gruppe
+  titelgruppe: Zählnummer
+  funktion: Funktion
+  titel_name: Zweckbestimmung
+amounts:
+  2021: Ansatz 2021 in Euro
+retrieved_at: '2026-12-08T22:22:40.572028+00:00'

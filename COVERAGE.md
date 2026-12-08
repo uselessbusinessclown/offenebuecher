@@ -1,0 +1,665 @@
+# Abdeckung der Haushaltsdaten
+
+Jede Summe ist die Addition der gespeicherten Titelzeilen. Sie ist nicht das politisch genannte Haushaltsvolumen, weil Verrechnungen, Tilgungen, Summenzeilen und leere Ansätze darin anders liegen als in der Übersicht eines Haushaltsgesetzes. Unterzeilen derselben Titelnummer, etwa Titelgruppen oder Berliner Bezirke, bleiben einzeln erhalten. Liegt dieselbe Titelzeile in einer späteren Nachtragsdatei noch einmal vor, gilt die höhere Nachtragsnummer und sonst die im Dateinamen spätere Fassung; abweichende Beträge der älteren Datei stehen unter den Betragsabweichungen.
+
+Haushaltszeilen: 720958. Stellenzeilen: 0. Dokumente: 75. Behörden: 1127. Zuordnungsvorschläge: 70. Betragsabweichungen zwischen Quellen: 124.
+
+## Zeilen je Gebiet
+
+- bb 2020 nachtrag über xlsx: 5783 Zeilen
+- bb 2021 nachtrag über xlsx: 5768 Zeilen
+- bb 2021 soll über xlsx: 5768 Zeilen
+- bb 2022 soll über xlsx: 5807 Zeilen
+- bb 2023 soll über xlsx: 5996 Zeilen
+- bb 2024 nachtrag über xlsx: 6091 Zeilen
+- bb 2024 soll über xlsx: 6001 Zeilen
+- bb 2025 soll über xlsx: 6087 Zeilen
+- bb 2026 soll über xlsx: 6006 Zeilen
+- bb 2027 entwurf über xlsx: 6092 Zeilen
+- bb 2028 entwurf über xlsx: 6127 Zeilen
+- be 2020 nachtrag über xlsx: 22242 Zeilen
+- be 2020 soll über xlsx: 22410 Zeilen
+- be 2021 soll über xlsx: 22410 Zeilen
+- be 2022 nachtrag über csv: 23419 Zeilen
+- be 2022 soll über xlsx: 23416 Zeilen
+- be 2023 nachtrag über csv: 23427 Zeilen
+- be 2023 soll über xlsx: 23419 Zeilen
+- be 2024 nachtrag über csv: 23861 Zeilen
+- be 2024 soll über csv: 23858 Zeilen
+- be 2025 nachtrag über csv: 23875 Zeilen
+- be 2025 soll über csv: 23865 Zeilen
+- be 2026 soll über csv: 23597 Zeilen
+- be 2027 soll über csv: 23597 Zeilen
+- bund 2020 ist über api-summe: 46 Zeilen
+- bund 2020 soll über csv: 6307 Zeilen
+- bund 2021 ist über api-summe: 47 Zeilen
+- bund 2021 soll über api: 4917 Zeilen
+- bund 2022 ist über api-summe: 49 Zeilen
+- bund 2022 ist über pdf: 101 Zeilen
+- bund 2022 soll über csv: 6654 Zeilen
+- bund 2023 ist über api-summe: 49 Zeilen
+- bund 2023 soll über csv: 7248 Zeilen
+- bund 2023 soll über pdf: 57 Zeilen
+- bund 2024 ist über api-summe: 49 Zeilen
+- bund 2024 soll über csv: 7282 Zeilen
+- bund 2024 soll über pdf: 142 Zeilen
+- bund 2025 soll über csv: 7411 Zeilen
+- bund 2026 soll über csv: 7450 Zeilen
+- drv 2022 ist über xlsx: 43 Zeilen
+- drv 2023 ist über xlsx: 43 Zeilen
+- drv 2024 ist über xlsx: 43 Zeilen
+- drv 2025 ist über xlsx: 43 Zeilen
+- he 2026 soll über csv: 5625 Zeilen
+- nw 2020 ist über xls: 7710 Zeilen
+- nw 2020 nachtrag über xls: 7506 Zeilen
+- nw 2020 soll über xls: 7501 Zeilen
+- nw 2021 ist über xls: 8363 Zeilen
+- nw 2021 nachtrag über xls: 8291 Zeilen
+- nw 2021 soll über xls: 8290 Zeilen
+- nw 2022 ist über xls: 8880 Zeilen
+- nw 2022 nachtrag über xls: 8832 Zeilen
+- nw 2022 soll über xls: 8661 Zeilen
+- nw 2023 ist über xls: 9644 Zeilen
+- nw 2023 soll über xls: 9384 Zeilen
+- nw 2024 ist über xls: 9731 Zeilen
+- nw 2024 nachtrag über xls: 9724 Zeilen
+- nw 2024 soll über xls: 9704 Zeilen
+- nw 2025 soll über xls: 9526 Zeilen
+- nw 2026 soll über xls: 9519 Zeilen
+- nw 2027 entwurf über xls: 9359 Zeilen
+- pflege 2020 ist über xlsx: 32 Zeilen
+- pflege 2021 ist über xlsx: 32 Zeilen
+- pflege 2022 ist über xlsx: 34 Zeilen
+- pflege 2023 ist über xlsx: 34 Zeilen
+- pflege 2024 ist über xlsx: 33 Zeilen
+- pflege 2025 ist über xlsx: 34 Zeilen
+- rp 2025 soll über xlsx: 7495 Zeilen
+- rp 2026 soll über xlsx: 7491 Zeilen
+- sh 2020 soll über csv: 5294 Zeilen
+- sh 2021 soll über csv: 5974 Zeilen
+- sh 2023 soll über csv: 7401 Zeilen
+- sh 2024 soll über csv: 6823 Zeilen
+- sh 2025 soll über csv: 6903 Zeilen
+- sh 2026 soll über csv: 6794 Zeilen
+- sh 2027 entwurf über csv: 6453 Zeilen
+- sn 2020 ist über csv: 5900 Zeilen
+- sn 2020 nachtrag über csv: 5287 Zeilen
+- sn 2020 soll über csv: 5282 Zeilen
+- sn 2021 ist über csv: 5971 Zeilen
+- sn 2021 soll über csv: 5165 Zeilen
+- sn 2022 ist über csv: 6098 Zeilen
+- sn 2022 soll über csv: 5131 Zeilen
+- sn 2023 ist über csv: 6514 Zeilen
+- sn 2023 soll über csv: 5216 Zeilen
+- sn 2024 ist über csv: 6464 Zeilen
+- sn 2024 soll über csv: 5121 Zeilen
+- sn 2025 soll über csv: 5812 Zeilen
+- sn 2026 soll über csv: 5789 Zeilen
+- sn 2027 entwurf über csv: 5958 Zeilen
+- sn 2028 entwurf über csv: 5943 Zeilen
+- unfall 2021 ist über csv: 332 Zeilen
+- unfall 2022 ist über csv: 332 Zeilen
+- unfall 2023 ist über csv: 331 Zeilen
+- unfall 2024 ist über csv: 332 Zeilen
+
+## Summen der Titelzeilen mit Eurobetrag
+
+- bb 2020 nachtrag ohne Richtung (xlsx): 9.043.340.000 Euro aus 22 Zeilen
+- bb 2020 nachtrag A (xlsx): 15.215.633.100 Euro aus 4614 Zeilen
+- bb 2020 nachtrag E (xlsx): 6.172.293.100 Euro aus 1147 Zeilen
+- bb 2021 nachtrag ohne Richtung (xlsx): 8.637.300.000 Euro aus 22 Zeilen
+- bb 2021 nachtrag A (xlsx): 15.995.905.100 Euro aus 4579 Zeilen
+- bb 2021 nachtrag E (xlsx): 7.358.605.100 Euro aus 1167 Zeilen
+- bb 2021 soll ohne Richtung (xlsx): 8.637.300.000 Euro aus 22 Zeilen
+- bb 2021 soll A (xlsx): 15.481.068.300 Euro aus 4579 Zeilen
+- bb 2021 soll E (xlsx): 6.843.768.300 Euro aus 1167 Zeilen
+- bb 2022 soll ohne Richtung (xlsx): 9.705.100.000 Euro aus 22 Zeilen
+- bb 2022 soll A (xlsx): 15.158.694.400 Euro aus 4596 Zeilen
+- bb 2022 soll E (xlsx): 5.453.594.400 Euro aus 1189 Zeilen
+- bb 2023 soll ohne Richtung (xlsx): 10.438.590.000 Euro aus 24 Zeilen
+- bb 2023 soll A (xlsx): 16.654.683.800 Euro aus 4759 Zeilen
+- bb 2023 soll E (xlsx): 6.216.093.800 Euro aus 1213 Zeilen
+- bb 2024 nachtrag ohne Richtung (xlsx): 10.918.190.000 Euro aus 24 Zeilen
+- bb 2024 nachtrag A (xlsx): 16.741.109.300 Euro aus 4851 Zeilen
+- bb 2024 nachtrag E (xlsx): 5.822.919.300 Euro aus 1216 Zeilen
+- bb 2024 soll ohne Richtung (xlsx): 10.918.190.000 Euro aus 24 Zeilen
+- bb 2024 soll A (xlsx): 16.359.191.300 Euro aus 4765 Zeilen
+- bb 2024 soll E (xlsx): 5.441.001.300 Euro aus 1212 Zeilen
+- bb 2025 soll ohne Richtung (xlsx): 11.228.790.000 Euro aus 27 Zeilen
+- bb 2025 soll A (xlsx): 16.840.355.700 Euro aus 4845 Zeilen
+- bb 2025 soll E (xlsx): 5.611.565.700 Euro aus 1215 Zeilen
+- bb 2026 soll ohne Richtung (xlsx): 11.571.180.000 Euro aus 27 Zeilen
+- bb 2026 soll A (xlsx): 17.428.143.500 Euro aus 4781 Zeilen
+- bb 2026 soll E (xlsx): 5.856.963.500 Euro aus 1198 Zeilen
+- bb 2027 entwurf ohne Richtung (xlsx): 12.319.835.000 Euro aus 27 Zeilen
+- bb 2027 entwurf A (xlsx): 18.420.137.400 Euro aus 4842 Zeilen
+- bb 2027 entwurf E (xlsx): 6.100.302.400 Euro aus 1223 Zeilen
+- bb 2028 entwurf ohne Richtung (xlsx): 12.699.215.000 Euro aus 27 Zeilen
+- bb 2028 entwurf A (xlsx): 18.677.992.700 Euro aus 4883 Zeilen
+- bb 2028 entwurf E (xlsx): 5.978.777.700 Euro aus 1217 Zeilen
+- be 2020 nachtrag A (xlsx): 39.990.621.600 Euro aus 17077 Zeilen
+- be 2020 nachtrag E (xlsx): 39.990.621.600 Euro aus 5165 Zeilen
+- be 2020 soll A (xlsx): 31.020.770.600 Euro aus 17239 Zeilen
+- be 2020 soll E (xlsx): 31.020.770.600 Euro aus 5171 Zeilen
+- be 2021 soll A (xlsx): 32.277.325.400 Euro aus 17239 Zeilen
+- be 2021 soll E (xlsx): 32.277.325.400 Euro aus 5171 Zeilen
+- be 2022 nachtrag A (csv): 39.793.392.300 Euro aus 18015 Zeilen
+- be 2022 nachtrag E (csv): 39.793.392.300 Euro aus 5404 Zeilen
+- be 2022 soll A (xlsx): 38.711.526.300 Euro aus 18010 Zeilen
+- be 2022 soll E (xlsx): 38.711.526.300 Euro aus 5406 Zeilen
+- be 2023 nachtrag A (csv): 39.165.572.900 Euro aus 18013 Zeilen
+- be 2023 nachtrag E (csv): 39.165.572.900 Euro aus 5414 Zeilen
+- be 2023 soll A (xlsx): 37.907.748.900 Euro aus 18006 Zeilen
+- be 2023 soll E (xlsx): 37.907.748.900 Euro aus 5413 Zeilen
+- be 2024 nachtrag A (csv): 40.732.971.500 Euro aus 18367 Zeilen
+- be 2024 nachtrag E (csv): 40.732.971.500 Euro aus 5494 Zeilen
+- be 2024 soll A (csv): 39.281.053.500 Euro aus 18364 Zeilen
+- be 2024 soll E (csv): 39.281.053.500 Euro aus 5494 Zeilen
+- be 2025 nachtrag A (csv): 41.810.214.100 Euro aus 18392 Zeilen
+- be 2025 nachtrag E (csv): 41.810.214.100 Euro aus 5483 Zeilen
+- be 2025 soll A (csv): 40.506.204.100 Euro aus 18379 Zeilen
+- be 2025 soll E (csv): 40.506.204.100 Euro aus 5486 Zeilen
+- be 2026 soll A (csv): 45.528.278.000 Euro aus 18058 Zeilen
+- be 2026 soll E (csv): 45.528.278.000 Euro aus 5539 Zeilen
+- be 2027 soll A (csv): 46.547.214.900 Euro aus 18077 Zeilen
+- be 2027 soll E (csv): 46.547.214.900 Euro aus 5520 Zeilen
+- bund 2020 ist A (api-summe): 443.431.974.049 Euro aus 23 Zeilen
+- bund 2020 ist E (api-summe): 443.431.974.051 Euro aus 23 Zeilen
+- bund 2020 soll A (csv): 362.000.000.000 Euro aus 5145 Zeilen
+- bund 2020 soll E (csv): 362.000.000.000 Euro aus 1162 Zeilen
+- bund 2021 ist A (api-summe): 557.093.046.198 Euro aus 24 Zeilen
+- bund 2021 ist E (api-summe): 557.093.046.196 Euro aus 23 Zeilen
+- bund 2021 soll A (api): 572.725.714.000 Euro aus 4319 Zeilen
+- bund 2021 soll E (api): 572.725.714.000 Euro aus 598 Zeilen
+- bund 2022 ist ohne Richtung (pdf): 134.881.234.000 Euro aus 5 Zeilen
+- bund 2022 ist A (api-summe): 481.304.311.037 Euro aus 25 Zeilen
+- bund 2022 ist A (pdf): 46.873.700.000 Euro aus 72 Zeilen
+- bund 2022 ist E (api-summe): 481.304.311.033 Euro aus 24 Zeilen
+- bund 2022 ist E (pdf): 97.250.608.000 Euro aus 24 Zeilen
+- bund 2022 soll A (csv): 495.791.475.000 Euro aus 5463 Zeilen
+- bund 2022 soll E (csv): 495.791.475.000 Euro aus 1191 Zeilen
+- bund 2023 ist A (api-summe): 457.663.394.851 Euro aus 25 Zeilen
+- bund 2023 ist E (api-summe): 457.663.394.853 Euro aus 24 Zeilen
+- bund 2023 soll ohne Richtung (pdf): 37.170.000.000 Euro aus 4 Zeilen
+- bund 2023 soll A (csv): 812.497.741.000 Euro aus 5972 Zeilen
+- bund 2023 soll A (pdf): 55.432.438.000 Euro aus 43 Zeilen
+- bund 2023 soll E (csv): 811.364.468.000 Euro aus 1276 Zeilen
+- bund 2023 soll E (pdf): 10.683.871.000 Euro aus 10 Zeilen
+- bund 2024 ist A (api-summe): 474.753.727.610 Euro aus 25 Zeilen
+- bund 2024 ist E (api-summe): 474.753.727.610 Euro aus 24 Zeilen
+- bund 2024 soll ohne Richtung (pdf): 1.000.337.187.559.000 Euro aus 42 Zeilen
+- bund 2024 soll A (csv): 593.680.437.000 Euro aus 5998 Zeilen
+- bund 2024 soll A (pdf): 5.713.391.177.886.000 Euro aus 82 Zeilen
+- bund 2024 soll E (csv): 593.680.437.000 Euro aus 1284 Zeilen
+- bund 2024 soll E (pdf): 245.858.681.000 Euro aus 18 Zeilen
+- bund 2025 soll A (csv): 642.092.020.000 Euro aus 6124 Zeilen
+- bund 2025 soll E (csv): 642.092.020.000 Euro aus 1287 Zeilen
+- bund 2026 soll A (csv): 694.268.209.000 Euro aus 6144 Zeilen
+- bund 2026 soll E (csv): 694.268.209.000 Euro aus 1306 Zeilen
+- drv 2022 ist A (xlsx): 839.228.847.744 Euro aus 25 Zeilen
+- drv 2022 ist E (xlsx): 834.458.000.000 Euro aus 18 Zeilen
+- drv 2023 ist A (xlsx): 884.620.559.759 Euro aus 25 Zeilen
+- drv 2023 ist E (xlsx): 875.220.000.000 Euro aus 18 Zeilen
+- drv 2024 ist A (xlsx): 930.425.494.604 Euro aus 25 Zeilen
+- drv 2024 ist E (xlsx): 921.365.000.000 Euro aus 18 Zeilen
+- drv 2025 ist A (xlsx): 972.519.025.965 Euro aus 25 Zeilen
+- drv 2025 ist E (xlsx): 969.227.000.000 Euro aus 18 Zeilen
+- he 2026 soll A (csv): -47.823.109.500 Euro aus 4618 Zeilen
+- he 2026 soll E (csv): 47.823.109.500 Euro aus 1007 Zeilen
+- nw 2020 ist A (xls): 112.358.033.377 Euro aus 6265 Zeilen
+- nw 2020 ist E (xls): 98.326.790.709 Euro aus 1445 Zeilen
+- nw 2020 nachtrag A (xls): 86.121.882.800 Euro aus 6072 Zeilen
+- nw 2020 nachtrag E (xls): 74.204.716.800 Euro aus 1434 Zeilen
+- nw 2020 soll A (xls): 86.121.882.800 Euro aus 6070 Zeilen
+- nw 2020 soll E (xls): 74.204.716.800 Euro aus 1431 Zeilen
+- nw 2021 ist A (xls): 108.575.195.076 Euro aus 6851 Zeilen
+- nw 2021 ist E (xls): 94.007.980.856 Euro aus 1512 Zeilen
+- nw 2021 nachtrag A (xls): 90.425.631.500 Euro aus 6787 Zeilen
+- nw 2021 nachtrag E (xls): 77.809.245.500 Euro aus 1504 Zeilen
+- nw 2021 soll A (xls): 90.425.631.500 Euro aus 6786 Zeilen
+- nw 2021 soll E (xls): 77.809.245.500 Euro aus 1504 Zeilen
+- nw 2022 ist A (xls): 115.159.361.765 Euro aus 7231 Zeilen
+- nw 2022 ist E (xls): 101.410.325.704 Euro aus 1649 Zeilen
+- nw 2022 nachtrag A (xls): 95.697.587.500 Euro aus 7207 Zeilen
+- nw 2022 nachtrag E (xls): 81.147.491.500 Euro aus 1625 Zeilen
+- nw 2022 soll A (xls): 94.559.296.100 Euro aus 7054 Zeilen
+- nw 2022 soll E (xls): 80.491.200.100 Euro aus 1607 Zeilen
+- nw 2023 ist A (xls): 109.354.207.223 Euro aus 7963 Zeilen
+- nw 2023 ist E (xls): 97.129.910.825 Euro aus 1681 Zeilen
+- nw 2023 soll A (xls): 101.680.741.300 Euro aus 7713 Zeilen
+- nw 2023 soll E (xls): 87.772.795.300 Euro aus 1671 Zeilen
+- nw 2024 ist A (xls): 110.787.668.886 Euro aus 8027 Zeilen
+- nw 2024 ist E (xls): 97.703.230.720 Euro aus 1704 Zeilen
+- nw 2024 nachtrag A (xls): 109.294.749.800 Euro aus 8021 Zeilen
+- nw 2024 nachtrag E (xls): 96.304.753.800 Euro aus 1703 Zeilen
+- nw 2024 soll A (xls): 108.163.715.600 Euro aus 8007 Zeilen
+- nw 2024 soll E (xls): 96.095.719.600 Euro aus 1697 Zeilen
+- nw 2025 soll A (xls): 112.272.636.300 Euro aus 7845 Zeilen
+- nw 2025 soll E (xls): 98.649.940.300 Euro aus 1681 Zeilen
+- nw 2026 soll A (xls): 119.865.401.500 Euro aus 7746 Zeilen
+- nw 2026 soll E (xls): 104.779.015.500 Euro aus 1773 Zeilen
+- nw 2027 entwurf A (xls): 123.603.711.600 Euro aus 7608 Zeilen
+- nw 2027 entwurf E (xls): 107.489.655.600 Euro aus 1751 Zeilen
+- pflege 2020 ist A (xlsx): 162.500.000.000 Euro aus 23 Zeilen
+- pflege 2020 ist E (xlsx): 149.130.000.000 Euro aus 9 Zeilen
+- pflege 2021 ist A (xlsx): 176.840.000.000 Euro aus 23 Zeilen
+- pflege 2021 ist E (xlsx): 154.690.000.000 Euro aus 9 Zeilen
+- pflege 2022 ist A (xlsx): 195.600.000.000 Euro aus 25 Zeilen
+- pflege 2022 ist E (xlsx): 168.000.000.000 Euro aus 9 Zeilen
+- pflege 2023 ist A (xlsx): 195.200.000.000 Euro aus 25 Zeilen
+- pflege 2023 ist E (xlsx): 180.550.000.000 Euro aus 9 Zeilen
+- pflege 2024 ist A (xlsx): 221.350.000.000 Euro aus 24 Zeilen
+- pflege 2024 ist E (xlsx): 198.690.000.000 Euro aus 9 Zeilen
+- pflege 2025 ist A (xlsx): 240.647.430.000 Euro aus 25 Zeilen
+- pflege 2025 ist E (xlsx): 219.124.737.000 Euro aus 9 Zeilen
+- rp 2025 soll ohne Richtung (xlsx): 18.354.501.300 Euro aus 35 Zeilen
+- rp 2025 soll A (xlsx): 32.560.491.200 Euro aus 5882 Zeilen
+- rp 2025 soll E (xlsx): 14.205.989.900 Euro aus 1578 Zeilen
+- rp 2026 soll ohne Richtung (xlsx): 19.013.110.400 Euro aus 35 Zeilen
+- rp 2026 soll A (xlsx): 33.575.008.500 Euro aus 5879 Zeilen
+- rp 2026 soll E (xlsx): 14.561.898.100 Euro aus 1577 Zeilen
+- sh 2020 soll A (csv): 18.205.349.100 Euro aus 4278 Zeilen
+- sh 2020 soll E (csv): 15.908.215.700 Euro aus 1016 Zeilen
+- sh 2021 soll ohne Richtung (csv): 10.222.510.000 Euro aus 33 Zeilen
+- sh 2021 soll A (csv): 17.918.903.100 Euro aus 4812 Zeilen
+- sh 2021 soll E (csv): 7.696.393.100 Euro aus 1129 Zeilen
+- sh 2023 soll ohne Richtung (csv): 12.326.600.000 Euro aus 40 Zeilen
+- sh 2023 soll A (csv): 21.301.326.400 Euro aus 5956 Zeilen
+- sh 2023 soll E (csv): 8.974.726.400 Euro aus 1405 Zeilen
+- sh 2024 soll ohne Richtung (csv): 12.491.620.000 Euro aus 38 Zeilen
+- sh 2024 soll A (csv): 23.500.385.300 Euro aus 5464 Zeilen
+- sh 2024 soll E (csv): 11.008.765.300 Euro aus 1321 Zeilen
+- sh 2025 soll ohne Richtung (csv): 12.888.328.000 Euro aus 42 Zeilen
+- sh 2025 soll A (csv): 21.757.968.100 Euro aus 5484 Zeilen
+- sh 2025 soll E (csv): 8.869.640.100 Euro aus 1377 Zeilen
+- sh 2026 soll ohne Richtung (csv): 13.622.471.900 Euro aus 39 Zeilen
+- sh 2026 soll A (csv): 21.984.383.700 Euro aus 5360 Zeilen
+- sh 2026 soll E (csv): 8.416.058.900 Euro aus 1395 Zeilen
+- sh 2027 entwurf ohne Richtung (csv): 13.796.691.900 Euro aus 38 Zeilen
+- sh 2027 entwurf A (csv): 23.086.257.100 Euro aus 5098 Zeilen
+- sh 2027 entwurf E (csv): 9.365.885.000 Euro aus 1317 Zeilen
+- sn 2020 ist A (csv): 21.612.808.900 Euro aus 4759 Zeilen
+- sn 2020 ist E (csv): 21.372.863.500 Euro aus 1141 Zeilen
+- sn 2020 nachtrag A (csv): 21.381.997.600 Euro aus 4280 Zeilen
+- sn 2020 nachtrag E (csv): 21.381.997.600 Euro aus 1007 Zeilen
+- sn 2020 soll A (csv): 20.921.997.600 Euro aus 4278 Zeilen
+- sn 2020 soll E (csv): 20.921.997.600 Euro aus 1004 Zeilen
+- sn 2021 ist A (csv): 21.168.671.100 Euro aus 4869 Zeilen
+- sn 2021 ist E (csv): 21.251.440.200 Euro aus 1102 Zeilen
+- sn 2021 soll A (csv): 21.339.024.500 Euro aus 4276 Zeilen
+- sn 2021 soll E (csv): 21.339.024.500 Euro aus 889 Zeilen
+- sn 2022 ist A (csv): 23.347.224.300 Euro aus 4977 Zeilen
+- sn 2022 ist E (csv): 23.612.969.800 Euro aus 1121 Zeilen
+- sn 2022 soll A (csv): 21.841.476.900 Euro aus 4249 Zeilen
+- sn 2022 soll E (csv): 21.841.476.900 Euro aus 882 Zeilen
+- sn 2023 ist A (csv): 23.988.545.700 Euro aus 5313 Zeilen
+- sn 2023 ist E (csv): 24.403.113.000 Euro aus 1201 Zeilen
+- sn 2023 soll A (csv): 24.261.303.000 Euro aus 4424 Zeilen
+- sn 2023 soll E (csv): 24.261.303.000 Euro aus 792 Zeilen
+- sn 2024 ist A (csv): 25.332.456.000 Euro aus 5270 Zeilen
+- sn 2024 ist E (csv): 25.718.911.900 Euro aus 1194 Zeilen
+- sn 2024 soll A (csv): 25.083.152.600 Euro aus 4349 Zeilen
+- sn 2024 soll E (csv): 25.083.152.600 Euro aus 772 Zeilen
+- sn 2025 soll A (csv): 25.025.762.700 Euro aus 4822 Zeilen
+- sn 2025 soll E (csv): 25.025.762.700 Euro aus 990 Zeilen
+- sn 2026 soll A (csv): 25.177.764.800 Euro aus 4796 Zeilen
+- sn 2026 soll E (csv): 25.177.764.800 Euro aus 993 Zeilen
+- sn 2027 entwurf A (csv): 26.461.034.900 Euro aus 4914 Zeilen
+- sn 2027 entwurf E (csv): 26.461.034.900 Euro aus 1044 Zeilen
+- sn 2028 entwurf A (csv): 27.006.326.500 Euro aus 4899 Zeilen
+- sn 2028 entwurf E (csv): 27.006.326.500 Euro aus 1044 Zeilen
+- unfall 2021 ist ohne Richtung (csv): 267.703.615.360 Euro aus 332 Zeilen
+- unfall 2022 ist ohne Richtung (csv): 285.072.075.752 Euro aus 332 Zeilen
+- unfall 2023 ist ohne Richtung (csv): 305.452.407.887 Euro aus 331 Zeilen
+- unfall 2024 ist ohne Richtung (csv): 317.355.446.141 Euro aus 332 Zeilen
+
+## Dokumente
+
+- bb 2020 nachtrag tabular: ok, 5783 Zeilen, https://mdf.brandenburg.de/sixcms/media.php/9/Maschinenlesbarer%20Haushalt_NHH%202020.xlsx
+- bb 2021 nachtrag tabular: ok, 5768 Zeilen, https://mdf.brandenburg.de/sixcms/media.php/9/00_MaschinenlesbarerHaushalt_NHH%202021.xlsx
+- bb 2021 soll tabular: ok, 5768 Zeilen, https://mdf.brandenburg.de/sixcms/media.php/9/MaschinenlesbarerHaushalt_2021.xlsx
+- bb 2022 soll tabular: ok, 5807 Zeilen, https://mdf.brandenburg.de/sixcms/media.php/9/MaschinenlesbarerHaushalt%202022.xlsx
+- bb 2023 soll tabular: ok, 11997 Zeilen, https://mdf.brandenburg.de/sixcms/media.php/9/MaschinenlesbarerHaushalt%202023-24.xlsx
+- bb 2024 nachtrag tabular: ok, 6091 Zeilen, https://mdf.brandenburg.de/sixcms/media.php/9/MaschinenlesbarerHaushalt_2er%20NHH2024_b.xlsx
+- bb 2024 nachtrag tabular: ok, 6044 Zeilen, https://mdf.brandenburg.de/sixcms/media.php/9/MaschinenlesbarerHaushalt_NHH_2024_beschl.xlsx
+- bb 2025 soll tabular: ok, 12093 Zeilen, https://mdf.brandenburg.de/sixcms/media.php/9/MaschinenlesbarerHaushalt%202025-26.xlsx
+- bb 2027 entwurf tabular: ok, 12219 Zeilen, https://mdf.brandenburg.de/sixcms/media.php/9/MaschinenlesbarerHaushalt%202027%202028.xlsx
+- be 2020 nachtrag tabular: ok, 22242 Zeilen, https://www.berlin.de/sen/finanzen/dokumentendownload/haushalt/opendata_2020_1_nachtrag.xlsx
+- be 2020 soll tabular: ok, 44820 Zeilen, https://berlin.de/sen/finanzen/dokumentendownload/haushalt/doppelhaushalt_2020_2021.xlsx
+- be 2022 nachtrag tabular: ok, 46846 Zeilen, https://www.berlin.de/sen/finanzen/service/daten/doppelhaushalt_22_23_nachtrag.csv
+- be 2022 soll tabular: ok, 46835 Zeilen, https://www.berlin.de/sen/finanzen/service/daten/220707_opendata_22_23.xlsx
+- be 2024 nachtrag tabular: ok, 47736 Zeilen, https://www.berlin.de/sen/finanzen/service/daten/tabopendata_24_25_4_nachtrag.csv
+- be 2024 soll tabular: ok, 47723 Zeilen, https://www.berlin.de/sen/finanzen/service/daten/csv-opendata_doppelhaushalt_2024_2025.csv
+- be 2026 soll tabular: ok, 47194 Zeilen, https://www.berlin.de/sen/finanzen/service/daten/260223_doppelhaushalt_2026_2027.csv
+- bund 2020 soll bund_csv: ok, 6307 Zeilen, https://www.bundeshaushalt.de/static/daten/2020/soll/hh_2020_utf8.csv
+- bund 2021 soll bund_api: ok, 4917 Zeilen, https://www.bundeshaushalt.de/internalapi/budgetData?year=2021&quota=target&unit=single
+- bund 2022 soll bund_csv: ok, 6654 Zeilen, https://www.bundeshaushalt.de/static/daten/2022/soll/hh_2022_utf8.csv
+- bund 2023 soll bund_csv: ok, 7248 Zeilen, https://www.bundeshaushalt.de/static/daten/2023/soll/HH_2023.csv
+- bund 2024 soll bund_csv: ok, 7282 Zeilen, https://www.bundeshaushalt.de/static/daten/2024/soll/HH_2024_ALL.csv
+- bund 2024 soll pdf_text: partial, 452 Zeilen, https://www.bundeshaushalt.de/static/daten/2024/soll/epl60.pdf
+- bund 2025 soll bund_csv: ok, 7411 Zeilen, https://www.bundeshaushalt.de/static/daten/2025/soll/HH_2025_ALL.csv
+- bund 2026 soll bund_csv: ok, 7450 Zeilen, https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv
+- bund <NA> ist bund_api: ok, 240 Zeilen, https://www.bundeshaushalt.de/internalapi/budgetData?quota=actual&unit=single
+- bund-behoerden 2026 verzeichnis authorities_abbr: ok, 347 Zeilen, https://www.service.bund.de/SharedDocs/CSV/Abkuerzungsverzeichnis-des-Bundes-ODS.ods
+- bund-behoerden 2026 verzeichnis authorities_address: ok, 940 Zeilen, https://www.service.bund.de/SharedDocs/CSV/Anschriftenverzeichnis-CSV.csv
+- drv 2022 ist matrix: ok, 26 Zeilen, https://www.bmas.de/SharedDocs/Downloads/DE/Rente/tabellenanhang-rentenversicherungsbericht-2025.xlsx?__blob=publicationFile&v=1
+- drv 2022 ist matrix: ok, 18 Zeilen, https://www.bmas.de/SharedDocs/Downloads/DE/Rente/tabellenanhang-rentenversicherungsbericht-2025.xlsx?__blob=publicationFile&v=1
+- drv 2023 ist matrix: ok, 78 Zeilen, https://www.bmas.de/SharedDocs/Downloads/DE/Rente/tabellenanhang-rentenversicherungsbericht-2026.xlsx?__blob=publicationFile&v=3
+- drv 2023 ist matrix: ok, 54 Zeilen, https://www.bmas.de/SharedDocs/Downloads/DE/Rente/tabellenanhang-rentenversicherungsbericht-2026.xlsx?__blob=publicationFile&v=3
+- he 2026 soll tabular: ok, 5625 Zeilen, https://opendata.hessen.de/dataset/2ff02078-380a-4f0e-b731-85721d542822/resource/06d734a1-b20e-4aaa-9d2b-c6c22beb400b/download/gesamtband-haushalt-2026-maschinell-auslesbar.csv
+- nw 2020 ist tabular: ok, 7710 Zeilen, https://www.haushalt.fm.nrw.de/daten/haushaltsrechnung/hh2020.ges/daten/pdf/2020/Haushaltsrechnung-2020-Rohdaten.xls
+- nw 2020 nachtrag tabular: ok, 7505 Zeilen, https://www.haushalt.fm.nrw.de/daten/hh2020_1.ges/daten/pdf/2020/HHP-2020N1R-Rohdaten.xls
+- nw 2020 nachtrag tabular: ok, 7506 Zeilen, https://www.haushalt.fm.nrw.de/daten/hh2020_2.ges/daten/pdf/2020/HHP-2020N2R-Rohdaten.xls
+- nw 2020 soll tabular: ok, 7501 Zeilen, https://www.haushalt.fm.nrw.de/daten/hh2020.ges/daten/pdf/2020/HHP-2020R-Rohdaten.xls
+- nw 2021 ist tabular: ok, 8363 Zeilen, https://www.haushalt.fm.nrw.de/daten/haushaltsrechnung/hh2021.ges/daten/pdf/2021/Haushaltsrechnung-2021-Rohdaten.xls
+- nw 2021 nachtrag tabular: ok, 8291 Zeilen, https://www.haushalt.fm.nrw.de/daten/hh2021_1.ges/daten/pdf/2021/HHP-2021N1R-Rohdaten.xls
+- nw 2021 soll tabular: ok, 8290 Zeilen, https://www.haushalt.fm.nrw.de/daten/hh2021.ges/daten/pdf/2021/Haushaltsplan_2021_Rohdaten.xls
+- nw 2022 ist tabular: ok, 8880 Zeilen, https://www.haushalt.fm.nrw.de/daten/haushaltsrechnung/hh2022.ges/daten/pdf/2022/Haushaltsrechnung-2022-Rohdaten.xls
+- nw 2022 nachtrag tabular: ok, 8832 Zeilen, https://www.haushalt.fm.nrw.de/daten/hh2022_1.ges/daten/pdf/2022/HHP-2022N1R-Rohdaten.xls
+- nw 2022 soll tabular: ok, 8661 Zeilen, https://www.haushalt.fm.nrw.de/daten/hh2022.ges/daten/pdf/2022/Haushaltsplan_2022_Rohdaten.xls
+- nw 2023 ist tabular: ok, 9644 Zeilen, https://www.haushalt.fm.nrw.de/daten/haushaltsrechnung/hh2023.ges/daten/pdf/2023/Haushaltsrechnung-2023-Rohdaten.xls
+- nw 2023 soll tabular: ok, 9384 Zeilen, https://www.haushalt.fm.nrw.de/daten/hh2023.ges/daten/pdf/2023/Haushaltsplan_2023_Rohdaten.xls
+- nw 2024 ist tabular: ok, 9731 Zeilen, https://www.haushalt.fm.nrw.de/daten/haushaltsrechnung/hh2024.ges/daten/pdf/2024/Haushaltsrechnung-2024-Rohdaten.xls
+- nw 2024 nachtrag tabular: ok, 9724 Zeilen, https://www.haushalt.fm.nrw.de/daten/hh2024_1.ges/daten/pdf/2024/HHP-2024N1R-Rohdaten.xls
+- nw 2024 soll tabular: ok, 9704 Zeilen, https://www.haushalt.fm.nrw.de/daten/hh2024.ges/daten/pdf/2024/Haushaltsplan_2024_Rohdaten.xls
+- nw 2025 soll tabular: ok, 9526 Zeilen, https://www.haushalt.fm.nrw.de/daten/hh2025.ges/daten/pdf/2025/Haushaltsplan_2025_Rohdaten.xls
+- nw 2026 soll tabular: ok, 9519 Zeilen, https://www.haushalt.fm.nrw.de/daten/hh2026.ges/daten/pdf/2026/Haushaltsplan_2026_Rohdaten.xls
+- nw 2027 entwurf tabular: ok, 9359 Zeilen, https://www.haushalt.fm.nrw.de/daten/hh2027.ges/daten/pdf/2027/Haushaltsplanentwurf_2027_Rohdaten.xls
+- pflege 2020 ist matrix: ok, 64 Zeilen, https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/Pflegeversicherung/Finanzentwicklung/03-Finanzentwicklung-der-sozialen-Pflegeversicherung__2025.xlsx
+- pflege 2022 ist matrix: ok, 135 Zeilen, https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/Pflegeversicherung/Finanzentwicklung/03-Finanzentwicklung-der-sozialen-Pflegeversicherung__2025.xlsx
+- rp 2025 soll tabular: ok, 14986 Zeilen, https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushalt_2025_2026/RP_DHH_2025_2026.xlsx
+- sh 2020 soll tabular: ok, 5294 Zeilen, https://opendata.schleswig-holstein.de/data/fm/Haushalt_2020.csv
+- sh 2021 soll tabular: ok, 5974 Zeilen, https://opendata.schleswig-holstein.de/data/fm/Titelliste_2021.csv
+- sh 2023 soll tabular: ok, 7401 Zeilen, https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HH2023/Haushaltcsv.csv?__blob=publicationFile&v=1
+- sh 2024 soll tabular: ok, 6823 Zeilen, https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HHE2024/hh2024csv.csv?__blob=publicationFile&v=5
+- sh 2025 soll tabular: ok, 6903 Zeilen, https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HHE2025/hh2025csv.csv?__blob=publicationFile&v=5
+- sh 2026 soll tabular: ok, 6794 Zeilen, https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HHE2026/hh2026csv.csv?__blob=publicationFile&v=5
+- sh 2027 entwurf tabular: ok, 6453 Zeilen, https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HHE2027/hh2027csv.csv?__blob=publicationFile&v=1
+- sn 2020 ist tabular: ok, 5900 Zeilen, https://www.finanzen.sachsen.de/download/Ist_2020.csv
+- sn 2020 nachtrag tabular: ok, 5287 Zeilen, https://www.finanzen.sachsen.de/download/Sachsen_NHH_2020.csv
+- sn 2020 soll tabular: ok, 5282 Zeilen, https://www.finanzen.sachsen.de/download/190116_Sachsen_DHH_2019_2020.csv
+- sn 2021 ist tabular: ok, 5971 Zeilen, https://www.finanzen.sachsen.de/download/Ist_2021.csv
+- sn 2021 soll tabular: ok, 10296 Zeilen, https://www.finanzen.sachsen.de/download/Sachsen_DHH_2021_2022neu.csv
+- sn 2022 ist tabular: ok, 6098 Zeilen, https://www.finanzen.sachsen.de/download/Ist_2022.csv
+- sn 2023 ist tabular: ok, 6514 Zeilen, https://www.finanzen.sachsen.de/download/Ist_2023.csv
+- sn 2023 soll tabular: ok, 10337 Zeilen, https://www.finanzen.sachsen.de/download/Sachsen_DHH_2023_2024.csv
+- sn 2024 ist tabular: ok, 6464 Zeilen, https://www.finanzen.sachsen.de/download/Ist_2024.csv
+- sn 2025 soll tabular: ok, 11601 Zeilen, https://www.finanzen.sachsen.de/download/Sachsen_DHH_2025_2026.csv
+- sn 2027 entwurf tabular: ok, 11901 Zeilen, https://www.finanzen.sachsen.de/download/DHH_2027_2028_Sachsen_RegE.csv
+- unfall 2021 ist tabular: ok, 332 Zeilen, https://www.bmas.de/SharedDocs/Downloads/DE/Soziales/Unfallversicherung/6-rechnungsergebnisse.csv?__blob=publicationFile&v=2
+- unfall 2022 ist tabular: ok, 332 Zeilen, https://www.bmas.de/SharedDocs/Downloads/DE/Soziales/Unfallversicherung/6-rechnungsergebnisse-2022.csv?__blob=publicationFile&v=2
+- unfall 2023 ist tabular: ok, 331 Zeilen, https://www.bmas.de/SharedDocs/Downloads/DE/Soziales/Unfallversicherung/6-rechnungsergebnisse-2023.csv?__blob=publicationFile&v=2
+- unfall 2024 ist tabular: ok, 332 Zeilen, https://www.bmas.de/SharedDocs/Downloads/DE/Soziales/Unfallversicherung/6-rechnungsergebnisse-2024.csv?__blob=publicationFile&v=2
+
+## Lücken
+
+- ba 2020 soll: Die Einzelheftsuche der BA-Statistik listet Haushaltspläne erst ab 2022. Der naheliegende Pfad haushaltsplan-d-0-202012-pdf.pdf antwortet mit HTTP 404. (https://statistik.arbeitsagentur.de/SiteGlobals/Forms/Suche/Einzelheftsuche/Einzelheftsuche_Formular.html?topic_f=abrechnung-haushaltsplan)
+- ba 2021 soll: Die Einzelheftsuche listet Haushaltspläne erst ab 2022. Der naheliegende Pfad haushaltsplan-d-0-202112-pdf.pdf antwortet mit HTTP 404. (https://statistik.arbeitsagentur.de/SiteGlobals/Forms/Suche/Einzelheftsuche/Einzelheftsuche_Formular.html?topic_f=abrechnung-haushaltsplan)
+- ba 2022 soll: Amtlicher Haushaltsplan als PDF. Der PDF-Parser liefert an diesem Layout keine verwertbaren Titelzeilen (Kapitel ohne vierstellige Nummer, Titel wie 1/099 01, Beträge in TEUR). Am Plan 2025 blieb eine Fehlzeile mit Betrag 0. Die Datei wird nicht als Erfolg gespeichert. (https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202212/iiia5/abrechnung-haushaltsplan/haushaltsplan-d-0-202212-pdf.pdf?__blob=publicationFile&v=1)
+- ba 2023 soll: Amtlicher Haushaltsplan als PDF, gleiches unlesbares Layout wie der geprüfte Plan 2025. Keine Titelzeilen übernommen. (https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202312/iiia5/abrechnung-haushaltsplan/haushaltsplan-d-0-202312-pdf.pdf?__blob=publicationFile&v=1)
+- ba 2024 soll: Amtlicher Haushaltsplan als PDF, gleiches unlesbares Layout wie der geprüfte Plan 2025. Keine Titelzeilen übernommen. (https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202412/iiia5/abrechnung-haushaltsplan/haushaltsplan-d-0-202412-pdf.pdf?__blob=publicationFile&v=1)
+- ba 2025 soll: Amtlicher Haushaltsplan als PDF, 192 Seiten. Der PDF-Parser ergibt eine Fehlzeile (Titel 68101, Betrag 0) und falsche Stellentreffer. Keine belastbaren Beträge. (https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202512/iiia5/abrechnung-haushaltsplan/haushaltsplan-d-0-202512-pdf.pdf?__blob=publicationFile&v=1)
+- ba 2026 soll: Amtlicher Haushaltsplan als PDF in derselben Reihe. Das Layout entspricht dem geprüften Plan 2025 und wird vom PDF-Parser nicht als Titelzeilen gelesen. (https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202612/iiia5/abrechnung-haushaltsplan/haushaltsplan-d-0-202612-pdf.pdf?__blob=publicationFile&v=1)
+- ba 2020 ist: Amtliche Jahresrechnung als PDF. Die Jahresrechnung 2024 derselben Reihe ergibt 16 Fehlzeilen mit Eurobeträgen im zweistelligen Bereich statt der Milliardenansätze. Das PDF wird nicht gespeichert. (https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202012/iiia5/abrechnung-jahresrechnung/jahresrechnung-d-0-202012-pdf.pdf?__blob=publicationFile&v=1)
+- ba 2021 ist: Amtliche Jahresrechnung als PDF, gleiches unlesbares Layout wie die geprüfte Jahresrechnung 2024. (https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202112/iiia5/abrechnung-jahresrechnung/jahresrechnung-d-0-202112-pdf.pdf?__blob=publicationFile&v=1)
+- ba 2022 ist: Amtliche Jahresrechnung als PDF, gleiches unlesbares Layout wie die geprüfte Jahresrechnung 2024. (https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202212/iiia5/abrechnung-jahresrechnung/jahresrechnung-d-0-202212-pdf.pdf?__blob=publicationFile&v=1)
+- ba 2023 ist: Amtliche Jahresrechnung als PDF, gleiches unlesbares Layout wie die geprüfte Jahresrechnung 2024. (https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202312/iiia5/abrechnung-jahresrechnung/jahresrechnung-d-0-202312-pdf.pdf?__blob=publicationFile&v=1)
+- ba 2024 ist: Amtliche Jahresrechnung als PDF geprüft. Der Parser erkennt die Einheit nicht als TEUR und zieht 16 Fehlzeilen (zum Beispiel Insolvenzgeld als 41 Euro). Keine Beträge übernommen. (https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202412/iiia5/abrechnung-jahresrechnung/jahresrechnung-d-0-202412-pdf.pdf?__blob=publicationFile&v=1)
+- ba 2025 ist: In der Einzelheftsuche der Jahresrechnungen sind nur die Jahre 2020 bis 2024 gelistet. Eine Jahresrechnung 2025 ist dort nicht veröffentlicht. (https://statistik.arbeitsagentur.de/SiteGlobals/Forms/Suche/Einzelheftsuche/Einzelheftsuche_Formular.html?topic_f=abrechnung-jahresrechnung)
+- ba 2026 ist: Eine Jahresrechnung 2026 kann noch nicht vorliegen. Der Pfad jahresrechnung-d-0-202612-pdf.pdf antwortet mit HTTP 404. (https://statistik.arbeitsagentur.de/SiteGlobals/Forms/Suche/Einzelheftsuche/Einzelheftsuche_Formular.html?topic_f=abrechnung-jahresrechnung)
+- ba 2025 ist: Die monatliche Abrechnung r906iii liegt als xlsx vor, das erste Blatt ist ein leeres verstecktes SAP-Blatt. Die Haushaltspositionen stehen auf späteren Blättern und werden vom Tabellenparser nicht gelesen. Die Datei ersetzt die Jahresrechnung nicht. (https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202512/iiia5/abrechnung-r906iii/r906iii-d-0-202512-xlsx.xlsx?__blob=publicationFile&v=1)
+- bb 2020 soll: Der ursprüngliche Doppelhaushalt 2019/2020 ist nur als PDF-Einzelpläne veröffentlicht. Maschinenlesbar liegt der Nachtrag 2020 vor, nicht der Stammhaushalt. Eine Stichprobe eines PDF-Einzelplans liefert keine Titelzeilen (Titel und Betrag stehen in einer Zeile). (https://mdf.brandenburg.de/mdf/de/themen/haushalt-und-finanzen/landeshaushalt/landeshaushalte-haushaltsplaene-und-rechnungen/)
+- bb 2020 ist: Haushaltsrechnung 2020 nur als PDF, keine Tabelle. Der PDF-Parser liest diese Titelzeilen nicht. (https://mdf.brandenburg.de/sixcms/media.php/9/Haushaltsrechnung%202020.pdf)
+- bb 2021 ist: Haushaltsrechnung 2021 nur als PDF, keine Tabelle. (https://mdf.brandenburg.de/sixcms/media.php/9/Haushaltsrechnung%202021.pdf)
+- bb 2022 ist: Haushaltsrechnung 2022 nur als PDF, keine Tabelle. (https://mdf.brandenburg.de/sixcms/media.php/9/Haushaltsrechnung%202022.pdf)
+- bb 2023 ist: Haushaltsrechnung 2023 nur als PDF, keine Tabelle. (https://mdf.brandenburg.de/sixcms/media.php/9/Haushaltsrechnung%202023.pdf)
+- bb 2024 ist: Haushaltsrechnung 2024 nur als PDF, keine Tabelle. (https://mdf.brandenburg.de/sixcms/media.php/9/Haushaltsrechnung%202024.pdf)
+- be 2020 ist: Die Open-Data-Haushalte führen BetragTyp nur mit dem Wert Soll. Eine tabellarische Haushaltsrechnung liegt im GovData-Abbild von Berlin Open Data nicht. (https://www.berlin.de/sen/finanzen/haushalt/)
+- be 2021 ist: Keine tabellarische Haushaltsrechnung im GovData-Abbild von Berlin Open Data. Die Open-Data-Pläne enthalten nur Soll. (https://www.berlin.de/sen/finanzen/haushalt/)
+- be 2022 ist: Keine tabellarische Haushaltsrechnung im GovData-Abbild von Berlin Open Data. Die Open-Data-Pläne enthalten nur Soll. (https://www.berlin.de/sen/finanzen/haushalt/)
+- be 2023 ist: Keine tabellarische Haushaltsrechnung im GovData-Abbild von Berlin Open Data. Die Open-Data-Pläne enthalten nur Soll. (https://www.berlin.de/sen/finanzen/haushalt/)
+- be 2024 ist: Keine tabellarische Haushaltsrechnung im GovData-Abbild von Berlin Open Data. Die Open-Data-Pläne enthalten nur Soll. (https://www.berlin.de/sen/finanzen/haushalt/)
+- be 2025 ist: Keine tabellarische Haushaltsrechnung im GovData-Abbild von Berlin Open Data. Die Open-Data-Pläne enthalten nur Soll. (https://www.berlin.de/sen/finanzen/haushalt/)
+- bund 2024 soll: PDF-Text ohne stabile Titelzeilen (https://www.bundeshaushalt.de/static/daten/2024/soll/epl14.pdf)
+- bw 2020 soll: Staatshaushaltsplan 2020/2021 nur als PDF-Einzelpläne. Open Data Baden-Württemberg führt unter diesem Titel den Gemeindehaushalt der Stadt Karlsruhe, nicht den Landeshaushalt. Stichprobe Einzelplan 11 (2025/2026) ergibt 0 Titelzeilen; Titel, Funktion und Beträge in Tsd. EUR stehen in einer Zeile. (https://fm.baden-wuerttemberg.de/de/landesfinanzen/landeshaushalt-archiv/haushaltsplaene-seit-2015/haushalt-2021/2021)
+- bw 2021 soll: Derselbe PDF-Doppelhaushalt 2020/2021, keine Tabelle. (https://fm.baden-wuerttemberg.de/de/landesfinanzen/landeshaushalt-archiv/haushaltsplaene-seit-2015/haushalt-2021/2021)
+- bw 2020 nachtrag: 1. und 2. Nachtrag 2020/2021 nur als PDF. Dateien N2020-21.pdf und 2N2020-21.pdf auf derselben Archivseite. (https://fm.baden-wuerttemberg.de/fileadmin/redaktion/m-fm/intern/Bilder/Haushalt_Finanzen_Steuern/Haushalt_2022/Haushaltsplan_20-21/N2020-21.pdf)
+- bw 2021 nachtrag: 1. und 2. Nachtrag 2020/2021 sowie 3. Nachtrag 2021 nur als PDF (N2020-21.pdf, 2N2020-21.pdf, 3N2020-21.pdf). (https://fm.baden-wuerttemberg.de/fileadmin/redaktion/m-fm/intern/Bilder/Haushalt_Finanzen_Steuern/Haushalt_2022/Haushaltsplan_20-21/3N2020-21.pdf)
+- bw 2022 soll: Staatshaushaltsplan 2022 nur als PDF-Einzelpläne. Auf der Seite ist kein Nachtrag verlinkt. (https://fm.baden-wuerttemberg.de/de/landesfinanzen/landeshaushalt-archiv/haushaltsplaene-seit-2015/haushalt-2022)
+- bw 2023 soll: Staatshaushaltsplan 2023/2024 nur als PDF-Einzelpläne. Auf der Seite ist kein Nachtrag verlinkt. (https://fm.baden-wuerttemberg.de/de/landesfinanzen/landeshaushalt-archiv/haushaltsplaene-seit-2015/haushalt-2023/2024)
+- bw 2024 soll: Derselbe PDF-Doppelhaushalt 2023/2024, keine Tabelle. (https://fm.baden-wuerttemberg.de/de/landesfinanzen/landeshaushalt-archiv/haushaltsplaene-seit-2015/haushalt-2023/2024)
+- bw 2025 soll: Staatshaushaltsplan 2025/2026 nur als PDF-Vorheft und PDF-Einzelpläne. (https://fm.baden-wuerttemberg.de/de/landesfinanzen/landeshaushalt-2025/2026/einzelplaene)
+- bw 2026 soll: Derselbe PDF-Doppelhaushalt 2025/2026, keine Tabelle. (https://fm.baden-wuerttemberg.de/de/landesfinanzen/landeshaushalt-2025/2026/einzelplaene)
+- bw 2025 nachtrag: Nachtragshaushalt 2025/2026 nur als PDF. (https://fm.baden-wuerttemberg.de/fileadmin/redaktion/m-fm/intern/Bilder/Haushalt_Finanzen_Steuern/Haushalt_25_26/Nachtrag_2025-26.pdf)
+- bw 2026 nachtrag: Dieselbe PDF des Nachtrags 2025/2026. (https://fm.baden-wuerttemberg.de/fileadmin/redaktion/m-fm/intern/Bilder/Haushalt_Finanzen_Steuern/Haushalt_25_26/Nachtrag_2025-26.pdf)
+- bw 2027 entwurf: Regierungsentwurf 2027 nur als PDF-Vorheft und PDF-Einzelpläne. (https://fm.baden-wuerttemberg.de/de/landesfinanzen/landeshaushalt-2027)
+- bw 2020 ist: Haushaltsrechnung 2020 nur als PDF. (https://fm.baden-wuerttemberg.de/fileadmin/redaktion/m-fm/intern/Dateien_Downloads/Haushalt_Finanzen/Haushaltsrechnungen/Haushaltsrechnung_2021/haushaltsrechnung_2020.pdf)
+- bw 2021 ist: Haushaltsrechnung 2021 nur als PDF. (https://fm.baden-wuerttemberg.de/fileadmin/redaktion/m-fm/intern/Dateien_Downloads/Haushalt_Finanzen/Haushaltsrechnungen/Haushaltsrechnung_2021/2021_Haushaltsrechnung_des_Landes_BW_gesamt.pdf)
+- bw 2022 ist: Haushaltsrechnung 2022 nur als PDF. (https://fm.baden-wuerttemberg.de/fileadmin/redaktion/m-fm/intern/Dateien_Downloads/Haushalt_Finanzen/Haushaltsrechnungen/Haushaltsrechnung-2022.pdf)
+- bw 2023 ist: Haushaltsrechnung 2023 nur als PDF. (https://fm.baden-wuerttemberg.de/fileadmin/redaktion/m-fm/intern/Dateien_Downloads/Haushalt_Finanzen/Haushaltsrechnungen/Haushaltsrechnung_2021/Haushaltsrechnung_2023.pdf)
+- bw 2024 ist: Haushaltsrechnung 2024 nur als PDF. Eine Rechnung 2025 ist auf der Archivseite nicht verlinkt. (https://fm.baden-wuerttemberg.de/fileadmin/redaktion/m-fm/intern/Dateien_Downloads/Haushalt_Finanzen/Haushaltsrechnungen/Haushaltsrechnung_2024.pdf)
+- by 2020 soll: Doppelhaushalt 2019/2020 nur als PDF-Einzelpläne. open.bydata und GovData haben keinen Staatshaushalt als Tabelle. Stichprobe Einzelplan 11 (Haushalt 2023) ergibt 0 Titelzeilen; Beträge stehen in Tsd. € in derselben Zeile wie der Titel. (https://www.stmfh.bayern.de/haushalt/staatshaushalt_2019/)
+- by 2020 nachtrag: Nachtragsplan 2019/2020 und 2. Nachtragsplan 2020 nur als PDF (Nachtrag.pdf und Nachtrag2.pdf). (https://www.stmfh.bayern.de/haushalt/staatshaushalt_2019/Nachtrag2.pdf)
+- by 2021 soll: Haushaltsplan 2021 nur als PDF-Einzelpläne. Ein Nachtrag ist auf der Übersichtsseite nicht verlinkt. (https://www.stmfh.bayern.de/haushalt/staatshaushalt_2021/)
+- by 2022 soll: Haushaltsplan 2022 nur als PDF-Einzelpläne. Ein Nachtrag ist auf der Übersichtsseite nicht verlinkt. (https://www.stmfh.bayern.de/haushalt/2022/)
+- by 2023 soll: Haushaltsplan 2023 nur als PDF, einschließlich Gesamthaushalt.pdf. Ein Nachtrag ist nicht verlinkt. (https://www.stmfh.bayern.de/haushalt/2023/Gesamthaushalt.pdf)
+- by 2024 soll: Doppelhaushalt 2024/2025 nur als PDF, einschließlich Gesamthaushalt.pdf. (https://www.stmfh.bayern.de/haushalt/2025/Gesamthaushalt.pdf)
+- by 2025 soll: Derselbe PDF-Doppelhaushalt 2024/2025. (https://www.stmfh.bayern.de/haushalt/2025/Gesamthaushalt.pdf)
+- by 2025 nachtrag: Nachtragsplan 2025 nur als PDF. (https://www.stmfh.bayern.de/haushalt/2025/Nachtrag.pdf)
+- by 2026 soll: Doppelhaushalt 2026/2027 nur als PDF, einschließlich Gesamthaushalt.pdf. Das Haushaltsgesetz ist beschlossen; der Nachtrag daneben ist ein Entwurf. (https://www.stmfh.bayern.de/haushalt/20262027e/Gesamthaushalt.pdf)
+- by 2027 soll: Derselbe PDF-Doppelhaushalt 2026/2027. (https://www.stmfh.bayern.de/haushalt/20262027e/Gesamthaushalt.pdf)
+- by 2027 entwurf: Nachtragsentwurf 2027 nur als PDF, nicht als beschlossener Nachtrag. (https://www.stmfh.bayern.de/haushalt/20262027e/Nachtrag.pdf)
+- by 2020 ist: Haushaltsrechnung 2020 nur als PDF-Einzelpläne und Abschlussbericht. (https://www.stmfh.bayern.de/haushalt/haushaltsrechnungen/2020/)
+- by 2021 ist: Haushaltsrechnung 2021 nur als PDF. (https://www.stmfh.bayern.de/haushalt/haushaltsrechnungen/2021/)
+- by 2022 ist: Haushaltsrechnung 2022 nur als PDF. (https://www.stmfh.bayern.de/haushalt/haushaltsrechnungen/2022/)
+- by 2023 ist: Haushaltsrechnung 2023 nur als PDF. (https://www.stmfh.bayern.de/haushalt/haushaltsrechnungen/2023/)
+- by 2024 ist: Haushaltsrechnung 2024 nur als PDF. (https://www.stmfh.bayern.de/haushalt/haushaltsrechnungen/2024/)
+- by 2025 ist: Haushaltsrechnung 2025 nur als PDF. (https://www.stmfh.bayern.de/haushalt/haushaltsrechnungen/2025/)
+- drv 2020 soll: Ein zentraler Haushaltsplan der gesetzlichen Rentenversicherung ist nicht als maschinelle Datei veröffentlicht. Einzelne Rentenversicherungsträger werden nicht abgegriffen. (https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Traeger/Bund/Wir_ueber_uns_und_Presse/vorwort_haushaltsplan.pdf?__blob=publicationFile&v=3)
+- drv 2021 soll: Kein zentraler maschineller Haushaltsplan. Veröffentlichungen einzelner Träger werden nicht gesammelt. (https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Traeger/Bund/Wir_ueber_uns_und_Presse/vorwort_haushaltsplan.pdf?__blob=publicationFile&v=3)
+- drv 2022 soll: Kein zentraler maschineller Haushaltsplan. Veröffentlichungen einzelner Träger werden nicht gesammelt. (https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Traeger/Bund/Wir_ueber_uns_und_Presse/vorwort_haushaltsplan.pdf?__blob=publicationFile&v=3)
+- drv 2023 soll: Kein zentraler maschineller Haushaltsplan. Veröffentlichungen einzelner Träger werden nicht gesammelt. (https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Traeger/Bund/Wir_ueber_uns_und_Presse/vorwort_haushaltsplan.pdf?__blob=publicationFile&v=3)
+- drv 2024 soll: Die DRV Bund veröffentlicht ein Vorwort mit Gesamtübersicht zum Haushaltsplan 2024 als Fließtext-PDF in TEUR, nicht den Titelplan. Der PDF-Parser ist dafür nicht ausgelegt. Regionale Träger werden nicht einzeln abgegriffen. (https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Traeger/Bund/Wir_ueber_uns_und_Presse/vorwort_haushaltsplan.pdf?__blob=publicationFile&v=3)
+- drv 2025 soll: Kein zentraler maschineller Haushaltsplan für 2025 gefunden. Geratene Dateinamen des Vorworts antworten mit HTTP 404. (https://www.deutsche-rentenversicherung.de/Bund/DE/Ueber-uns/Selbstverwaltung/Vertreterversammlung/2024/04-12-2024)
+- drv 2026 soll: Die Vertreterversammlung hat den Haushaltsplan 2026 beraten. Eine zentrale Titeldatei ist nicht veröffentlicht. (https://www.deutsche-rentenversicherung.de/Bund/DE/Ueber-uns/Selbstverwaltung/Vertreterversammlung/2025/09-12-2025)
+- drv 2020 ist: Der statistische und finanzielle Bericht verlinkt auf der BMAS-Seite nur das Excel 2024. Geratene Dateinamen für 2020 liefern einen leeren Body. Der Rentenversicherungsbericht 2020 liegt nur als PDF vor, ohne CSV. (https://www.bmas.de/SharedDocs/Downloads/DE/Rente/rentenversicherungsbericht-2020.pdf?__blob=publicationFile&v=2)
+- drv 2021 ist: Weder der statistische und finanzielle Bericht noch ein Tabellenanhang des Rentenversicherungsberichts ist für 2021 verlinkt. Die Berichtsseite rentenversicherungsbericht-2021 antwortet mit HTTP 404. (https://www.bmas.de/DE/Service/Statistiken-Open-Data/Statistischer-und-finanzieller-Bericht-der-gesetzlichen-Rentenversicherung/statistischer-und-finanzieller-bericht-gesetzlichen-rentenversicherung-art.html)
+- drv 2023 ist: Titelpläne einzelner Rentenversicherungsträger werden nicht gesammelt. Die gespeicherte Übersicht ist der Tabellenanhang des Rentenversicherungsberichts 2026, Blätter A6.1 und A6.2, in Mio. Euro, getrennt nach allgemeiner und knappschaftlicher Versicherung. Die Summenspalte der gesamten gesetzlichen Rentenversicherung ist die Summe dieser beiden Zweige und wird nicht noch einmal gespeichert. (https://www.bmas.de/SharedDocs/Downloads/DE/Rente/tabellenanhang-rentenversicherungsbericht-2026.xlsx?__blob=publicationFile&v=3)
+- drv 2026 ist: Die unterjährige BMAS-Übersicht (Haushaltsjahr 2026 bis Oktober, kumuliert, in 1.000 Euro) ist ein einseitiges PDF. Der PDF-Parser erkennt die Einheit, zieht aber keine Titelzeilen. (https://www.bmas.de/SharedDocs/Downloads/DE/Soziale-Sicherung/einnahmen-und-ausgaben-der-gesetzlichen-rentenversicherung-grv.pdf?__blob=publicationFile&v=99)
+- gkv 2020 ist: Die endgültige KJ1-Rechnung ist nur als PDF veröffentlicht. Der PDF-Parser zieht aus der geprüften KJ1 2024 keine Zeilen. Ein Jahres-Excel für 2020 ist auf der BMG-Seite nicht verlinkt. Einzelne Krankenkassen werden nicht abgegriffen. (https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/GKV/Finanzergebnisse/KJ1_2020_Internet.pdf)
+- gkv 2020 ist: Die Jahresrechnung des Gesundheitsfonds 2020 steht in der PDF-Übersicht 2016 bis 2021 (in Euro). Der PDF-Parser erkennt „in €“ nicht als Einheit und die vierstelligen Schlüsselnummern nicht als Titel. Keine Zeilen. (https://www.bundesamtsozialesicherung.de/fileadmin/redaktion/Gesundheitsfonds/20220601UEbersicht_Endgueltige_RE2016-2021.pdf)
+- gkv 2021 ist: KJ1 2021 nur als PDF. Dieselbe Prüfung wie KJ1 2024 ergibt keine Titelzeilen. Kein Jahres-Excel auf der BMG-Seite. (https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/GKV/Finanzergebnisse/KJ1_2021_KA_bf.pdf)
+- gkv 2021 ist: Gesundheitsfonds 2021 in derselben PDF-Übersicht 2016 bis 2021. Der PDF-Parser liest die Kontenzeilen nicht. (https://www.bundesamtsozialesicherung.de/fileadmin/redaktion/Gesundheitsfonds/20220601UEbersicht_Endgueltige_RE2016-2021.pdf)
+- gkv 2022 ist: KJ1 2022 nur als PDF, vom PDF-Parser nicht in Titelzeilen zerlegbar. (https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/GKV/Finanzergebnisse/KJ1_2022_Internet.pdf)
+- gkv 2022 ist: Gesundheitsfonds 2022 in der PDF-Übersicht 2022 bis 2025. Geprüft, 0 PDF-Zeilen. Ein xlsx derselben Übersicht antwortet mit HTTP 404. (https://www.bundesamtsozialesicherung.de/fileadmin/redaktion/Gesundheitsfonds/2024/20260515_Rechnungsergebnisse_2022-2025.pdf)
+- gkv 2023 ist: KJ1 2023 nur als PDF, vom PDF-Parser nicht in Titelzeilen zerlegbar. (https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/GKV/Finanzergebnisse/KJ1_2023_Internet.pdf)
+- gkv 2023 ist: Gesundheitsfonds 2023 in der PDF-Übersicht 2022 bis 2025. Der PDF-Parser zieht keine Kontenzeilen. (https://www.bundesamtsozialesicherung.de/fileadmin/redaktion/Gesundheitsfonds/2024/20260515_Rechnungsergebnisse_2022-2025.pdf)
+- gkv 2024 ist: KJ1 2024 als PDF geprüft, 0 Zeilen. Das Excel der vorläufigen KV45 für das 1. bis 4. Quartal 2024 hat die Beträge nicht auf dem ersten Blatt (erstes Blatt Gliederung). Der Tabellenparser liest nur das erste Blatt. (https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/GKV/Finanzergebnisse/KV45_1-4._Quartal_2024.xlsx)
+- gkv 2024 ist: Gesundheitsfonds 2024 in der PDF-Übersicht 2022 bis 2025, in Euro. Parserergebnis 0 Zeilen. (https://www.bundesamtsozialesicherung.de/fileadmin/redaktion/Gesundheitsfonds/2024/20260515_Rechnungsergebnisse_2022-2025.pdf)
+- gkv 2025 ist: KJ1 2025 liegt als PDF vor. Das Excel KV45 für das 1. bis 4. Quartal 2025 trägt die Rechnung auf dem zweiten Blatt, nicht auf der Gliederung. Beide werden vom vorhandenen Parser nicht in Titelzeilen übersetzt. (https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/GKV/Finanzergebnisse/KV45_1.-4._Quartal_2025_Internet.xlsx)
+- gkv 2025 ist: Gesundheitsfonds 2025 in der PDF-Übersicht 2022 bis 2025. Parserergebnis 0 Zeilen. Die endgültige KJ1 des Fonds ist dieselbe Übersicht. (https://www.bundesamtsozialesicherung.de/fileadmin/redaktion/Gesundheitsfonds/2024/20260515_Rechnungsergebnisse_2022-2025.pdf)
+- gkv 2026 ist: Eine Jahresrechnung 2026 ist nicht veröffentlicht. KV45 liegt nur für das 1. und das 1. bis 2. Quartal als Excel vor, ebenfalls mit Gliederung als erstem Blatt. Teiljahresbeträge werden nicht als Jahresergebnis gespeichert. (https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/GKV/Finanzergebnisse/KV45_1.-2.Quartal_2026_Internet.xlsx)
+- gkv 2026 ist: Eine Jahresrechnung des Gesundheitsfonds für 2026 ist nicht veröffentlicht. Die Monatsübersicht der Ein- und Auszahlungen ist laut Bundesamt für Soziale Sicherung nicht die Jahresrechnung. (https://www.bundesamtsozialesicherung.de/de/themen/gesundheitsfonds/finanzergebnisse/)
+- gkv nan ist: Einzelne Krankenkassen werden nicht abgegriffen. Die zentrale BMG-Datei enthält Kassenarten als Spalten, steht dem Parser aber nicht auf dem ersten Blatt zur Verfügung. (https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/zahlen-und-fakten-zur-krankenversicherung/finanzergebnisse)
+- hb 2020 soll: Kamerale Haushaltsdaten Land Bremen als CSV im Transparenzportal (GovData). Der Download liefert HTTP 403, HTML wird nicht gespeichert. Stadtgemeinde liegt in einer zweiten CSV. Bremerhaven führt einen eigenen Haushalt und ist nicht enthalten. (https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2020.csv)
+- hb 2020 soll: Kamerale Haushaltsdaten Stadtgemeinde Bremen als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2020.csv)
+- hb 2020 ist: IST-Daten Land Bremen 2020 als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2020_Land_Bremen.csv)
+- hb 2020 ist: IST-Daten Stadtgemeinde Bremen 2020 als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2020_Stadtgemeinde_Bremen.csv)
+- hb 2021 soll: Kamerale Haushaltsdaten Land Bremen 2021 als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2021.csv)
+- hb 2021 soll: Kamerale Haushaltsdaten Stadtgemeinde Bremen 2021 als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2021.csv)
+- hb 2021 ist: IST-Daten Land Bremen 2021 als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2021_Land_Bremen.csv)
+- hb 2021 ist: IST-Daten Stadtgemeinde Bremen 2021 als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2021_Stadtgemeinde_Bremen.csv)
+- hb 2022 soll: Doppelhaushalt 2022/2023 Land Bremen als eine CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2022und2023.csv)
+- hb 2023 soll: Doppelhaushalt 2022/2023 Land Bremen als eine CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2022und2023.csv)
+- hb 2022 soll: Doppelhaushalt 2022/2023 Stadtgemeinde Bremen als eine CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2022und2023.csv)
+- hb 2023 soll: Doppelhaushalt 2022/2023 Stadtgemeinde Bremen als eine CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2022und2023.csv)
+- hb 2022 ist: IST-Daten Land Bremen 2022 als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2022_Land_Bremen.csv)
+- hb 2022 ist: IST-Daten Stadtgemeinde Bremen 2022 als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2022_Stadtgemeinde_Bremen.csv)
+- hb 2023 ist: IST-Daten Land Bremen 2023 als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2023_Land_Bremen.csv)
+- hb 2023 ist: IST-Daten Stadtgemeinde Bremen 2023 als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2023_Stadtgemeinde_Bremen.csv)
+- hb 2024 soll: Beschlossene kamerale Haushaltsdaten Land Bremen 2024 als CSV bei finanzen.bremen.de. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2024.csv)
+- hb 2024 soll: Beschlossene kamerale Haushaltsdaten Stadtgemeinde Bremen 2024 als CSV. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2024.csv)
+- hb 2024 entwurf: Entwurf Doppelhaushalt 2024/2025 Land Bremen als CSV im Transparenzportal. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2024_und_2025.csv)
+- hb 2025 entwurf: Entwurf Doppelhaushalt 2024/2025 Land Bremen als eine CSV. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2024_und_2025.csv)
+- hb 2024 entwurf: Entwurf Doppelhaushalt 2024/2025 Stadtgemeinde Bremen als CSV. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2024_und_2025.csv)
+- hb 2025 entwurf: Entwurf Doppelhaushalt 2024/2025 Stadtgemeinde Bremen als eine CSV. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2024_und_2025.csv)
+- hb 2024 ist: IST-Daten Land Bremen 2024 als CSV bei finanzen.bremen.de. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2024_Land_Bremen.csv)
+- hb 2024 ist: IST-Daten Stadtgemeinde Bremen 2024 als CSV. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2024_Stadtgemeinde_Bremen.csv)
+- hb 2025 soll: Beschlossene kamerale Haushaltsdaten Land Bremen 2025 als CSV bei finanzen.bremen.de. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2025.csv)
+- hb 2025 soll: Beschlossene kamerale Haushaltsdaten Stadtgemeinde Bremen 2025 als CSV. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2025.csv)
+- hb 2025 ist: IST-Daten Land Bremen 2025 als CSV bei finanzen.bremen.de. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2025_Land_Bremen.csv)
+- hb 2025 ist: IST-Daten Stadtgemeinde Bremen 2025 als CSV. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2025_Stadtgemeinde_Bremen.csv)
+- hb 2026 soll: Doppelhaushalt 2026/2027 Land Bremen als eine CSV bei finanzen.bremen.de. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2026_und_2027.csv)
+- hb 2027 soll: Doppelhaushalt 2026/2027 Land Bremen als eine CSV bei finanzen.bremen.de. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2026_und_2027.csv)
+- hb 2026 soll: Doppelhaushalt 2026/2027 Stadtgemeinde Bremen als eine CSV. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2026_und_2027.csv)
+- hb 2027 soll: Doppelhaushalt 2026/2027 Stadtgemeinde Bremen als eine CSV. Der Download liefert HTTP 403, HTML wird nicht gespeichert. (https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2026_und_2027.csv)
+- he 2020 soll: Auf GovData und Open Data Hessen gibt es keinen Haushaltsplan-CSV vor 2026. Veröffentlicht ist der Gesamtband als PDF (doppischer Produktplan). Der PDF-Parser erkennt darin keine Titelzeilen. (https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2021-07/gesamtband_haushalt_2020.pdf)
+- he 2020 nachtrag: Nachtragshaushalt 2020 nur als PDF, ohne CSV/XLSX. Der PDF-Parser erkennt keine Titelzeilen. (https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2021-07/nachtrag_2020_enddruck.pdf)
+- he 2020 nachtrag: Zweiter Nachtragshaushalt 2020 nur als PDF, ohne CSV/XLSX. Der PDF-Parser erkennt keine Titelzeilen. (https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2021-07/nachtragshaushalt_ii_2020.pdf)
+- he 2021 soll: Kein Haushaltsplan-CSV auf GovData oder Open Data Hessen. Veröffentlicht ist der Gesamtband als PDF. Der PDF-Parser erkennt keine Titelzeilen. (https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2021-08/gesamtband_haushalt_2021.pdf)
+- he 2022 soll: Kein Haushaltsplan-CSV auf GovData oder Open Data Hessen. Veröffentlicht ist der Gesamtband als PDF. Der PDF-Parser erkennt keine Titelzeilen. (https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2022-03/gesamtband_haushalt_2022.pdf)
+- he 2023 soll: Doppelhaushalt 2023/2024 nur als ein Gesamtband-PDF, ohne CSV/XLSX. Der PDF-Parser erkennt keine Titelzeilen. (https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2023-02/gesamtband_enddruck.pdf)
+- he 2024 soll: Doppelhaushalt 2023/2024 nur als ein Gesamtband-PDF, ohne CSV/XLSX. Der PDF-Parser erkennt keine Titelzeilen. (https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2023-02/gesamtband_enddruck.pdf)
+- he 2024 nachtrag: Nachtragshaushalt 2024 nur als PDF, ohne CSV/XLSX. Der PDF-Parser erkennt keine Titelzeilen. (https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2024-07/nachtragshaushalt_2024_gesamtband.pdf)
+- he 2025 soll: Kein Haushaltsplan-CSV auf GovData oder Open Data Hessen. Veröffentlicht ist der Gesamtband als PDF. Der PDF-Parser erkennt keine Titelzeilen. (https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2025-05/gesamtband_haushalt_2025.pdf)
+- he 2025 nachtrag: Nachtragshaushalt 2025 nur als PDF, ohne CSV/XLSX. Der PDF-Parser erkennt keine Titelzeilen. (https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2025-12/nachtragshaushalt_2025_gesamtband.pdf)
+- hh 2020 soll: Transparenzportal Hamburg hat maschinenlesbare Haushaltspläne nur für 2017/2018. Der beschlossene Doppelhaushalt 2019/2020 liegt als PDF-Gesamthaushalt und Einzelpläne vor (doppischer Produktplan). Der PDF-Parser erkennt keine Titelzeilen. Ein eigener Nachtragshaushaltsband ist nicht veröffentlicht. (https://dokumente.hamburg.de/resource/blob/203638/b248e06c3c3fa6e83edb9601f2304bdc/gesamthaushalt-2019-2020-data.pdf)
+- hh 2021 soll: Kein CSV/XLSX des Doppelhaushalts 2021/2022 im Transparenzportal. Veröffentlicht sind PDF-Gesamthaushalt und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen. (https://dokumente.hamburg.de/resource/blob/203720/614de33159e2bd823f42618120f531c7/gesamthaushalt-2021-2022-data.pdf)
+- hh 2022 soll: Kein CSV/XLSX des Doppelhaushalts 2021/2022 im Transparenzportal. Veröffentlicht sind PDF-Gesamthaushalt und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen. (https://dokumente.hamburg.de/resource/blob/203720/614de33159e2bd823f42618120f531c7/gesamthaushalt-2021-2022-data.pdf)
+- hh 2023 soll: Kein CSV/XLSX des Doppelhaushalts 2023/2024 im Transparenzportal. Veröffentlicht sind PDF-Gesamthaushalt und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen. (https://dokumente.hamburg.de/resource/blob/203796/450e85586ee83e6793b0d9990e38676c/gesamthaushalt-2023-2024-data.pdf)
+- hh 2024 soll: Kein CSV/XLSX des Doppelhaushalts 2023/2024 im Transparenzportal. Veröffentlicht sind PDF-Gesamthaushalt und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen. (https://dokumente.hamburg.de/resource/blob/203796/450e85586ee83e6793b0d9990e38676c/gesamthaushalt-2023-2024-data.pdf)
+- hh 2025 soll: Kein CSV/XLSX des Doppelhaushalts 2025/2026 im Transparenzportal. Veröffentlicht sind PDF-Gesamthaushalt und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen. (https://dokumente.hamburg.de/resource/blob/1024366/1a2ed1904c88eaae653af9d65d2288ce/25-26-gesamthaushalt-2025-2026-data.pdf)
+- hh 2026 soll: Kein CSV/XLSX des Doppelhaushalts 2025/2026 im Transparenzportal. Veröffentlicht sind PDF-Gesamthaushalt und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen. (https://dokumente.hamburg.de/resource/blob/1024366/1a2ed1904c88eaae653af9d65d2288ce/25-26-gesamthaushalt-2025-2026-data.pdf)
+- mv 2020 soll: Kein CSV/XLSX beim Finanzministerium oder auf GovData. Einzelpläne und Gesamtplan 2020/2021 sind PDF (Beträge in TEUR, Titel wie 421.01). Der PDF-Parser erkennt keine Titelzeilen. (https://land-mv.de/sites/default/files/2026-10/Gesamtplan_200304.pdf)
+- mv 2021 soll: Kein CSV/XLSX. Doppelhaushalt 2020/2021 nur als PDF-Gesamtplan und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen. (https://land-mv.de/sites/default/files/2026-10/Gesamtplan_200304.pdf)
+- mv 2020 nachtrag: Nachtrag zum Haushaltsplan 2020/2021 nur als PDF, ohne Tabelle. Der PDF-Parser erkennt keine Titelzeilen. (https://land-mv.de/sites/default/files/documents/Nachtrag%202020-2021_04062021.pdf)
+- mv 2021 nachtrag: Nachtrag zum Haushaltsplan 2020/2021 nur als PDF, ohne Tabelle. Der PDF-Parser erkennt keine Titelzeilen. (https://land-mv.de/sites/default/files/documents/Nachtrag%202020-2021_04062021.pdf)
+- mv 2022 soll: Kein CSV/XLSX. Doppelhaushalt 2022/2023 nur als PDF-Gesamtband und Einzelpläne (Beträge in TEUR). Der PDF-Parser erkennt keine Titelzeilen. (https://land-mv.de/sites/default/files/2026-10/IN_GB230215_Gesamtband.pdf)
+- mv 2023 soll: Kein CSV/XLSX. Doppelhaushalt 2022/2023 nur als PDF-Gesamtband und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen. (https://land-mv.de/sites/default/files/2026-10/IN_GB230215_Gesamtband.pdf)
+- mv 2023 nachtrag: Nachtrag zum Haushaltsplan 2023 nur als PDF-Gesamtplan, ohne Tabelle. Der PDF-Parser erkennt keine Titelzeilen. (https://land-mv.de/sites/default/files/documents/IN_NT230215_Nachtrag_2023.pdf)
+- mv 2024 soll: Kein CSV/XLSX. Doppelhaushalt 2024/2025 nur als PDF-Gesamtband und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen. (https://land-mv.de/sites/default/files/2026-10/Gesamtband_IN15042024.pdf)
+- mv 2025 soll: Kein CSV/XLSX. Doppelhaushalt 2024/2025 nur als PDF-Gesamtband und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen. (https://land-mv.de/sites/default/files/2026-10/Gesamtband_IN15042024.pdf)
+- mv 2025 nachtrag: Nachtrag zum Haushaltsplan 2025 nur als PDF, ohne Tabelle. Der PDF-Parser erkennt keine Titelzeilen. (https://land-mv.de/sites/default/files/documents/IN_NT250820_Nachtrag_2025.pdf)
+- mv 2026 soll: Kein CSV/XLSX. Doppelhaushalt 2026/2027 nur als PDF-Gesamtplan und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen. (https://land-mv.de/sites/default/files/2026-09/Haushaltsplan%202026%202027.pdf)
+- mv 2027 soll: Kein CSV/XLSX. Doppelhaushalt 2026/2027 nur als PDF-Gesamtplan und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen. (https://land-mv.de/sites/default/files/2026-09/Haushaltsplan%202026%202027.pdf)
+- ni 2020 soll: Keine CSV/XLSX/ODS-Titeldatei. Haushaltsplan 2020 nur als PDF auf mf.niedersachsen.de; GovData-Organisation Land Niedersachsen enthält keinen Landeshaushalt. (https://www.mf.niedersachsen.de/download/152298/Haushaltsplan_2020.pdf)
+- ni 2020 nachtrag: Erster und zweiter Nachtragshaushalt 2020 nur als PDF. (https://www.mf.niedersachsen.de/download/157882/2._Nachtragshaushaltsplan_2020.pdf)
+- ni 2020 ist: Haushaltsrechnung 2020 (Abschnitt I) nur als PDF, keine Titeltabelle. (https://www.mf.niedersachsen.de/download/178174/Abschnitt_I_-_Haushaltsrechnung_2020.pdf)
+- ni 2021 soll: Haushaltsplan 2021 nur als PDF, keine Titeltabelle. (https://www.mf.niedersachsen.de/download/165033/Haushaltsplan_2021_-_Gesamtdokument.pdf)
+- ni 2021 ist: Haushaltsrechnung 2021 (Abschnitt I) nur als PDF, keine Titeltabelle. (https://www.mf.niedersachsen.de/download/190987/Abschnitt_I_-_Haushaltsrechnung_2021.pdf.pdf)
+- ni 2022 soll: Doppelhaushalt 2022/2023 nur als PDF, keine Titeltabelle. (https://www.mf.niedersachsen.de/download/180014/Haushaltsplan_2022_und_2023_gesamt.pdf)
+- ni 2022 nachtrag: Nachtragshaushalt 2022/2023 nur als PDF. (https://www.mf.niedersachsen.de/download/191036/Nachtragshaushaltsplan_2022-2023.pdf)
+- ni 2022 ist: Haushaltsrechnung 2022 (Abschnitt I) nur als PDF, keine Titeltabelle. (https://www.mf.niedersachsen.de/download/202301/Abschnitt_I_-_Haushaltsrechnung_2022.pdf)
+- ni 2023 soll: Doppelhaushalt 2022/2023 nur als PDF, keine Titeltabelle. (https://www.mf.niedersachsen.de/download/180014/Haushaltsplan_2022_und_2023_gesamt.pdf)
+- ni 2023 nachtrag: Zweiter Nachtragshaushalt 2023 nur als PDF. (https://www.mf.niedersachsen.de/download/195902/NI_-_2._Nachtragshaushaltsplan_2023.pdf.pdf)
+- ni 2023 ist: Haushaltsrechnung 2023 (Abschnitt I) nur als PDF, keine Titeltabelle. (https://www.mf.niedersachsen.de/download/213188/Abschnitt_I_-_Haushaltsrechnung_2023.pdf)
+- ni 2024 soll: Haushaltsplan 2024 nur als PDF, keine Titeltabelle. (https://www.mf.niedersachsen.de/download/203762/Haushaltsplan_2024.pdf)
+- ni 2024 nachtrag: Nachtragshaushalt 2024 nur als PDF. (https://www.mf.niedersachsen.de/download/204640/Nachtragshaushaltsplan_2024.pdf)
+- ni 2024 ist: Haushaltsrechnung 2024 (Abschnitt I) nur als PDF, keine Titeltabelle. (https://www.mf.niedersachsen.de/download/224194/Abschnitt_I_-_Haushaltsrechnung_2024.pdf)
+- ni 2025 soll: Haushaltsplan 2025 nur als PDF, keine Titeltabelle. (https://www.mf.niedersachsen.de/download/210419/Haushaltsplan_2025_gesamt.pdf)
+- ni 2025 nachtrag: Nachtragshaushalt 2025 nur als PDF. (https://www.mf.niedersachsen.de/download/223692/Nachtragshaushaltsplan_2025_nicht_barrierefrei_.pdf)
+- ni 2025 ist: Haushaltsrechnung 2025 auf der Übersichtsseite 2019 bis 2024 nicht veröffentlicht. (https://www.mf.niedersachsen.de/startseite/themen/haushalt/haushaltsrechnung/haushaltsrechnung-fur-die-haushaltsjahre-2019-bis-2024-1583.html)
+- ni 2026 soll: Haushaltsplan 2026 nur als PDF, keine Titeltabelle. (https://www.mf.niedersachsen.de/download/220752/Haushaltsplan-2026_gesamt.pdf.pdf)
+- ni 2026 ist: Haushaltsrechnung 2026 nicht veröffentlicht. (https://www.mf.niedersachsen.de/startseite/themen/haushalt/haushaltsrechnung/haushaltsrechnung-fur-die-haushaltsjahre-2019-bis-2024-1583.html)
+- ni 2027 entwurf: Haushaltsplanentwurf 2027/2028 nur als PDF, keine Titeltabelle. (https://www.mf.niedersachsen.de/download/231382/Haushaltsplanentwurf_2027-2028_gesamt.pdf.pdf)
+- ni 2028 entwurf: Haushaltsplanentwurf 2027/2028 nur als PDF, keine Titeltabelle. (https://www.mf.niedersachsen.de/download/231382/Haushaltsplanentwurf_2027-2028_gesamt.pdf.pdf)
+- nw 2025 ist: Haushaltsrechnung 2025 ist im Verzeichnis noch nicht veröffentlicht (letzter Stand 2024). (https://www.haushalt.fm.nrw.de/daten/html/hhr.html)
+- nw 2026 ist: Haushaltsrechnung 2026 ist im Verzeichnis noch nicht veröffentlicht (letzter Stand 2024). (https://www.haushalt.fm.nrw.de/daten/html/hhr.html)
+- nw 2027 entwurf: Die Ergänzungsvorlage zum Haushaltsplanentwurf 2027 liegt nur als PDF vor und ist nicht in den Rohdaten enthalten. (https://www.haushalt.fm.nrw.de/daten/hh2027.ges/daten/pdf/2027/HHP-2027EEV.pdf)
+- pflege 2026 ist: Die Finanzentwicklung auf der BMG-Seite reicht bis 2025 (Stand 20. Juli 2026). Ein Ergebnis 2026 ist nicht veröffentlicht. (https://www.bundesgesundheitsministerium.de/themen/pflege/pflegeversicherung-zahlen-und-fakten)
+- pflege nan ist: Einzelne Pflegekassen werden nicht abgegriffen. Die gespeicherten Zeilen sind die zentrale BMG-Finanzentwicklung in Mrd. Euro, einschließlich der dort gedruckten Summen- und davon-Zeilen. (https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/Pflegeversicherung/Finanzentwicklung/03-Finanzentwicklung-der-sozialen-Pflegeversicherung__2025.xlsx)
+- rp 2020 soll: Doppelhaushalt 2019/2020 nur als PDF. Keine CSV/XLSX-Titeldatei auf fm.rlp.de oder Open.RLP. (https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/HH_1920_gesamt.pdf)
+- rp 2020 nachtrag: Erster und zweiter Nachtragshaushalt 2020 nur als PDF. (https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/2_NHH_2020_gesamt.pdf)
+- rp 2020 ist: Haushaltsrechnung 2020 nur als PDF, keine Titeltabelle. (https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsrechnung/RLP_Haushaltsrechnung_2020_Datei_nicht_barrierefrei.pdf)
+- rp 2021 soll: Haushaltsplan 2021 nur als PDF. Keine CSV/XLSX-Titeldatei. (https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/HH2021_gesamt.pdf)
+- rp 2021 ist: Haushaltsrechnung 2021 nur als PDF, keine Titeltabelle. (https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsrechnung/RLP_Haushaltsrechnung_2021_Datei_nicht_barrierefrei.pdf)
+- rp 2022 soll: Haushaltsplan 2022 nur als PDF. Keine CSV/XLSX-Titeldatei. (https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/2022_final_Haushalt_2022.pdf)
+- rp 2022 ist: Haushaltsrechnung 2022 nur als PDF, keine Titeltabelle. (https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsrechnung/RLP_Haushaltsrechnung_2022.pdf)
+- rp 2023 soll: Doppelhaushalt 2023/2024 nur als PDF. Keine CSV/XLSX-Titeldatei. (https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/HH2324_gesamt.pdf)
+- rp 2023 ist: Haushaltsrechnung 2023 nur als PDF, keine Titeltabelle. (https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsrechnung/RLP_Haushaltsrechnung_2023.pdf)
+- rp 2024 soll: Doppelhaushalt 2023/2024 nur als PDF. Keine CSV/XLSX-Titeldatei. (https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/HH2324_gesamt.pdf)
+- rp 2024 ist: Haushaltsrechnung 2024 nur als PDF, keine Titeltabelle. (https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsrechnung/RLP_Haushaltsrechnung_2024.pdf)
+- rp 2025 nachtrag: Nachtragshaushalt 2025/2026 nur als PDF (Gesamtplan und geänderte Einzelpläne), keine Titeltabelle. (https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Nachtragshaushalt_2025_2026/1_NHH_25_26_gesamt.pdf)
+- rp 2025 ist: Keine Haushaltsrechnung 2025. Veröffentlicht ist nur eine Eckwerte-Übersicht zum vorläufigen Ist. (https://fm.rlp.de/themen/finanzen/landeshaushalt/haushaltsrechnung)
+- rp 2026 nachtrag: Nachtragshaushalt 2025/2026 nur als PDF, keine Titeltabelle. (https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Nachtragshaushalt_2025_2026/1_NHH_25_26_gesamt.pdf)
+- rp 2026 ist: Haushaltsrechnung 2026 noch nicht veröffentlicht. (https://fm.rlp.de/themen/finanzen/landeshaushalt/haushaltsrechnung)
+- rp 2027 entwurf: Kein veröffentlichter Haushaltsplan 2027/2028. Vorhanden ist die Ministerratsvorlage als PDF, keine Titeltabelle. (https://upload.open.rlp.de/eakte/b59840a2-8e55-466c-84d2-9fc89407e43c/resource/3e83f4fe-cdb2-4c84-a293-74b02f7f1967/download/top-03-aufstellung-des-haushaltsplans-fur-die-haushaltsjahre-2027-2028.pdf)
+- rp 2028 entwurf: Kein veröffentlichter Haushaltsplan 2027/2028. Vorhanden ist die Ministerratsvorlage als PDF, keine Titeltabelle. (https://upload.open.rlp.de/eakte/b59840a2-8e55-466c-84d2-9fc89407e43c/resource/3e83f4fe-cdb2-4c84-a293-74b02f7f1967/download/top-03-aufstellung-des-haushaltsplans-fur-die-haushaltsjahre-2027-2028.pdf)
+- sh 2022 soll: Die Titelliste 2022 liegt nur als ZIP (hh22_zip.zip) auf der Haushaltsseite. www.schleswig-holstein.de schließt den TLS-Handshake aus dieser Umgebung nicht ab, und die Wayback Machine hat keine Kopie der ZIP. Der Parser liest ZIP-Archive nicht. (https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HH2022/hh22_zip.zip?__blob=publicationFile&v=1)
+- sh 2022 nachtrag: Vier Nachtragshaushaltsgesetze 2022 nur als PDF, keine eigene Titeltabelle. (https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/haushalt_ep_2022)
+- sh 2023 nachtrag: Nachtragshaushaltsgesetze 2023 nur als PDF, keine eigene Titeltabelle neben Haushaltcsv.csv. (https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/haushalt_ep_2023)
+- sh 2024 nachtrag: Haushaltsnachtrag 2024 nur als PDF, keine eigene Titeltabelle neben hh2024csv.csv. (https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/haushalt_ep_2024)
+- sh 2025 nachtrag: Nachträge 2025 nur als PDF, keine eigene Titeltabelle neben hh2025csv.csv. (https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/haushalt_ep_2025)
+- sh 2026 nachtrag: Nachträge 2026 nur als PDF, keine eigene Titeltabelle neben hh2026csv.csv. (https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/haushalt_ep_2026)
+- sh 2020 ist: Im Open-Data-Portal des Finanzministeriums enden die Datensätze zur Haushaltsrechnung 2017. Keine Titeltabelle des Ist ab 2020. (https://opendata.schleswig-holstein.de/dataset/?q=Haushaltsrechnung&organization=finanzministerium)
+- sh 2021 ist: Keine Titeltabelle der Haushaltsrechnung. Letzter Datensatz im Portal ist 2017. (https://opendata.schleswig-holstein.de/dataset/?q=Haushaltsrechnung&organization=finanzministerium)
+- sh 2022 ist: Keine Titeltabelle der Haushaltsrechnung. Letzter Datensatz im Portal ist 2017. (https://opendata.schleswig-holstein.de/dataset/?q=Haushaltsrechnung&organization=finanzministerium)
+- sh 2023 ist: Keine Titeltabelle der Haushaltsrechnung. Letzter Datensatz im Portal ist 2017. (https://opendata.schleswig-holstein.de/dataset/?q=Haushaltsrechnung&organization=finanzministerium)
+- sh 2024 ist: Keine Titeltabelle der Haushaltsrechnung. Letzter Datensatz im Portal ist 2017. (https://opendata.schleswig-holstein.de/dataset/?q=Haushaltsrechnung&organization=finanzministerium)
+- sh 2025 ist: Keine Titeltabelle der Haushaltsrechnung. Letzter Datensatz im Portal ist 2017. (https://opendata.schleswig-holstein.de/dataset/?q=Haushaltsrechnung&organization=finanzministerium)
+- sl 2020 soll: Haushaltsplan 2019/2020 nur als PDF-Einzelpläne. Keine CSV/XLSX auf saarland.de; Open Data Saarland hat auf GovData keine Pakete. Eine IFG-Auskunft von 2017 lehnte eine Excel-Fassung ab, die aktuelle Seite listet weiter nur PDF. (https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home)
+- sl 2020 nachtrag: Nachtragshaushalt 2020 nur als PDF. (https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home)
+- sl 2020 ist: Haushaltsrechnung 2020 nur als PDF. (https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home)
+- sl 2021 soll: Doppelhaushalt 2021/2022 nur als PDF-Einzelpläne. (https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home)
+- sl 2021 ist: Haushaltsrechnung 2021 nur als PDF. (https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home)
+- sl 2022 soll: Doppelhaushalt 2021/2022 nur als PDF-Einzelpläne. (https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home)
+- sl 2022 nachtrag: Nachtragshaushalt 2022 nur als PDF. (https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home)
+- sl 2022 ist: Haushaltsrechnung 2022 nur als PDF. (https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home)
+- sl 2023 soll: Haushaltsplan 2023 nur als PDF-Einzelpläne. (https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home)
+- sl 2023 nachtrag: Nachtragshaushalt 2023 nur als PDF. (https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home)
+- sl 2023 ist: Haushaltsrechnung 2023 nur als PDF. (https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home)
+- sl 2024 soll: Doppelhaushalt 2024/2025 nur als PDF-Einzelpläne. (https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Haushaltsplan_2024-2025)
+- sl 2024 nachtrag: Erster und zweiter Nachtrag 2024/2025 nur als PDF. (https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/2.-Nachtragshaushalt-2024-2025.pdf?__blob=publicationFile&v=1)
+- sl 2024 ist: Haushaltsrechnung 2024 nur als PDF. (https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home)
+- sl 2025 soll: Doppelhaushalt 2024/2025 nur als PDF-Einzelpläne. (https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Haushaltsplan_2024-2025)
+- sl 2025 nachtrag: Nachträge 2024/2025 nur als PDF. (https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/2.-Nachtragshaushalt-2024-2025.pdf?__blob=publicationFile&v=1)
+- sl 2025 ist: Haushaltsrechnung 2025 auf der Downloadseite nicht veröffentlicht (letzter Stand 2024). (https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home)
+- sl 2026 soll: Doppelhaushalt 2026/2027 nur als PDF-Einzelpläne. (https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_05.pdf?__blob=publicationFile&v=2)
+- sl 2026 nachtrag: Nachtragshaushalt 2026/2027 nur als PDF. (https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home)
+- sl 2026 ist: Haushaltsrechnung 2026 nicht veröffentlicht. (https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home)
+- sl 2027 soll: Doppelhaushalt 2026/2027 nur als PDF-Einzelpläne. (https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_05.pdf?__blob=publicationFile&v=2)
+- sl 2027 nachtrag: Nachtragshaushalt 2026/2027 nur als PDF. (https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home)
+- sn 2025 ist: Haushaltsrechnung 2025 ist auf der Übersichtsseite des Staatsministeriums der Finanzen nicht veröffentlicht. Die letzte maschinenlesbare Ist-Datei ist Ist_2024.csv. (https://www.finanzen.sachsen.de/haushaltsrechnungen-3968.html)
+- st 2020 soll: Doppelhaushalt 2020/2021 nur als PDF. Keine CSV, XLSX oder ODS auf der Seite des Ministeriums der Finanzen und nicht auf ckan.govdata.de. Titel, Funktion und Beträge stehen in einer Zeile; der PDF-Parser erwartet die Titelnummer allein und liefert daraus keine Haushaltszeilen. (https://mf.sachsen-anhalt.de/api/media/Haushaltsplan%20f%C3%BCr%20Haushaltsjahre%202020%20-%202021-e3b0c442.pdf?collection=document)
+- st 2021 soll: Doppelhaushalt 2020/2021 nur als PDF, keine Tabelle. (https://mf.sachsen-anhalt.de/api/media/Haushaltsplan%20f%C3%BCr%20Haushaltsjahre%202020%20-%202021-e3b0c442.pdf?collection=document)
+- st 2020 nachtrag: Nachtragshaushalt 2020 nur als PDF, keine Tabelle. (https://mf.sachsen-anhalt.de/api/media/Nachtragshaushalt%202020-e3b0c442.pdf?collection=document)
+- st 2021 nachtrag: Nachtragshaushalt 2021 nur als PDF, keine Tabelle. (https://mf.sachsen-anhalt.de/api/media/Nachtragshaushalt%202021-e3b0c442.pdf?collection=document)
+- st 2022 soll: Haushaltsplan 2022 nur als PDF, keine Tabelle. (https://mf.sachsen-anhalt.de/api/media/Haushaltsplan%202022-e3b0c442.pdf?collection=document)
+- st 2023 soll: Haushaltsplan 2023 nur als PDF, keine Tabelle. (https://mf.sachsen-anhalt.de/api/media/Haushaltsplan%202023_Stand-April-2023-e3b0c442.pdf?collection=document)
+- st 2023 nachtrag: Nachtragshaushalt 2023 nur als PDF, keine Tabelle. (https://mf.sachsen-anhalt.de/api/media/Nachtragshaushalt%202023-e3b0c442.pdf?collection=document)
+- st 2024 soll: Haushaltsplan 2024 nur als PDF, keine Tabelle. (https://mf.sachsen-anhalt.de/api/media/Haushaltsplan%202024-e3b0c442.pdf?collection=document)
+- st 2025 soll: Doppelhaushalt 2025/2026 nur als PDF, keine Tabelle. (https://mf.sachsen-anhalt.de/api/media/Haushaltsplan%202025%202026.pdf?collection=document)
+- st 2026 soll: Doppelhaushalt 2025/2026 nur als PDF, keine Tabelle. (https://mf.sachsen-anhalt.de/api/media/Haushaltsplan%202025%202026.pdf?collection=document)
+- st 2027 soll: Auf der Seite Haushaltspläne des Ministeriums der Finanzen ist kein Plan 2027 veröffentlicht. Der letzte Plan ist der Doppelhaushalt 2025/2026. (https://mf.sachsen-anhalt.de/finanzen/page/haushaltsplaene)
+- st 2020 ist: Haushaltsrechnung 2020 nur als PDF, keine Tabelle. Kein Prüfbericht. (https://mf.sachsen-anhalt.de/api/media/Haushaltsrechnung_2020-e3b0c442.pdf?collection=document)
+- st 2021 ist: Haushaltsrechnung 2021 nur als PDF, keine Tabelle. (https://mf.sachsen-anhalt.de/api/media/Haushaltsrechnung%202021-e3b0c442.pdf?collection=document)
+- st 2022 ist: Haushaltsrechnung 2022 nur als PDF, keine Tabelle. (https://mf.sachsen-anhalt.de/api/media/Haushaltsrechnung%202022-e3b0c442.pdf?collection=document)
+- st 2023 ist: Haushaltsrechnung 2023 nur als PDF, keine Tabelle. (https://mf.sachsen-anhalt.de/api/media/Haushaltsrechnung%202023-e3b0c442.pdf?collection=document)
+- st 2024 ist: Haushaltsrechnung 2024 nur als PDF, keine Tabelle. (https://mf.sachsen-anhalt.de/api/media/Haushaltsrechnung_2024_final-e3b0c442.pdf?collection=document)
+- st 2025 ist: Keine Haushaltsrechnung 2025 auf der Seite Haushaltspläne. (https://mf.sachsen-anhalt.de/finanzen/page/haushaltsplaene)
+- th 2020 soll: Landeshaushalt nur als PDF-Gesamtplan und Einzelpläne. Keine CSV, XLSX oder ODS beim Thüringer Finanzministerium und nicht auf ckan.govdata.de. Stichprobe Einzelplan 12/2024 (pdfplumber) ergibt 0 Haushaltszeilen, weil Titel, Funktion und Beträge in einer Zeile stehen und die Einheit „Angaben in EUR“ heißt. (https://finanzen.thueringen.de/fileadmin/user_upload/haushalt/haushalt_2020/gesamtplan.pdf)
+- th 2020 nachtrag: Nachtrag 2020 nur als PDF, keine Tabelle. (https://finanzen.thueringen.de/fileadmin/TFM/haushalt/nachtragshaushalt_2020_01.pdf)
+- th 2021 soll: Landeshaushalt 2021 nur als PDF, keine Tabelle. (https://finanzen.thueringen.de/fileadmin/TFM/haushalt/gesamtplan_2021_01.pdf)
+- th 2022 soll: Landeshaushalt 2022 nur als PDF, keine Tabelle. (https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/2022/Thueringer_Haushaltgesetz_-_Gesamtplan_2022.pdf)
+- th 2023 soll: Landeshaushalt 2023 nur als PDF, keine Tabelle. (https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/2023/haushaltsgesetz_gesamtplan_2023.pdf)
+- th 2024 soll: Landeshaushalt 2024 nur als PDF, keine Tabelle. Einzelplan 12 liefert mit dem PDF-Parser 0 Titelzeilen. (https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/2024/gesamtplan_2024.pdf)
+- th 2025 soll: Landeshaushalt 2025 nur als PDF, keine Tabelle. (https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/2025/gesamtplan_2025_01.pdf)
+- th 2026 soll: Doppelhaushalt 2026/2027 nur als PDF, keine Tabelle. Gesamtplan stellt 14.807.535.300 Euro für 2026 fest. (https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/2026_2027/gesamtplan_2026_2027_01.pdf)
+- th 2027 soll: Doppelhaushalt 2026/2027 nur als PDF, keine Tabelle. Gesamtplan stellt 15.135.886.100 Euro für 2027 fest. (https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/2026_2027/gesamtplan_2026_2027_01.pdf)
+- th 2020 ist: Haushaltsrechnung 2020 nur als PDF, keine Tabelle. Kein Prüfbericht. (https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/thuer_hh_rechnung_2020_01.pdf)
+- th 2021 ist: Haushaltsrechnung 2021 nur als PDF, keine Tabelle. (https://finanzen.thueringen.de/fileadmin/user_upload/HHR_2021_Band_1.pdf)
+- th 2022 ist: Haushaltsrechnung 2022 nur als PDF, keine Tabelle. (https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/hhr_2022_band_1.pdf)
+- th 2023 ist: Haushaltsrechnung 2023 nur als PDF, keine Tabelle. (https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/hhr_2023_band_01a.pdf)
+- th 2024 ist: Haushaltsrechnung 2024 nur als PDF, keine Tabelle. (https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/hhr_2024_band_1.pdf)
+- th 2025 ist: Auf der Seite Haushaltsrechnungen ist keine Rechnung 2025 veröffentlicht. Die letzte ist 2024. (https://finanzen.thueringen.de/themen/haushalt/rechnung)
+- unfall 2020 ist: Die BMAS-Übersicht der statistischen und finanziellen Berichte verlinkt die Berichtsjahre 2021 bis 2024. Die Seite für 2020 antwortet mit HTTP 404. Eine geratene CSV-Adresse liefert einen leeren Body. (https://www.bmas.de/DE/Service/Statistiken-Open-Data/Statistiken-der-gesetzlichen-Unfallversicherung/statistiken-der-gesetzlichen-unfallversicherung-art.html)
+- unfall 2025 ist: Berichtsjahr 2025 ist auf der BMAS-Seite nicht verlinkt (HTTP 404). Veröffentlicht sind die zentralen Rechnungsergebnisse bis 2024. (https://www.bmas.de/DE/Service/Statistiken-Open-Data/Statistiken-der-gesetzlichen-Unfallversicherung/berichtsjahr-2025.html)
+- unfall 2026 ist: Eine Jahres-CSV 2026 gibt es noch nicht. Die unterjährige BMAS-Übersicht (Haushaltsjahr 2026 bis Oktober, kumuliert, in 1.000 Euro) ist ein einseitiges PDF. Der PDF-Parser zieht daraus keine Titelzeilen. (https://www.bmas.de/SharedDocs/Downloads/DE/Soziale-Sicherung/einnahmen-und-ausgaben-der-gesetzlichen-unfallversicherung-guv.pdf?__blob=publicationFile&v=94)
+- unfall nan ist: Einzelne Berufsgenossenschaften und Unfallkassen werden nicht von ihren eigenen Seiten abgegriffen. Die zentrale BMAS-Datei führt sie als weitere Spalten; übernommen ist nur die Summenspalte sämtliche Versicherungsträger. (https://www.bmas.de/DE/Service/Statistiken-Open-Data/Statistiken-der-gesetzlichen-Unfallversicherung/berichtsjahr-2024.html)
+
+## Nicht enthalten
+
+- Gemeinden und Kreise, soweit sie nicht Teil des Landeshaushalts sind.
+- Eigene Haushalte einzelner Dienststellen, die nur als Kapitel der obersten Behörde erscheinen.
+- Interne Wirtschaftspläne einzelner Krankenkassen ohne zentrale amtliche Datei.
+- Prüfungsmitteilungen des Bundesrechnungshofs. Sie sind urheberrechtlich geschützt und werden nicht gespeichert.

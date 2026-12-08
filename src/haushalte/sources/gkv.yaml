@@ -1,0 +1,65 @@
+id: gkv
+name: Gesundheitsfonds und gesetzliche Krankenversicherung
+license: Amtliches Werk oder die am Datensatz genannte Offenlizenz.
+parser: tabular
+documents: []
+gaps:
+  - year: 2020
+    stage: ist
+    reason: Die endgültige KJ1-Rechnung ist nur als PDF veröffentlicht. Der PDF-Parser zieht aus der geprüften KJ1 2024 keine Zeilen. Ein Jahres-Excel für 2020 ist auf der BMG-Seite nicht verlinkt. Einzelne Krankenkassen werden nicht abgegriffen.
+    url: https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/GKV/Finanzergebnisse/KJ1_2020_Internet.pdf
+  - year: 2020
+    stage: ist
+    reason: Die Jahresrechnung des Gesundheitsfonds 2020 steht in der PDF-Übersicht 2016 bis 2021 (in Euro). Der PDF-Parser erkennt „in €“ nicht als Einheit und die vierstelligen Schlüsselnummern nicht als Titel. Keine Zeilen.
+    url: https://www.bundesamtsozialesicherung.de/fileadmin/redaktion/Gesundheitsfonds/20220601UEbersicht_Endgueltige_RE2016-2021.pdf
+  - year: 2021
+    stage: ist
+    reason: KJ1 2021 nur als PDF. Dieselbe Prüfung wie KJ1 2024 ergibt keine Titelzeilen. Kein Jahres-Excel auf der BMG-Seite.
+    url: https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/GKV/Finanzergebnisse/KJ1_2021_KA_bf.pdf
+  - year: 2021
+    stage: ist
+    reason: Gesundheitsfonds 2021 in derselben PDF-Übersicht 2016 bis 2021. Der PDF-Parser liest die Kontenzeilen nicht.
+    url: https://www.bundesamtsozialesicherung.de/fileadmin/redaktion/Gesundheitsfonds/20220601UEbersicht_Endgueltige_RE2016-2021.pdf
+  - year: 2022
+    stage: ist
+    reason: KJ1 2022 nur als PDF, vom PDF-Parser nicht in Titelzeilen zerlegbar.
+    url: https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/GKV/Finanzergebnisse/KJ1_2022_Internet.pdf
+  - year: 2022
+    stage: ist
+    reason: Gesundheitsfonds 2022 in der PDF-Übersicht 2022 bis 2025. Geprüft, 0 PDF-Zeilen. Ein xlsx derselben Übersicht antwortet mit HTTP 404.
+    url: https://www.bundesamtsozialesicherung.de/fileadmin/redaktion/Gesundheitsfonds/2024/20260515_Rechnungsergebnisse_2022-2025.pdf
+  - year: 2023
+    stage: ist
+    reason: KJ1 2023 nur als PDF, vom PDF-Parser nicht in Titelzeilen zerlegbar.
+    url: https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/GKV/Finanzergebnisse/KJ1_2023_Internet.pdf
+  - year: 2023
+    stage: ist
+    reason: Gesundheitsfonds 2023 in der PDF-Übersicht 2022 bis 2025. Der PDF-Parser zieht keine Kontenzeilen.
+    url: https://www.bundesamtsozialesicherung.de/fileadmin/redaktion/Gesundheitsfonds/2024/20260515_Rechnungsergebnisse_2022-2025.pdf
+  - year: 2024
+    stage: ist
+    reason: KJ1 2024 als PDF geprüft, 0 Zeilen. Im Excel der vorläufigen KV45 steht die Volumen-Spalte gegenüber den Überschriften der Kassenarten versetzt, sodass eine Zuordnung auf AOK, BKK oder den Bund den Betrag einer anderen Spalte treffen würde. Die Datei wird deshalb nicht übernommen.
+    url: https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/GKV/Finanzergebnisse/KV45_1-4._Quartal_2024.xlsx
+  - year: 2024
+    stage: ist
+    reason: Gesundheitsfonds 2024 in der PDF-Übersicht 2022 bis 2025, in Euro. Parserergebnis 0 Zeilen.
+    url: https://www.bundesamtsozialesicherung.de/fileadmin/redaktion/Gesundheitsfonds/2024/20260515_Rechnungsergebnisse_2022-2025.pdf
+  - year: 2025
+    stage: ist
+    reason: KJ1 2025 liegt als PDF vor. Das Excel KV45 trägt die Rechnung auf dem zweiten Blatt, die Volumen-Spalte steht aber gegenüber den Kassenarten-Überschriften versetzt. Eine Zuordnung würde Beträge der falschen Spalte speichern. Nicht übernommen.
+    url: https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/GKV/Finanzergebnisse/KV45_1.-4._Quartal_2025_Internet.xlsx
+  - year: 2025
+    stage: ist
+    reason: Gesundheitsfonds 2025 in der PDF-Übersicht 2022 bis 2025. Parserergebnis 0 Zeilen. Die endgültige KJ1 des Fonds ist dieselbe Übersicht.
+    url: https://www.bundesamtsozialesicherung.de/fileadmin/redaktion/Gesundheitsfonds/2024/20260515_Rechnungsergebnisse_2022-2025.pdf
+  - year: 2026
+    stage: ist
+    reason: Eine Jahresrechnung 2026 ist nicht veröffentlicht. KV45 liegt nur für das 1. und das 1. bis 2. Quartal als Excel vor, ebenfalls mit Gliederung als erstem Blatt. Teiljahresbeträge werden nicht als Jahresergebnis gespeichert.
+    url: https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/GKV/Finanzergebnisse/KV45_1.-2.Quartal_2026_Internet.xlsx
+  - year: 2026
+    stage: ist
+    reason: Eine Jahresrechnung des Gesundheitsfonds für 2026 ist nicht veröffentlicht. Die Monatsübersicht der Ein- und Auszahlungen ist laut Bundesamt für Soziale Sicherung nicht die Jahresrechnung.
+    url: https://www.bundesamtsozialesicherung.de/de/themen/gesundheitsfonds/finanzergebnisse/
+  - stage: ist
+    reason: Einzelne Krankenkassen werden nicht abgegriffen. Die zentrale BMG-Datei enthält Kassenarten als Spalten, steht dem Parser aber nicht auf dem ersten Blatt zur Verfügung.
+    url: https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/zahlen-und-fakten-zur-krankenversicherung/finanzergebnisse

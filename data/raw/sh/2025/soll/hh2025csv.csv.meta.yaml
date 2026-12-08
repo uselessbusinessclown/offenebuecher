@@ -1,0 +1,17 @@
+url: https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HHE2025/hh2025csv.csv?__blob=publicationFile&v=5
+jurisdiction: sh
+year: 2025
+stage: soll
+parser: tabular
+license: Amtliches Werk, lizenzfrei nach §5 Abs. 1 UrhG
+sha256: 872546c89b15b1d436af2ddf6feddfbedf830126e48b1e4c020fb60363eff037
+scale: tausend
+columns:
+  einzelplan: 0
+  kapitel: 1
+  titel: 2
+  funktion: 3
+  titel_name: 4
+amounts:
+  2025: 7
+retrieved_at: '2026-12-08T22:24:00.323367+00:00'

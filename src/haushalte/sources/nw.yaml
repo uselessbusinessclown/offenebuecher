@@ -1,0 +1,152 @@
+id: nw
+name: Landeshaushalt Nordrhein-Westfalen
+license: Amtliches Werk, lizenzfrei nach § 5 Abs. 1 UrhG
+parser: tabular
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  kapitel: Kapitel
+  titel: Gruppe
+  titelgruppe: Zählnummer
+  funktion: Funktion
+  titel_name: Zweckbestimmung
+documents:
+  - url: https://www.haushalt.fm.nrw.de/daten/hh2020.ges/daten/pdf/2020/HHP-2020R-Rohdaten.xls
+    year: 2020
+    stage: soll
+    parser: tabular
+    filename: HHP-2020R-Rohdaten.xls
+    amounts:
+      2020: Ansatz 2020 in Euro
+  - url: https://www.haushalt.fm.nrw.de/daten/hh2020_1.ges/daten/pdf/2020/HHP-2020N1R-Rohdaten.xls
+    year: 2020
+    stage: nachtrag
+    parser: tabular
+    filename: HHP-2020N1R-Rohdaten.xls
+    amounts:
+      2020: Ansatz 2020 in Euro
+  - url: https://www.haushalt.fm.nrw.de/daten/hh2020_2.ges/daten/pdf/2020/HHP-2020N2R-Rohdaten.xls
+    year: 2020
+    stage: nachtrag
+    parser: tabular
+    filename: HHP-2020N2R-Rohdaten.xls
+    amounts:
+      2020: Ansatz 2020 in Euro
+  - url: https://www.haushalt.fm.nrw.de/daten/haushaltsrechnung/hh2020.ges/daten/pdf/2020/Haushaltsrechnung-2020-Rohdaten.xls
+    year: 2020
+    stage: ist
+    parser: tabular
+    filename: Haushaltsrechnung-2020-Rohdaten.xls
+    amounts:
+      2020: Ist-Betrag in Euro
+  - url: https://www.haushalt.fm.nrw.de/daten/hh2021.ges/daten/pdf/2021/Haushaltsplan_2021_Rohdaten.xls
+    year: 2021
+    stage: soll
+    parser: tabular
+    filename: Haushaltsplan_2021_Rohdaten.xls
+    amounts:
+      2021: Ansatz 2021 in Euro
+  - url: https://www.haushalt.fm.nrw.de/daten/hh2021_1.ges/daten/pdf/2021/HHP-2021N1R-Rohdaten.xls
+    year: 2021
+    stage: nachtrag
+    parser: tabular
+    filename: HHP-2021N1R-Rohdaten.xls
+    amounts:
+      2021: Ansatz 2021 in Euro
+  - url: https://www.haushalt.fm.nrw.de/daten/haushaltsrechnung/hh2021.ges/daten/pdf/2021/Haushaltsrechnung-2021-Rohdaten.xls
+    year: 2021
+    stage: ist
+    parser: tabular
+    filename: Haushaltsrechnung-2021-Rohdaten.xls
+    amounts:
+      2021: Ist-Betrag in Euro
+  - url: https://www.haushalt.fm.nrw.de/daten/hh2022.ges/daten/pdf/2022/Haushaltsplan_2022_Rohdaten.xls
+    year: 2022
+    stage: soll
+    parser: tabular
+    filename: Haushaltsplan_2022_Rohdaten.xls
+    amounts:
+      2022: Ansatz 2022 in Euro
+  - url: https://www.haushalt.fm.nrw.de/daten/hh2022_1.ges/daten/pdf/2022/HHP-2022N1R-Rohdaten.xls
+    year: 2022
+    stage: nachtrag
+    parser: tabular
+    filename: HHP-2022N1R-Rohdaten.xls
+    amounts:
+      2022: Ansatz 2022 in Euro
+  - url: https://www.haushalt.fm.nrw.de/daten/haushaltsrechnung/hh2022.ges/daten/pdf/2022/Haushaltsrechnung-2022-Rohdaten.xls
+    year: 2022
+    stage: ist
+    parser: tabular
+    filename: Haushaltsrechnung-2022-Rohdaten.xls
+    amounts:
+      2022: Ist-Betrag in Euro
+  - url: https://www.haushalt.fm.nrw.de/daten/hh2023.ges/daten/pdf/2023/Haushaltsplan_2023_Rohdaten.xls
+    year: 2023
+    stage: soll
+    parser: tabular
+    filename: Haushaltsplan_2023_Rohdaten.xls
+    amounts:
+      2023: Ansatz 2023 in Euro
+  - url: https://www.haushalt.fm.nrw.de/daten/haushaltsrechnung/hh2023.ges/daten/pdf/2023/Haushaltsrechnung-2023-Rohdaten.xls
+    year: 2023
+    stage: ist
+    parser: tabular
+    filename: Haushaltsrechnung-2023-Rohdaten.xls
+    amounts:
+      2023: Ist-Betrag in Euro
+  - url: https://www.haushalt.fm.nrw.de/daten/hh2024.ges/daten/pdf/2024/Haushaltsplan_2024_Rohdaten.xls
+    year: 2024
+    stage: soll
+    parser: tabular
+    filename: Haushaltsplan_2024_Rohdaten.xls
+    amounts:
+      2024: Ansatz 2024 in Euro
+  - url: https://www.haushalt.fm.nrw.de/daten/hh2024_1.ges/daten/pdf/2024/HHP-2024N1R-Rohdaten.xls
+    year: 2024
+    stage: nachtrag
+    parser: tabular
+    filename: HHP-2024N1R-Rohdaten.xls
+    amounts:
+      2024: Ansatz 2024 in Euro
+  - url: https://www.haushalt.fm.nrw.de/daten/haushaltsrechnung/hh2024.ges/daten/pdf/2024/Haushaltsrechnung-2024-Rohdaten.xls
+    year: 2024
+    stage: ist
+    parser: tabular
+    filename: Haushaltsrechnung-2024-Rohdaten.xls
+    amounts:
+      2024: Ist-Betrag in Euro
+  - url: https://www.haushalt.fm.nrw.de/daten/hh2025.ges/daten/pdf/2025/Haushaltsplan_2025_Rohdaten.xls
+    year: 2025
+    stage: soll
+    parser: tabular
+    filename: Haushaltsplan_2025_Rohdaten.xls
+    amounts:
+      2025: Ansatz 2025 in Euro
+  - url: https://www.haushalt.fm.nrw.de/daten/hh2026.ges/daten/pdf/2026/Haushaltsplan_2026_Rohdaten.xls
+    year: 2026
+    stage: soll
+    parser: tabular
+    filename: Haushaltsplan_2026_Rohdaten.xls
+    amounts:
+      2026: Ansatz 2026 in Euro
+  - url: https://www.haushalt.fm.nrw.de/daten/hh2027.ges/daten/pdf/2027/Haushaltsplanentwurf_2027_Rohdaten.xls
+    year: 2027
+    stage: entwurf
+    parser: tabular
+    filename: Haushaltsplanentwurf_2027_Rohdaten.xls
+    amounts:
+      2027: Ansatz 2027 in Euro
+gaps:
+  - year: 2025
+    stage: ist
+    reason: Haushaltsrechnung 2025 ist im Verzeichnis noch nicht veröffentlicht (letzter Stand 2024).
+    url: https://www.haushalt.fm.nrw.de/daten/html/hhr.html
+  - year: 2026
+    stage: ist
+    reason: Haushaltsrechnung 2026 ist im Verzeichnis noch nicht veröffentlicht (letzter Stand 2024).
+    url: https://www.haushalt.fm.nrw.de/daten/html/hhr.html
+  - year: 2027
+    stage: entwurf
+    reason: Die Ergänzungsvorlage zum Haushaltsplanentwurf 2027 liegt nur als PDF vor und ist nicht in den Rohdaten enthalten.
+    url: https://www.haushalt.fm.nrw.de/daten/hh2027.ges/daten/pdf/2027/HHP-2027EEV.pdf

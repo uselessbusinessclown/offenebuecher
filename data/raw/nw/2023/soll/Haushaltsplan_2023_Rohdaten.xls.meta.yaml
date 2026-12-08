@@ -1,0 +1,18 @@
+url: https://www.haushalt.fm.nrw.de/daten/hh2023.ges/daten/pdf/2023/Haushaltsplan_2023_Rohdaten.xls
+jurisdiction: nw
+year: 2023
+stage: soll
+parser: tabular
+license: Amtliches Werk, lizenzfrei nach § 5 Abs. 1 UrhG
+sha256: 0def691b7e4c983b5a1a39aa048f76118b58fc2d563a425c788a0b2f4343fcca
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  kapitel: Kapitel
+  titel: Gruppe
+  titelgruppe: Zählnummer
+  funktion: Funktion
+  titel_name: Zweckbestimmung
+amounts:
+  2023: Ansatz 2023 in Euro
+retrieved_at: '2026-12-08T22:22:41.119794+00:00'

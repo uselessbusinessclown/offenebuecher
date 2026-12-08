@@ -1,0 +1,5 @@
+url: https://www.bundeshaushalt.de/internalapi/budgetData?quota=actual&unit=single
+jurisdiction: bund
+stage: ist
+parser: bund_api
+license: Amtliches Werk (§ 5 UrhG). Verbindlich ist das Dokument auf bundeshaushalt.de.

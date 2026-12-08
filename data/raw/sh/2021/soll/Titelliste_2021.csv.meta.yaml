@@ -1,0 +1,16 @@
+url: https://opendata.schleswig-holstein.de/data/fm/Titelliste_2021.csv
+jurisdiction: sh
+year: 2021
+stage: soll
+parser: tabular
+license: Amtliches Werk, lizenzfrei nach §5 Abs. 1 UrhG
+sha256: 37d4cad5facbb889e77b52f46665b60ef871630e359d148057c5777e390e3fa8
+scale: tausend
+columns:
+  einzelplan: 0
+  kapitel: 1
+  titel: 2
+  titel_name: 3
+amounts:
+  2021: 6
+retrieved_at: '2026-12-08T22:24:00.320092+00:00'

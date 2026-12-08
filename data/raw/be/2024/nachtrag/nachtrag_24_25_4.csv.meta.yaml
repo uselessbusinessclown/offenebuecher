@@ -1,0 +1,22 @@
+url: https://www.berlin.de/sen/finanzen/service/daten/tabopendata_24_25_4_nachtrag.csv
+jurisdiction: be
+year: 2024
+stage: nachtrag
+parser: tabular
+license: Creative Commons Attribution (CC BY), Senatsverwaltung für Finanzen Berlin
+sha256: 18219765042903f48069922bddff1af42745ab64da6a5fc87eca6784c3318b57
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  einzelplan_name: Einzelplanbezeichnung
+  kapitel: Kapitel
+  kapitel_name: Kapitelbezeichnung
+  titel: Titel
+  titel_name: Titelbezeichnung
+  funktion: Funktion
+  io: Titelart
+amounts: {}
+year_column: Jahr
+amount_column: Betrag
+sheet: null
+retrieved_at: '2026-12-08T22:27:40.207361+00:00'

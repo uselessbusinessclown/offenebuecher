@@ -1,0 +1,18 @@
+url: https://www.haushalt.fm.nrw.de/daten/haushaltsrechnung/hh2020.ges/daten/pdf/2020/Haushaltsrechnung-2020-Rohdaten.xls
+jurisdiction: nw
+year: 2020
+stage: ist
+parser: tabular
+license: Amtliches Werk, lizenzfrei nach § 5 Abs. 1 UrhG
+sha256: 9ed24b2990351fc6f49e0c4dc14b539a32e6b11389986daab1577b558fc3ea6a
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  kapitel: Kapitel
+  titel: Gruppe
+  titelgruppe: Zählnummer
+  funktion: Funktion
+  titel_name: Zweckbestimmung
+amounts:
+  2020: Ist-Betrag in Euro
+retrieved_at: '2026-12-08T22:22:40.351814+00:00'

@@ -1,0 +1,22 @@
+url: https://www.finanzen.sachsen.de/download/Sachsen_NHH_2020.csv
+jurisdiction: sn
+year: 2020
+stage: nachtrag
+parser: tabular
+license: Amtliches Werk des Landes
+sha256: f90d6a7bb1abd2e212b5ea639ee7cb29748de1daf0cdf357e40e6490d0d59dec
+scale: tausend
+columns:
+  einzelplan: 0
+  einzelplan_name: 1
+  kapitel: 2
+  kapitel_name: 3
+  io: 4
+  titelgruppe: 5
+  titelgruppe_name: 6
+  titel: 7
+  funktion: 8
+  titel_name: 10
+amounts:
+  2020: 11
+retrieved_at: '2026-12-08T22:24:01.920826+00:00'

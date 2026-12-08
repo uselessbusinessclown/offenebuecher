@@ -1,0 +1,23 @@
+url: https://www.finanzen.sachsen.de/download/DHH_2027_2028_Sachsen_RegE.csv
+jurisdiction: sn
+year: 2027
+stage: entwurf
+parser: tabular
+license: Amtliches Werk des Landes
+sha256: 91948602c5c489b8a7202f199c168ce2b55f27c57c88bfa7091039a99a8a31d3
+scale: tausend
+columns:
+  einzelplan: 0
+  einzelplan_name: 1
+  kapitel: 2
+  kapitel_name: 3
+  io: 4
+  titelgruppe: 5
+  titelgruppe_name: 6
+  titel: 7
+  funktion: 8
+  titel_name: 10
+amounts:
+  2027: 11
+  2028: 12
+retrieved_at: '2026-12-08T22:24:03.404039+00:00'

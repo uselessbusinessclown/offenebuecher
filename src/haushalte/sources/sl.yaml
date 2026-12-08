@@ -1,0 +1,94 @@
+id: sl
+name: Landeshaushalt Saarland
+license: Amtliches Werk des Landes
+parser: tabular
+documents: []
+gaps:
+  - year: 2020
+    stage: soll
+    reason: Haushaltsplan 2019/2020 nur als PDF-Einzelpläne. Keine CSV/XLSX auf saarland.de; Open Data Saarland hat auf GovData keine Pakete. Eine IFG-Auskunft von 2017 lehnte eine Excel-Fassung ab, die aktuelle Seite listet weiter nur PDF.
+    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
+  - year: 2020
+    stage: nachtrag
+    reason: Nachtragshaushalt 2020 nur als PDF.
+    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
+  - year: 2020
+    stage: ist
+    reason: Haushaltsrechnung 2020 nur als PDF.
+    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
+  - year: 2021
+    stage: soll
+    reason: Doppelhaushalt 2021/2022 nur als PDF-Einzelpläne.
+    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
+  - year: 2021
+    stage: ist
+    reason: Haushaltsrechnung 2021 nur als PDF.
+    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
+  - year: 2022
+    stage: soll
+    reason: Doppelhaushalt 2021/2022 nur als PDF-Einzelpläne.
+    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
+  - year: 2022
+    stage: nachtrag
+    reason: Nachtragshaushalt 2022 nur als PDF.
+    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
+  - year: 2022
+    stage: ist
+    reason: Haushaltsrechnung 2022 nur als PDF.
+    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
+  - year: 2023
+    stage: soll
+    reason: Haushaltsplan 2023 nur als PDF-Einzelpläne.
+    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
+  - year: 2023
+    stage: nachtrag
+    reason: Nachtragshaushalt 2023 nur als PDF.
+    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
+  - year: 2023
+    stage: ist
+    reason: Haushaltsrechnung 2023 nur als PDF.
+    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
+  - year: 2024
+    stage: soll
+    reason: Doppelhaushalt 2024/2025 nur als PDF-Einzelpläne.
+    url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Haushaltsplan_2024-2025
+  - year: 2024
+    stage: nachtrag
+    reason: Erster und zweiter Nachtrag 2024/2025 nur als PDF.
+    url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/2.-Nachtragshaushalt-2024-2025.pdf?__blob=publicationFile&v=1
+  - year: 2024
+    stage: ist
+    reason: Haushaltsrechnung 2024 nur als PDF.
+    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
+  - year: 2025
+    stage: soll
+    reason: Doppelhaushalt 2024/2025 nur als PDF-Einzelpläne.
+    url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Haushaltsplan_2024-2025
+  - year: 2025
+    stage: nachtrag
+    reason: Nachträge 2024/2025 nur als PDF.
+    url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/2.-Nachtragshaushalt-2024-2025.pdf?__blob=publicationFile&v=1
+  - year: 2025
+    stage: ist
+    reason: Haushaltsrechnung 2025 auf der Downloadseite nicht veröffentlicht (letzter Stand 2024).
+    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
+  - year: 2026
+    stage: soll
+    reason: Doppelhaushalt 2026/2027 nur als PDF-Einzelpläne.
+    url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_05.pdf?__blob=publicationFile&v=2
+  - year: 2026
+    stage: nachtrag
+    reason: Nachtragshaushalt 2026/2027 nur als PDF.
+    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
+  - year: 2026
+    stage: ist
+    reason: Haushaltsrechnung 2026 nicht veröffentlicht.
+    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
+  - year: 2027
+    stage: soll
+    reason: Doppelhaushalt 2026/2027 nur als PDF-Einzelpläne.
+    url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_05.pdf?__blob=publicationFile&v=2
+  - year: 2027
+    stage: nachtrag
+    reason: Nachtragshaushalt 2026/2027 nur als PDF.
+    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home

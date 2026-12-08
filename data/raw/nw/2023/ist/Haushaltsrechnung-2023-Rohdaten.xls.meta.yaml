@@ -1,0 +1,18 @@
+url: https://www.haushalt.fm.nrw.de/daten/haushaltsrechnung/hh2023.ges/daten/pdf/2023/Haushaltsrechnung-2023-Rohdaten.xls
+jurisdiction: nw
+year: 2023
+stage: ist
+parser: tabular
+license: Amtliches Werk, lizenzfrei nach § 5 Abs. 1 UrhG
+sha256: 88c0e4a8c9dd848ce36643c2fcd629a8716b1e4e394ed45f78a47a9af1010c70
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  kapitel: Kapitel
+  titel: Gruppe
+  titelgruppe: Zählnummer
+  funktion: Funktion
+  titel_name: Zweckbestimmung
+amounts:
+  2023: Ist-Betrag in Euro
+retrieved_at: '2026-12-08T22:22:41.229370+00:00'

@@ -1,0 +1,11 @@
+url: https://www.bundeshaushalt.de/static/daten/2023/soll/HH_2023.csv
+jurisdiction: bund
+year: 2023
+stage: soll
+parser: bund_csv
+license: Amtliches Werk (§ 5 UrhG). Verbindlich ist das Dokument auf bundeshaushalt.de.
+sha256: cd428ec72b63011b5d59bd2b69fe9cce6b6a2fd55d3bf1f8fe863d078cc0dcd0
+scale: tausend
+columns: {}
+amounts: {}
+retrieved_at: '2026-12-08T21:54:04.495728+00:00'

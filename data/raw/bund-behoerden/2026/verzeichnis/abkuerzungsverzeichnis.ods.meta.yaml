@@ -1,0 +1,12 @@
+url: https://www.service.bund.de/SharedDocs/CSV/Abkuerzungsverzeichnis-des-Bundes-ODS.ods
+jurisdiction: bund-behoerden
+year: 2026
+stage: verzeichnis
+parser: authorities_abbr
+license: Datenlizenz Deutschland – Namensnennung, bereitgestellt über GovData und
+  service.bund.de.
+sha256: 1db20136f64455596be8335cb0945382b0ad532063f8fd5dece9fe3f6e8aa361
+scale: null
+columns: {}
+amounts: {}
+retrieved_at: '2026-12-08T21:51:05.545648+00:00'

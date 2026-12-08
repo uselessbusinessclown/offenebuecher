@@ -1,0 +1,18 @@
+url: https://www.haushalt.fm.nrw.de/daten/haushaltsrechnung/hh2024.ges/daten/pdf/2024/Haushaltsrechnung-2024-Rohdaten.xls
+jurisdiction: nw
+year: 2024
+stage: ist
+parser: tabular
+license: Amtliches Werk, lizenzfrei nach § 5 Abs. 1 UrhG
+sha256: e518c46de46f0affc97efbd80a23e5319d2de78bcc8f51f9571e7caee38335c0
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  kapitel: Kapitel
+  titel: Gruppe
+  titelgruppe: Zählnummer
+  funktion: Funktion
+  titel_name: Zweckbestimmung
+amounts:
+  2024: Ist-Betrag in Euro
+retrieved_at: '2026-12-08T22:22:41.566906+00:00'

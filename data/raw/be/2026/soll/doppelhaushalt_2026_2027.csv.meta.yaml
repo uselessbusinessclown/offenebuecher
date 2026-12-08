@@ -1,0 +1,22 @@
+url: https://www.berlin.de/sen/finanzen/service/daten/260223_doppelhaushalt_2026_2027.csv
+jurisdiction: be
+year: 2026
+stage: soll
+parser: tabular
+license: Creative Commons Attribution (CC BY), Senatsverwaltung für Finanzen Berlin
+sha256: ea569bd231ba64605df048fb9b2ce9b0bd028209ea24fff4a80c7ae07cf3726f
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  einzelplan_name: Einzelplanbezeichnung
+  kapitel: Kapitel
+  kapitel_name: Kapitelbezeichnung
+  titel: Titel
+  titel_name: Titelbezeichnung
+  funktion: Funktion
+  io: Titelart
+amounts: {}
+year_column: Jahr
+amount_column: Betrag
+sheet: null
+retrieved_at: '2026-12-08T22:27:41.599703+00:00'

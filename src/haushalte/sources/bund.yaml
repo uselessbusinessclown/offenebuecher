@@ -1,0 +1,41 @@
+id: bund
+name: Bundeshaushalt
+license: Amtliches Werk (§ 5 UrhG). Verbindlich ist das Dokument auf bundeshaushalt.de.
+parser: bund_csv
+scale: tausend
+documents:
+  - url: https://www.bundeshaushalt.de/static/daten/2020/soll/hh_2020_utf8.csv
+    year: 2020
+    stage: soll
+    parser: bund_csv
+    filename: hh_2020_utf8.csv
+  - url: https://www.bundeshaushalt.de/static/daten/2022/soll/hh_2022_utf8.csv
+    year: 2022
+    stage: soll
+    parser: bund_csv
+    filename: hh_2022_utf8.csv
+  - url: https://www.bundeshaushalt.de/static/daten/2023/soll/HH_2023.csv
+    year: 2023
+    stage: soll
+    parser: bund_csv
+    filename: HH_2023.csv
+  - url: https://www.bundeshaushalt.de/static/daten/2024/soll/HH_2024_ALL.csv
+    year: 2024
+    stage: soll
+    parser: bund_csv
+    filename: HH_2024_ALL.csv
+  - url: https://www.bundeshaushalt.de/static/daten/2025/soll/HH_2025_ALL.csv
+    year: 2025
+    stage: soll
+    parser: bund_csv
+    filename: HH_2025_ALL.csv
+  - url: https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv
+    year: 2026
+    stage: soll
+    parser: bund_csv
+    filename: HH_2026_ALL.csv
+gaps:
+  - year: 2024
+    stage: soll
+    reason: PDF-Text ohne stabile Titelzeilen
+    url: https://www.bundeshaushalt.de/static/daten/2024/soll/epl14.pdf

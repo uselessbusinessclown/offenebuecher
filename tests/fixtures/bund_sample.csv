@@ -1,0 +1,4 @@
+einzelplan;einzelplan-text;einahmen-ausgaben;einahmen-ausgaben-text;kapitel;kapitel-text;titel;funktion;titel-text;flex;seite;soll ;titelgruppe;tgr-text
+"01";"Bundespräsident und Bundespräsidialamt";"A";"";"0101";"Bundespräsident";"42101";"011";"Bezüge des Bundespräsidenten";"ja";"7";260;
+"01";"Bundespräsident und Bundespräsidialamt";"A";"Sächliche Verwaltungsausgaben";"0101";"Bundespräsident";"52901";"011";"Außergewöhnlicher Aufwand";"nein";"6";1100;
+"60";"Allgemeine Finanzverwaltung";"A";"";"6092";"Sondervermögen Klima- und Transformationsfonds";"68601";"019";"Zuschuss";"nein";"40";5000;

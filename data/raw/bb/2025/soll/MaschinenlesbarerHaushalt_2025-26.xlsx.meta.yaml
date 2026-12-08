@@ -1,0 +1,22 @@
+url: https://mdf.brandenburg.de/sixcms/media.php/9/MaschinenlesbarerHaushalt%202025-26.xlsx
+jurisdiction: bb
+year: 2025
+stage: soll
+parser: tabular
+license: Amtliches Werk des Landes Brandenburg, Ministerium der Finanzen und für Europa
+sha256: bb596c519cff333788b733d9d67b09f4771c2b4b622fb6f985f6e80c33b4e4e1
+scale: euro
+columns:
+  einzelplan: EP
+  einzelplan_name: Bezeichnung
+  kapitel: Kapitel
+  kapitel_name: Bezeichnung.1
+  titelgruppe: TGr./MGr.
+  titelgruppe_name: Bezeichnung.2
+  titel: Titel
+  titel_name: Zweckbestimmung
+  funktion: FZ
+amounts:
+  '2025': Ansatz 2025 in EUR
+  '2026': Ansatz 2026 in EUR
+retrieved_at: '2026-12-08T22:14:53.014201+00:00'

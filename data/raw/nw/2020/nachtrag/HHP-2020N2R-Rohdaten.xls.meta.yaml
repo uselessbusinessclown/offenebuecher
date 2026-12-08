@@ -1,0 +1,18 @@
+url: https://www.haushalt.fm.nrw.de/daten/hh2020_2.ges/daten/pdf/2020/HHP-2020N2R-Rohdaten.xls
+jurisdiction: nw
+year: 2020
+stage: nachtrag
+parser: tabular
+license: Amtliches Werk, lizenzfrei nach § 5 Abs. 1 UrhG
+sha256: 851593dc6988fddd3030c68b5d5d6ffcab0c7f738d01a9af3506cb6e4ae4cd2e
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  kapitel: Kapitel
+  titel: Gruppe
+  titelgruppe: Zählnummer
+  funktion: Funktion
+  titel_name: Zweckbestimmung
+amounts:
+  2020: Ansatz 2020 in Euro
+retrieved_at: '2026-12-08T22:22:40.162194+00:00'

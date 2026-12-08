@@ -1,0 +1,22 @@
+url: https://www.berlin.de/sen/finanzen/service/daten/csv-opendata_doppelhaushalt_2024_2025.csv
+jurisdiction: be
+year: 2024
+stage: soll
+parser: tabular
+license: Creative Commons Attribution (CC BY), Senatsverwaltung für Finanzen Berlin
+sha256: 0e4335a6df6532b0ce01e44886e046f3e253fc61e6589422adfaf235c360a65e
+scale: euro
+columns:
+  einzelplan: Einzelplan
+  einzelplan_name: Einzelplanbezeichnung
+  kapitel: Kapitel
+  kapitel_name: Kapitelbezeichnung
+  titel: Titel
+  titel_name: Titelbezeichnung
+  funktion: Funktion
+  io: Titelart
+amounts: {}
+year_column: Jahr
+amount_column: Betrag
+sheet: null
+retrieved_at: '2026-12-08T22:27:38.933551+00:00'

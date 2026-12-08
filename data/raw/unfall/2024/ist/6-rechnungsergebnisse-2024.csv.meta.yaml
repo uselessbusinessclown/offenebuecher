@@ -1,0 +1,17 @@
+url: https://www.bmas.de/SharedDocs/Downloads/DE/Soziales/Unfallversicherung/6-rechnungsergebnisse-2024.csv?__blob=publicationFile&v=2
+jurisdiction: unfall
+year: 2024
+stage: ist
+parser: tabular
+license: Amtliches Werk oder die am Datensatz genannte Offenlizenz.
+sha256: 2421106ab8c23fc830444ebb426607b71e0edd0b02e1bccb93e27de5c8f855d3
+scale: null
+columns:
+  kapitel: 0
+  kapitel_name: 0
+  titelgruppe: 1
+  titelgruppe_name: 1
+  titel_name: 2
+amounts:
+  2024: 3
+retrieved_at: '2026-12-08T22:13:31.018555+00:00'

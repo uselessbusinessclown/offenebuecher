@@ -1,0 +1,3 @@
+Das Transparenzportal Hamburg hat einen maschinenlesbaren Haushaltsplan nur für den Doppelhaushalt 2017/2018. Ab 2019/2020 veröffentlicht die Finanzbehörde Gesamthaushalt und Einzelpläne als PDF (doppischer Produktplan, Beträge in Tsd. EUR). Ein Probe-Einzelplan 9.2 für 2025/2026 ergibt keine Titelzeilen.
+
+Erfasst sind die Lücken für die beschlossenen Doppelhaushalte 2019/2020 (Jahr 2020), 2021/2022, 2023/2024 und 2025/2026. Ein zusammenhängender Nachtragshaushalt als Datei ist nicht veröffentlicht; Nachbewilligungen liegen als einzelne Bürgerschaftsdrucksachen vor. Ein Plan 2027 ist nicht veröffentlicht.

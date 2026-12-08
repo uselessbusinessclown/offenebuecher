@@ -1,0 +1,74 @@
+id: by
+name: Landeshaushalt Bayern
+license: Amtliches Werk des Freistaates Bayern, Bayerisches Staatsministerium der Finanzen und für Heimat
+parser: tabular
+documents: []
+gaps:
+  - year: 2020
+    stage: soll
+    reason: Doppelhaushalt 2019/2020 nur als PDF-Einzelpläne. open.bydata und GovData haben keinen Staatshaushalt als Tabelle. Stichprobe Einzelplan 11 (Haushalt 2023) ergibt 0 Titelzeilen; Beträge stehen in Tsd. € in derselben Zeile wie der Titel.
+    url: https://www.stmfh.bayern.de/haushalt/staatshaushalt_2019/
+  - year: 2020
+    stage: nachtrag
+    reason: Nachtragsplan 2019/2020 und 2. Nachtragsplan 2020 nur als PDF (Nachtrag.pdf und Nachtrag2.pdf).
+    url: https://www.stmfh.bayern.de/haushalt/staatshaushalt_2019/Nachtrag2.pdf
+  - year: 2021
+    stage: soll
+    reason: Haushaltsplan 2021 nur als PDF-Einzelpläne. Ein Nachtrag ist auf der Übersichtsseite nicht verlinkt.
+    url: https://www.stmfh.bayern.de/haushalt/staatshaushalt_2021/
+  - year: 2022
+    stage: soll
+    reason: Haushaltsplan 2022 nur als PDF-Einzelpläne. Ein Nachtrag ist auf der Übersichtsseite nicht verlinkt.
+    url: https://www.stmfh.bayern.de/haushalt/2022/
+  - year: 2023
+    stage: soll
+    reason: Haushaltsplan 2023 nur als PDF, einschließlich Gesamthaushalt.pdf. Ein Nachtrag ist nicht verlinkt.
+    url: https://www.stmfh.bayern.de/haushalt/2023/Gesamthaushalt.pdf
+  - year: 2024
+    stage: soll
+    reason: Doppelhaushalt 2024/2025 nur als PDF, einschließlich Gesamthaushalt.pdf.
+    url: https://www.stmfh.bayern.de/haushalt/2025/Gesamthaushalt.pdf
+  - year: 2025
+    stage: soll
+    reason: Derselbe PDF-Doppelhaushalt 2024/2025.
+    url: https://www.stmfh.bayern.de/haushalt/2025/Gesamthaushalt.pdf
+  - year: 2025
+    stage: nachtrag
+    reason: Nachtragsplan 2025 nur als PDF.
+    url: https://www.stmfh.bayern.de/haushalt/2025/Nachtrag.pdf
+  - year: 2026
+    stage: soll
+    reason: Doppelhaushalt 2026/2027 nur als PDF, einschließlich Gesamthaushalt.pdf. Das Haushaltsgesetz ist beschlossen; der Nachtrag daneben ist ein Entwurf.
+    url: https://www.stmfh.bayern.de/haushalt/20262027e/Gesamthaushalt.pdf
+  - year: 2027
+    stage: soll
+    reason: Derselbe PDF-Doppelhaushalt 2026/2027.
+    url: https://www.stmfh.bayern.de/haushalt/20262027e/Gesamthaushalt.pdf
+  - year: 2027
+    stage: entwurf
+    reason: Nachtragsentwurf 2027 nur als PDF, nicht als beschlossener Nachtrag.
+    url: https://www.stmfh.bayern.de/haushalt/20262027e/Nachtrag.pdf
+  - year: 2020
+    stage: ist
+    reason: Haushaltsrechnung 2020 nur als PDF-Einzelpläne und Abschlussbericht.
+    url: https://www.stmfh.bayern.de/haushalt/haushaltsrechnungen/2020/
+  - year: 2021
+    stage: ist
+    reason: Haushaltsrechnung 2021 nur als PDF.
+    url: https://www.stmfh.bayern.de/haushalt/haushaltsrechnungen/2021/
+  - year: 2022
+    stage: ist
+    reason: Haushaltsrechnung 2022 nur als PDF.
+    url: https://www.stmfh.bayern.de/haushalt/haushaltsrechnungen/2022/
+  - year: 2023
+    stage: ist
+    reason: Haushaltsrechnung 2023 nur als PDF.
+    url: https://www.stmfh.bayern.de/haushalt/haushaltsrechnungen/2023/
+  - year: 2024
+    stage: ist
+    reason: Haushaltsrechnung 2024 nur als PDF.
+    url: https://www.stmfh.bayern.de/haushalt/haushaltsrechnungen/2024/
+  - year: 2025
+    stage: ist
+    reason: Haushaltsrechnung 2025 nur als PDF.
+    url: https://www.stmfh.bayern.de/haushalt/haushaltsrechnungen/2025/
