@@ -2,53 +2,1421 @@ id: mv
 name: Landeshaushalt Mecklenburg-Vorpommern
 license: Amtliches Werk des Landes. Finanzministerium Mecklenburg-Vorpommern.
 parser: tabular
-documents: []
+documents:
+- url: https://land-mv.de/sites/default/files/documents/EPL01_200304.pdf
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: EPL01_200304.pdf
+  scale: tausend
+  row_count: 140
+  collect_notes: 140 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/EPL02_200304.pdf
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: EPL02_200304.pdf
+  scale: tausend
+  row_count: 31
+  collect_notes: 31 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/EPL03_200304.pdf
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: EPL03_200304.pdf
+  scale: tausend
+  row_count: 100
+  collect_notes: 100 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/EPL04_200304.pdf
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: EPL04_200304.pdf
+  scale: tausend
+  row_count: 459
+  collect_notes: 459 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/EPL05_200304.pdf
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: EPL05_200304.pdf
+  scale: tausend
+  row_count: 249
+  collect_notes: 249 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/EPL06_200304.pdf
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: EPL06_200304.pdf
+  scale: tausend
+  row_count: 163
+  collect_notes: 163 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/EPL07_200304.pdf
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: EPL07_200304.pdf
+  scale: tausend
+  row_count: 462
+  collect_notes: 462 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/EPL08_200304.pdf
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: EPL08_200304.pdf
+  scale: tausend
+  row_count: 794
+  collect_notes: 794 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/EPL09_200304.pdf
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: EPL09_200304.pdf
+  scale: tausend
+  row_count: 313
+  collect_notes: 313 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/EPL10_200304-1.pdf
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: EPL10_200304-1.pdf
+  scale: tausend
+  row_count: 332
+  collect_notes: 332 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/EPL11_200304.pdf
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: EPL11_200304.pdf
+  scale: tausend
+  row_count: 132
+  collect_notes: 132 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/EPL12_200304.pdf
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: EPL12_200304.pdf
+  scale: tausend
+  row_count: 62
+  collect_notes: 62 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/EPL14_200304.pdf
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: EPL14_200304.pdf
+  scale: tausend
+  row_count: 19
+  collect_notes: 19 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/EPL15_200304.pdf
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: EPL15_200304.pdf
+  scale: tausend
+  row_count: 365
+  collect_notes: 365 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/EPL01_200304.pdf
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: EPL01_200304.pdf
+  scale: tausend
+  row_count: 139
+  collect_notes: 139 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/EPL02_200304.pdf
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: EPL02_200304.pdf
+  scale: tausend
+  row_count: 29
+  collect_notes: 29 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/EPL03_200304.pdf
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: EPL03_200304.pdf
+  scale: tausend
+  row_count: 99
+  collect_notes: 99 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/EPL04_200304.pdf
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: EPL04_200304.pdf
+  scale: tausend
+  row_count: 454
+  collect_notes: 454 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/EPL05_200304.pdf
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: EPL05_200304.pdf
+  scale: tausend
+  row_count: 245
+  collect_notes: 245 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/EPL06_200304.pdf
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: EPL06_200304.pdf
+  scale: tausend
+  row_count: 149
+  collect_notes: 149 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/EPL07_200304.pdf
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: EPL07_200304.pdf
+  scale: tausend
+  row_count: 461
+  collect_notes: 461 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/EPL08_200304.pdf
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: EPL08_200304.pdf
+  scale: tausend
+  row_count: 634
+  collect_notes: 634 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/EPL09_200304.pdf
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: EPL09_200304.pdf
+  scale: tausend
+  row_count: 312
+  collect_notes: 312 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/EPL10_200304-1.pdf
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: EPL10_200304-1.pdf
+  scale: tausend
+  row_count: 327
+  collect_notes: 327 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/EPL11_200304.pdf
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: EPL11_200304.pdf
+  scale: tausend
+  row_count: 127
+  collect_notes: 127 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/EPL12_200304.pdf
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: EPL12_200304.pdf
+  scale: tausend
+  row_count: 58
+  collect_notes: 58 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/EPL14_200304.pdf
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: EPL14_200304.pdf
+  scale: tausend
+  row_count: 19
+  collect_notes: 19 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/EPL15_200304.pdf
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: EPL15_200304.pdf
+  scale: tausend
+  row_count: 343
+  collect_notes: 343 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/IN_01230215.pdf
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: IN_01230215.pdf
+  scale: tausend
+  row_count: 148
+  collect_notes: 148 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/IN_02230215.pdf
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: IN_02230215.pdf
+  scale: tausend
+  row_count: 28
+  collect_notes: 28 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/IN_03230215.pdf
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: IN_03230215.pdf
+  scale: tausend
+  row_count: 77
+  collect_notes: 77 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/IN_04230215.pdf
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: IN_04230215.pdf
+  scale: tausend
+  row_count: 527
+  collect_notes: 527 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/IN_05230215.pdf
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: IN_05230215.pdf
+  scale: tausend
+  row_count: 203
+  collect_notes: 203 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/IN_06230215.pdf
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: IN_06230215.pdf
+  scale: tausend
+  row_count: 316
+  collect_notes: 316 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/IN_07230215.pdf
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: IN_07230215.pdf
+  scale: tausend
+  row_count: 244
+  collect_notes: 244 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/IN_08230215.pdf
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: IN_08230215.pdf
+  scale: tausend
+  row_count: 832
+  collect_notes: 832 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/IN_09230215.pdf
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: IN_09230215.pdf
+  scale: tausend
+  row_count: 314
+  collect_notes: 314 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/IN_10230215.pdf
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: IN_10230215.pdf
+  scale: tausend
+  row_count: 349
+  collect_notes: 349 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/IN_11230215.pdf
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: IN_11230215.pdf
+  scale: tausend
+  row_count: 127
+  collect_notes: 127 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/IN_12230215.pdf
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: IN_12230215.pdf
+  scale: tausend
+  row_count: 45
+  collect_notes: 45 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/IN_13230215.pdf
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: IN_13230215.pdf
+  scale: tausend
+  row_count: 411
+  collect_notes: 411 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/IN_14230215.pdf
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: IN_14230215.pdf
+  scale: tausend
+  row_count: 19
+  collect_notes: 19 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/IN_01230215.pdf
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: IN_01230215.pdf
+  scale: tausend
+  row_count: 148
+  collect_notes: 148 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/IN_02230215.pdf
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: IN_02230215.pdf
+  scale: tausend
+  row_count: 28
+  collect_notes: 28 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/IN_03230215.pdf
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: IN_03230215.pdf
+  scale: tausend
+  row_count: 84
+  collect_notes: 84 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/IN_04230215.pdf
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: IN_04230215.pdf
+  scale: tausend
+  row_count: 531
+  collect_notes: 531 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/IN_05230215.pdf
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: IN_05230215.pdf
+  scale: tausend
+  row_count: 200
+  collect_notes: 200 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/IN_06230215.pdf
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: IN_06230215.pdf
+  scale: tausend
+  row_count: 307
+  collect_notes: 307 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/IN_07230215.pdf
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: IN_07230215.pdf
+  scale: tausend
+  row_count: 243
+  collect_notes: 243 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/IN_08230215.pdf
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: IN_08230215.pdf
+  scale: tausend
+  row_count: 712
+  collect_notes: 712 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/IN_09230215.pdf
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: IN_09230215.pdf
+  scale: tausend
+  row_count: 314
+  collect_notes: 314 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/IN_10230215.pdf
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: IN_10230215.pdf
+  scale: tausend
+  row_count: 343
+  collect_notes: 343 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/IN_11230215.pdf
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: IN_11230215.pdf
+  scale: tausend
+  row_count: 122
+  collect_notes: 122 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/IN_12230215.pdf
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: IN_12230215.pdf
+  scale: tausend
+  row_count: 49
+  collect_notes: 49 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/IN_13230215.pdf
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: IN_13230215.pdf
+  scale: tausend
+  row_count: 412
+  collect_notes: 412 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/IN_14230215.pdf
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: IN_14230215.pdf
+  scale: tausend
+  row_count: 19
+  collect_notes: 19 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-01.pdf
+  year: 2024
+  stage: entwurf
+  parser: pdf
+  filename: EP-01.pdf
+  scale: tausend
+  row_count: 149
+  collect_notes: 149 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-02.pdf
+  year: 2024
+  stage: entwurf
+  parser: pdf
+  filename: EP-02.pdf
+  scale: tausend
+  row_count: 28
+  collect_notes: 28 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-03.pdf
+  year: 2024
+  stage: entwurf
+  parser: pdf
+  filename: EP-03.pdf
+  scale: tausend
+  row_count: 78
+  collect_notes: 78 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-04.pdf
+  year: 2024
+  stage: entwurf
+  parser: pdf
+  filename: EP-04.pdf
+  scale: tausend
+  row_count: 470
+  collect_notes: 470 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-05.pdf
+  year: 2024
+  stage: entwurf
+  parser: pdf
+  filename: EP-05.pdf
+  scale: tausend
+  row_count: 166
+  collect_notes: 166 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-06.pdf
+  year: 2024
+  stage: entwurf
+  parser: pdf
+  filename: EP-06.pdf
+  scale: tausend
+  row_count: 310
+  collect_notes: 310 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-07.pdf
+  year: 2024
+  stage: entwurf
+  parser: pdf
+  filename: EP-07.pdf
+  scale: tausend
+  row_count: 251
+  collect_notes: 251 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-09.pdf
+  year: 2024
+  stage: entwurf
+  parser: pdf
+  filename: EP-09.pdf
+  scale: tausend
+  row_count: 313
+  collect_notes: 313 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-10.pdf
+  year: 2024
+  stage: entwurf
+  parser: pdf
+  filename: EP-10.pdf
+  scale: tausend
+  row_count: 330
+  collect_notes: 330 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-11.pdf
+  year: 2024
+  stage: entwurf
+  parser: pdf
+  filename: EP-11.pdf
+  scale: tausend
+  row_count: 124
+  collect_notes: 124 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-12.pdf
+  year: 2024
+  stage: entwurf
+  parser: pdf
+  filename: EP-12.pdf
+  scale: tausend
+  row_count: 50
+  collect_notes: 50 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-13.pdf
+  year: 2024
+  stage: entwurf
+  parser: pdf
+  filename: EP-13.pdf
+  scale: tausend
+  row_count: 372
+  collect_notes: 372 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-14.pdf
+  year: 2024
+  stage: entwurf
+  parser: pdf
+  filename: EP-14.pdf
+  scale: tausend
+  row_count: 19
+  collect_notes: 19 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-15.pdf
+  year: 2024
+  stage: entwurf
+  parser: pdf
+  filename: EP-15.pdf
+  scale: tausend
+  row_count: 262
+  collect_notes: 262 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://land-mv.de/sites/default/files/documents/Epl._01_IN0115042024.pdf
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Epl._01_IN0115042024.pdf
+  scale: tausend
+  row_count: 149
+  collect_notes: 149 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/Epl._02_IN0215042024.pdf
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Epl._02_IN0215042024.pdf
+  scale: tausend
+  row_count: 28
+  collect_notes: 28 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._03_IN0315042024.pdf
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Epl._03_IN0315042024.pdf
+  scale: tausend
+  row_count: 78
+  collect_notes: 78 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._04_IN0415042024.pdf
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Epl._04_IN0415042024.pdf
+  scale: tausend
+  row_count: 471
+  collect_notes: 471 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/Epl._05_IN0515042024.pdf
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Epl._05_IN0515042024.pdf
+  scale: tausend
+  row_count: 166
+  collect_notes: 166 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._06_IN0615042024.pdf
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Epl._06_IN0615042024.pdf
+  scale: tausend
+  row_count: 310
+  collect_notes: 310 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._07_IN0715042024.pdf
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Epl._07_IN0715042024.pdf
+  scale: tausend
+  row_count: 251
+  collect_notes: 251 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._08_IN0815042024-1.pdf
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Epl._08_IN0815042024-1.pdf
+  scale: tausend
+  row_count: 733
+  collect_notes: 733 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._09_IN0915042024.pdf
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Epl._09_IN0915042024.pdf
+  scale: tausend
+  row_count: 313
+  collect_notes: 313 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._10_IN1015042024.pdf
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Epl._10_IN1015042024.pdf
+  scale: tausend
+  row_count: 332
+  collect_notes: 332 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/Epl._11_IN1115042024.pdf
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Epl._11_IN1115042024.pdf
+  scale: tausend
+  row_count: 125
+  collect_notes: 125 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/Epl._12_IN1215042024.pdf
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Epl._12_IN1215042024.pdf
+  scale: tausend
+  row_count: 49
+  collect_notes: 49 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._13_IN1315042024.pdf
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Epl._13_IN1315042024.pdf
+  scale: tausend
+  row_count: 375
+  collect_notes: 375 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/Epl._14_IN1415042024.pdf
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Epl._14_IN1415042024.pdf
+  scale: tausend
+  row_count: 19
+  collect_notes: 19 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/Epl._15_IN1515042024.pdf
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Epl._15_IN1515042024.pdf
+  scale: tausend
+  row_count: 262
+  collect_notes: 262 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-01.pdf
+  year: 2025
+  stage: entwurf
+  parser: pdf
+  filename: EP-01.pdf
+  scale: tausend
+  row_count: 149
+  collect_notes: 149 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-02.pdf
+  year: 2025
+  stage: entwurf
+  parser: pdf
+  filename: EP-02.pdf
+  scale: tausend
+  row_count: 28
+  collect_notes: 28 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-03.pdf
+  year: 2025
+  stage: entwurf
+  parser: pdf
+  filename: EP-03.pdf
+  scale: tausend
+  row_count: 74
+  collect_notes: 74 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-04.pdf
+  year: 2025
+  stage: entwurf
+  parser: pdf
+  filename: EP-04.pdf
+  scale: tausend
+  row_count: 475
+  collect_notes: 475 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-05.pdf
+  year: 2025
+  stage: entwurf
+  parser: pdf
+  filename: EP-05.pdf
+  scale: tausend
+  row_count: 174
+  collect_notes: 174 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-06.pdf
+  year: 2025
+  stage: entwurf
+  parser: pdf
+  filename: EP-06.pdf
+  scale: tausend
+  row_count: 305
+  collect_notes: 305 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-07.pdf
+  year: 2025
+  stage: entwurf
+  parser: pdf
+  filename: EP-07.pdf
+  scale: tausend
+  row_count: 259
+  collect_notes: 259 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-09.pdf
+  year: 2025
+  stage: entwurf
+  parser: pdf
+  filename: EP-09.pdf
+  scale: tausend
+  row_count: 313
+  collect_notes: 313 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-10.pdf
+  year: 2025
+  stage: entwurf
+  parser: pdf
+  filename: EP-10.pdf
+  scale: tausend
+  row_count: 324
+  collect_notes: 324 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-11.pdf
+  year: 2025
+  stage: entwurf
+  parser: pdf
+  filename: EP-11.pdf
+  scale: tausend
+  row_count: 119
+  collect_notes: 119 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-12.pdf
+  year: 2025
+  stage: entwurf
+  parser: pdf
+  filename: EP-12.pdf
+  scale: tausend
+  row_count: 47
+  collect_notes: 47 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-13.pdf
+  year: 2025
+  stage: entwurf
+  parser: pdf
+  filename: EP-13.pdf
+  scale: tausend
+  row_count: 371
+  collect_notes: 371 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-14.pdf
+  year: 2025
+  stage: entwurf
+  parser: pdf
+  filename: EP-14.pdf
+  scale: tausend
+  row_count: 19
+  collect_notes: 19 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-15.pdf
+  year: 2025
+  stage: entwurf
+  parser: pdf
+  filename: EP-15.pdf
+  scale: tausend
+  row_count: 258
+  collect_notes: 258 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://land-mv.de/sites/default/files/documents/Epl._01_IN0115042024.pdf
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Epl._01_IN0115042024.pdf
+  scale: tausend
+  row_count: 149
+  collect_notes: 149 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/Epl._02_IN0215042024.pdf
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Epl._02_IN0215042024.pdf
+  scale: tausend
+  row_count: 28
+  collect_notes: 28 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._03_IN0315042024.pdf
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Epl._03_IN0315042024.pdf
+  scale: tausend
+  row_count: 74
+  collect_notes: 74 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._04_IN0415042024.pdf
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Epl._04_IN0415042024.pdf
+  scale: tausend
+  row_count: 476
+  collect_notes: 476 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/Epl._05_IN0515042024.pdf
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Epl._05_IN0515042024.pdf
+  scale: tausend
+  row_count: 174
+  collect_notes: 174 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._06_IN0615042024.pdf
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Epl._06_IN0615042024.pdf
+  scale: tausend
+  row_count: 305
+  collect_notes: 305 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._07_IN0715042024.pdf
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Epl._07_IN0715042024.pdf
+  scale: tausend
+  row_count: 259
+  collect_notes: 259 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._08_IN0815042024-1.pdf
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Epl._08_IN0815042024-1.pdf
+  scale: tausend
+  row_count: 720
+  collect_notes: 720 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._09_IN0915042024.pdf
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Epl._09_IN0915042024.pdf
+  scale: tausend
+  row_count: 313
+  collect_notes: 313 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._10_IN1015042024.pdf
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Epl._10_IN1015042024.pdf
+  scale: tausend
+  row_count: 326
+  collect_notes: 326 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/Epl._11_IN1115042024.pdf
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Epl._11_IN1115042024.pdf
+  scale: tausend
+  row_count: 120
+  collect_notes: 120 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/Epl._12_IN1215042024.pdf
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Epl._12_IN1215042024.pdf
+  scale: tausend
+  row_count: 46
+  collect_notes: 46 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._13_IN1315042024.pdf
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Epl._13_IN1315042024.pdf
+  scale: tausend
+  row_count: 374
+  collect_notes: 374 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/Epl._14_IN1415042024.pdf
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Epl._14_IN1415042024.pdf
+  scale: tausend
+  row_count: 19
+  collect_notes: 19 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/documents/Epl._15_IN1515042024.pdf
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Epl._15_IN1515042024.pdf
+  scale: tausend
+  row_count: 258
+  collect_notes: 258 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP01-Landtag.pdf
+  year: 2026
+  stage: entwurf
+  parser: pdf
+  filename: EP01-Landtag.pdf
+  scale: tausend
+  row_count: 153
+  collect_notes: 153 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP02-Landesrechungshof.pdf
+  year: 2026
+  stage: entwurf
+  parser: pdf
+  filename: EP02-Landesrechungshof.pdf
+  scale: tausend
+  row_count: 30
+  collect_notes: 30 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP03-Staatskanzlei.pdf
+  year: 2026
+  stage: entwurf
+  parser: pdf
+  filename: EP03-Staatskanzlei.pdf
+  scale: tausend
+  row_count: 64
+  collect_notes: 64 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP04-Inneres-Bau.pdf
+  year: 2026
+  stage: entwurf
+  parser: pdf
+  filename: EP04-Inneres-Bau.pdf
+  scale: tausend
+  row_count: 467
+  collect_notes: 467 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP05-Finanzen-Digitalisierung.pdf
+  year: 2026
+  stage: entwurf
+  parser: pdf
+  filename: EP05-Finanzen-Digitalisierung.pdf
+  scale: tausend
+  row_count: 166
+  collect_notes: 166 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP06-Wirtschaft.pdf
+  year: 2026
+  stage: entwurf
+  parser: pdf
+  filename: EP06-Wirtschaft.pdf
+  scale: tausend
+  row_count: 294
+  collect_notes: 294 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP07-Bildung.pdf
+  year: 2026
+  stage: entwurf
+  parser: pdf
+  filename: EP07-Bildung.pdf
+  scale: tausend
+  row_count: 253
+  collect_notes: 253 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP08-Klimaschutz.pdf
+  year: 2026
+  stage: entwurf
+  parser: pdf
+  filename: EP08-Klimaschutz.pdf
+  scale: tausend
+  row_count: 616
+  collect_notes: 616 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP09-Justiz.pdf
+  year: 2026
+  stage: entwurf
+  parser: pdf
+  filename: EP09-Justiz.pdf
+  scale: tausend
+  row_count: 287
+  collect_notes: 287 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP10-Soziales.pdf
+  year: 2026
+  stage: entwurf
+  parser: pdf
+  filename: EP10-Soziales.pdf
+  scale: tausend
+  row_count: 316
+  collect_notes: 316 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP11-Allgemeine-Finanzverwaltung.pdf
+  year: 2026
+  stage: entwurf
+  parser: pdf
+  filename: EP11-Allgemeine-Finanzverwaltung.pdf
+  scale: tausend
+  row_count: 103
+  collect_notes: 103 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP12-Hochbaumassnahmen.pdf
+  year: 2026
+  stage: entwurf
+  parser: pdf
+  filename: EP12-Hochbaumassnahmen.pdf
+  scale: tausend
+  row_count: 45
+  collect_notes: 45 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP13-Wissenschaft.pdf
+  year: 2026
+  stage: entwurf
+  parser: pdf
+  filename: EP13-Wissenschaft.pdf
+  scale: tausend
+  row_count: 376
+  collect_notes: 376 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP14-Landesverfassungsgericht.pdf
+  year: 2026
+  stage: entwurf
+  parser: pdf
+  filename: EP14-Landesverfassungsgericht.pdf
+  scale: tausend
+  row_count: 19
+  collect_notes: 19 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP15-Digitalisierung.pdf
+  year: 2026
+  stage: entwurf
+  parser: pdf
+  filename: EP15-Digitalisierung.pdf
+  scale: tausend
+  row_count: 259
+  collect_notes: 259 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._01_IN01260409.pdf
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Epl._01_IN01260409.pdf
+  scale: tausend
+  row_count: 164
+  collect_notes: 164 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._02_IN01260409.pdf
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Epl._02_IN01260409.pdf
+  scale: tausend
+  row_count: 30
+  collect_notes: 30 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._03_IN01260409.pdf
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Epl._03_IN01260409.pdf
+  scale: tausend
+  row_count: 65
+  collect_notes: 65 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-12/Epl._04_IN01260409-1.pdf
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Epl._04_IN01260409-1.pdf
+  scale: tausend
+  row_count: 477
+  collect_notes: 477 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-12/Epl._05_IN01260409.pdf
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Epl._05_IN01260409.pdf
+  scale: tausend
+  row_count: 176
+  collect_notes: 176 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._06_IN01260409-1.pdf
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Epl._06_IN01260409-1.pdf
+  scale: tausend
+  row_count: 300
+  collect_notes: 300 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-12/Epl._07_IN01260409.pdf
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Epl._07_IN01260409.pdf
+  scale: tausend
+  row_count: 256
+  collect_notes: 256 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._08_IN01260409.pdf
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Epl._08_IN01260409.pdf
+  scale: tausend
+  row_count: 613
+  collect_notes: 613 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._09_IN01260409.pdf
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Epl._09_IN01260409.pdf
+  scale: tausend
+  row_count: 286
+  collect_notes: 286 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._10_IN01260409.pdf
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Epl._10_IN01260409.pdf
+  scale: tausend
+  row_count: 320
+  collect_notes: 320 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._11_IN01260409.pdf
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Epl._11_IN01260409.pdf
+  scale: tausend
+  row_count: 105
+  collect_notes: 105 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._12_IN01260409.pdf
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Epl._12_IN01260409.pdf
+  scale: tausend
+  row_count: 48
+  collect_notes: 48 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._13_IN01260409.pdf
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Epl._13_IN01260409.pdf
+  scale: tausend
+  row_count: 380
+  collect_notes: 380 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._14_IN01260409.pdf
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Epl._14_IN01260409.pdf
+  scale: tausend
+  row_count: 19
+  collect_notes: 19 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._15_IN01260409.pdf
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Epl._15_IN01260409.pdf
+  scale: tausend
+  row_count: 233
+  collect_notes: 233 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP01-Landtag.pdf
+  year: 2027
+  stage: entwurf
+  parser: pdf
+  filename: EP01-Landtag.pdf
+  scale: tausend
+  row_count: 132
+  collect_notes: 132 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP02-Landesrechungshof.pdf
+  year: 2027
+  stage: entwurf
+  parser: pdf
+  filename: EP02-Landesrechungshof.pdf
+  scale: tausend
+  row_count: 28
+  collect_notes: 28 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP03-Staatskanzlei.pdf
+  year: 2027
+  stage: entwurf
+  parser: pdf
+  filename: EP03-Staatskanzlei.pdf
+  scale: tausend
+  row_count: 65
+  collect_notes: 65 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP04-Inneres-Bau.pdf
+  year: 2027
+  stage: entwurf
+  parser: pdf
+  filename: EP04-Inneres-Bau.pdf
+  scale: tausend
+  row_count: 461
+  collect_notes: 461 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP05-Finanzen-Digitalisierung.pdf
+  year: 2027
+  stage: entwurf
+  parser: pdf
+  filename: EP05-Finanzen-Digitalisierung.pdf
+  scale: tausend
+  row_count: 167
+  collect_notes: 167 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP06-Wirtschaft.pdf
+  year: 2027
+  stage: entwurf
+  parser: pdf
+  filename: EP06-Wirtschaft.pdf
+  scale: tausend
+  row_count: 292
+  collect_notes: 292 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP07-Bildung.pdf
+  year: 2027
+  stage: entwurf
+  parser: pdf
+  filename: EP07-Bildung.pdf
+  scale: tausend
+  row_count: 250
+  collect_notes: 250 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP08-Klimaschutz.pdf
+  year: 2027
+  stage: entwurf
+  parser: pdf
+  filename: EP08-Klimaschutz.pdf
+  scale: tausend
+  row_count: 612
+  collect_notes: 612 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP09-Justiz.pdf
+  year: 2027
+  stage: entwurf
+  parser: pdf
+  filename: EP09-Justiz.pdf
+  scale: tausend
+  row_count: 294
+  collect_notes: 294 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP10-Soziales.pdf
+  year: 2027
+  stage: entwurf
+  parser: pdf
+  filename: EP10-Soziales.pdf
+  scale: tausend
+  row_count: 317
+  collect_notes: 317 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP11-Allgemeine-Finanzverwaltung.pdf
+  year: 2027
+  stage: entwurf
+  parser: pdf
+  filename: EP11-Allgemeine-Finanzverwaltung.pdf
+  scale: tausend
+  row_count: 101
+  collect_notes: 101 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP12-Hochbaumassnahmen.pdf
+  year: 2027
+  stage: entwurf
+  parser: pdf
+  filename: EP12-Hochbaumassnahmen.pdf
+  scale: tausend
+  row_count: 45
+  collect_notes: 45 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP13-Wissenschaft.pdf
+  year: 2027
+  stage: entwurf
+  parser: pdf
+  filename: EP13-Wissenschaft.pdf
+  scale: tausend
+  row_count: 374
+  collect_notes: 374 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP14-Landesverfassungsgericht.pdf
+  year: 2027
+  stage: entwurf
+  parser: pdf
+  filename: EP14-Landesverfassungsgericht.pdf
+  scale: tausend
+  row_count: 19
+  collect_notes: 19 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP15-Digitalisierung.pdf
+  year: 2027
+  stage: entwurf
+  parser: pdf
+  filename: EP15-Digitalisierung.pdf
+  scale: tausend
+  row_count: 259
+  collect_notes: 259 Titelzeilen, Einheit tausend. Entwurfsspalte des Landtags.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._01_IN01260409.pdf
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Epl._01_IN01260409.pdf
+  scale: tausend
+  row_count: 141
+  collect_notes: 141 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._02_IN01260409.pdf
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Epl._02_IN01260409.pdf
+  scale: tausend
+  row_count: 28
+  collect_notes: 28 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._03_IN01260409.pdf
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Epl._03_IN01260409.pdf
+  scale: tausend
+  row_count: 66
+  collect_notes: 66 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-12/Epl._04_IN01260409-1.pdf
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Epl._04_IN01260409-1.pdf
+  scale: tausend
+  row_count: 471
+  collect_notes: 471 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-12/Epl._05_IN01260409.pdf
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Epl._05_IN01260409.pdf
+  scale: tausend
+  row_count: 176
+  collect_notes: 176 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._06_IN01260409-1.pdf
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Epl._06_IN01260409-1.pdf
+  scale: tausend
+  row_count: 298
+  collect_notes: 298 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-12/Epl._07_IN01260409.pdf
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Epl._07_IN01260409.pdf
+  scale: tausend
+  row_count: 253
+  collect_notes: 253 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._08_IN01260409.pdf
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Epl._08_IN01260409.pdf
+  scale: tausend
+  row_count: 609
+  collect_notes: 609 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._09_IN01260409.pdf
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Epl._09_IN01260409.pdf
+  scale: tausend
+  row_count: 293
+  collect_notes: 293 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._10_IN01260409.pdf
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Epl._10_IN01260409.pdf
+  scale: tausend
+  row_count: 320
+  collect_notes: 320 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._11_IN01260409.pdf
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Epl._11_IN01260409.pdf
+  scale: tausend
+  row_count: 103
+  collect_notes: 103 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._12_IN01260409.pdf
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Epl._12_IN01260409.pdf
+  scale: tausend
+  row_count: 47
+  collect_notes: 47 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._13_IN01260409.pdf
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Epl._13_IN01260409.pdf
+  scale: tausend
+  row_count: 378
+  collect_notes: 378 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._14_IN01260409.pdf
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Epl._14_IN01260409.pdf
+  scale: tausend
+  row_count: 19
+  collect_notes: 19 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
+- url: https://land-mv.de/sites/default/files/2026-10/Epl._15_IN01260409.pdf
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Epl._15_IN01260409.pdf
+  scale: tausend
+  row_count: 231
+  collect_notes: 231 Titelzeilen, Einheit tausend. Soll-Spalte des Einzelplans.
 gaps:
-  - year: 2020
-    stage: soll
-    reason: Kein CSV/XLSX beim Finanzministerium oder auf GovData. Einzelpläne und Gesamtplan 2020/2021 sind PDF (Beträge in TEUR, Titel wie 421.01). Der PDF-Parser erkennt keine Titelzeilen.
-    url: https://land-mv.de/sites/default/files/2026-10/Gesamtplan_200304.pdf
-  - year: 2021
-    stage: soll
-    reason: Kein CSV/XLSX. Doppelhaushalt 2020/2021 nur als PDF-Gesamtplan und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen.
-    url: https://land-mv.de/sites/default/files/2026-10/Gesamtplan_200304.pdf
-  - year: 2020
-    stage: nachtrag
-    reason: Nachtrag zum Haushaltsplan 2020/2021 nur als PDF, ohne Tabelle. Der PDF-Parser erkennt keine Titelzeilen.
-    url: https://land-mv.de/sites/default/files/documents/Nachtrag%202020-2021_04062021.pdf
-  - year: 2021
-    stage: nachtrag
-    reason: Nachtrag zum Haushaltsplan 2020/2021 nur als PDF, ohne Tabelle. Der PDF-Parser erkennt keine Titelzeilen.
-    url: https://land-mv.de/sites/default/files/documents/Nachtrag%202020-2021_04062021.pdf
-  - year: 2022
-    stage: soll
-    reason: Kein CSV/XLSX. Doppelhaushalt 2022/2023 nur als PDF-Gesamtband und Einzelpläne (Beträge in TEUR). Der PDF-Parser erkennt keine Titelzeilen.
-    url: https://land-mv.de/sites/default/files/2026-10/IN_GB230215_Gesamtband.pdf
-  - year: 2023
-    stage: soll
-    reason: Kein CSV/XLSX. Doppelhaushalt 2022/2023 nur als PDF-Gesamtband und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen.
-    url: https://land-mv.de/sites/default/files/2026-10/IN_GB230215_Gesamtband.pdf
-  - year: 2023
-    stage: nachtrag
-    reason: Nachtrag zum Haushaltsplan 2023 nur als PDF-Gesamtplan, ohne Tabelle. Der PDF-Parser erkennt keine Titelzeilen.
-    url: https://land-mv.de/sites/default/files/documents/IN_NT230215_Nachtrag_2023.pdf
-  - year: 2024
-    stage: soll
-    reason: Kein CSV/XLSX. Doppelhaushalt 2024/2025 nur als PDF-Gesamtband und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen.
-    url: https://land-mv.de/sites/default/files/2026-10/Gesamtband_IN15042024.pdf
-  - year: 2025
-    stage: soll
-    reason: Kein CSV/XLSX. Doppelhaushalt 2024/2025 nur als PDF-Gesamtband und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen.
-    url: https://land-mv.de/sites/default/files/2026-10/Gesamtband_IN15042024.pdf
-  - year: 2025
-    stage: nachtrag
-    reason: Nachtrag zum Haushaltsplan 2025 nur als PDF, ohne Tabelle. Der PDF-Parser erkennt keine Titelzeilen.
-    url: https://land-mv.de/sites/default/files/documents/IN_NT250820_Nachtrag_2025.pdf
-  - year: 2026
-    stage: soll
-    reason: Kein CSV/XLSX. Doppelhaushalt 2026/2027 nur als PDF-Gesamtplan und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen.
-    url: https://land-mv.de/sites/default/files/2026-09/Haushaltsplan%202026%202027.pdf
-  - year: 2027
-    stage: soll
-    reason: Kein CSV/XLSX. Doppelhaushalt 2026/2027 nur als PDF-Gesamtplan und Einzelpläne. Der PDF-Parser erkennt keine Titelzeilen.
-    url: https://land-mv.de/sites/default/files/2026-09/Haushaltsplan%202026%202027.pdf
+- year: 2020
+  stage: nachtrag
+  reason: Nachtrag zum Haushaltsplan 2020/2021 nur als PDF-Gesamtplan. pdfplumber
+    findet seitenweise keine Titelzeile mit Nummer, Bezeichnung und Betrag. Die Datei
+    ist nicht gespeichert.
+  url: https://land-mv.de/sites/default/files/documents/Nachtrag%202020-2021_04062021.pdf
+- year: 2021
+  stage: nachtrag
+  reason: Nachtrag zum Haushaltsplan 2020/2021 nur als PDF-Gesamtplan. pdfplumber
+    findet seitenweise keine Titelzeile mit Nummer, Bezeichnung und Betrag. Die Datei
+    ist nicht gespeichert.
+  url: https://land-mv.de/sites/default/files/documents/Nachtrag%202020-2021_04062021.pdf
+- year: 2023
+  stage: nachtrag
+  reason: Nachtrag zum Haushaltsplan 2023 nur als PDF-Gesamtplan. pdfplumber findet
+    seitenweise keine Titelzeile mit Nummer, Bezeichnung und Betrag. Die Datei ist
+    nicht gespeichert.
+  url: https://land-mv.de/sites/default/files/documents/IN_NT230215_Nachtrag_2023.pdf
+- year: 2025
+  stage: nachtrag
+  reason: Nachtrag zum Haushaltsplan 2025 nur als PDF-Gesamtplan. pdfplumber findet
+    seitenweise keine Titelzeile mit Nummer, Bezeichnung und Betrag. Die Datei ist
+    nicht gespeichert.
+  url: https://land-mv.de/sites/default/files/documents/IN_NT250820_Nachtrag_2025.pdf
