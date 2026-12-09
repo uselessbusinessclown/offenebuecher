@@ -1,0 +1,8 @@
+url: https://mf.sachsen-anhalt.de/api/media/Haushaltsplan%202022-e3b0c442.pdf?collection=document
+jurisdiction: st
+year: 2022
+stage: soll
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 231b9ee6549f8b3afe8d919e80866d5ccfc912839545dbc70ae665d41d6df1b8
+scale: euro

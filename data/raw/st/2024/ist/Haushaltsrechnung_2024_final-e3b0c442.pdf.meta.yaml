@@ -1,0 +1,8 @@
+url: https://mf.sachsen-anhalt.de/api/media/Haushaltsrechnung_2024_final-e3b0c442.pdf?collection=document
+jurisdiction: st
+year: 2024
+stage: ist
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: fbb50ccf7a6893779ac2250e7eba5ab2bd0a3e2d1e03dc87e900d8a041ac7a98
+scale: euro

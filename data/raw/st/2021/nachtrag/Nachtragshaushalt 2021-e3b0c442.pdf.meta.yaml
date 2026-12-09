@@ -1,0 +1,8 @@
+url: https://mf.sachsen-anhalt.de/api/media/Nachtragshaushalt%202021-e3b0c442.pdf?collection=document
+jurisdiction: st
+year: 2021
+stage: nachtrag
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: fef27f66f3f5d59be643c9998cc396cbee2f2d5693475260db842c6f5e53f0e0
+scale: euro

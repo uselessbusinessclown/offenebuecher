@@ -1,0 +1,8 @@
+url: https://mf.sachsen-anhalt.de/api/media/Haushaltsrechnung_2020-e3b0c442.pdf?collection=document
+jurisdiction: st
+year: 2020
+stage: ist
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 9c035b5b2853d358105ba08718f45a8af8002d7115b1efd2ff88fb58e8825bda
+scale: euro

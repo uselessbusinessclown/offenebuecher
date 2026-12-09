@@ -1,0 +1,8 @@
+url: https://mf.sachsen-anhalt.de/api/media/Haushaltsplan%20f%C3%BCr%20Haushaltsjahre%202020%20-%202021-e3b0c442.pdf?collection=document
+jurisdiction: st
+year: 2021
+stage: soll
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: ff70b82782164b66c03c46742122d4a22b2bea8743bd7caf62ce4ae12bc6b941
+scale: euro

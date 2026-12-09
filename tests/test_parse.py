@@ -279,6 +279,40 @@ def test_dedupe_keeps_sublines_and_later_nachtrag() -> None:
     assert int(conflicts.iloc[0]["other_eur"]) == 9000
 
 
+def test_rechnung_beats_ist_column_in_the_plan() -> None:
+    shared = {
+        "jurisdiction": "st",
+        "year": 2020,
+        "stage": "ist",
+        "einzelplan": "01",
+        "kapitel": "0101",
+        "titel": "42201",
+        "io": "A",
+        "extraction": "pdf",
+        "titel_name": "Bezuege",
+    }
+    rows = [
+        {
+            **shared,
+            "confidence": "high",
+            "amount_eur": 100_000,
+            "source_file": "Haushaltsplan.pdf",
+            "notes": "Ist-Spalte im Haushaltsplan, nicht die Haushaltsrechnung.",
+        },
+        {
+            **shared,
+            "confidence": "medium",
+            "amount_eur": 250_000,
+            "source_file": "Haushaltsrechnung.pdf",
+            "notes": "",
+        },
+    ]
+    kept, conflicts = _dedupe(budget_frame(rows))
+    assert kept.iloc[0]["source_file"] == "Haushaltsrechnung.pdf"
+    assert int(kept.iloc[0]["amount_eur"]) == 250_000
+    assert len(conflicts) == 1
+
+
 def test_dedupe_keeps_csv_and_records_conflict() -> None:
     rows = [
         {

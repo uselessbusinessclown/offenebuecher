@@ -1,0 +1,8 @@
+url: https://mf.sachsen-anhalt.de/api/media/Haushaltsplan%202023_Stand-April-2023-e3b0c442.pdf?collection=document
+jurisdiction: st
+year: 2023
+stage: soll
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 346db8e04c75d89a437277fc3067da3858255364398b3666031f3c7a90a560b4
+scale: euro

@@ -1,0 +1,8 @@
+url: https://mf.sachsen-anhalt.de/api/media/Haushaltsplan%202025%202026.pdf?collection=document
+jurisdiction: st
+year: 2025
+stage: soll
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 81967ccea728808c6df4745a1e10c9a939268f9a0f59e202b9ceaaabd43b2d79
+scale: euro

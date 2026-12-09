@@ -1,0 +1,8 @@
+url: https://mf.sachsen-anhalt.de/api/media/Haushaltsrechnung%202022-e3b0c442.pdf?collection=document
+jurisdiction: st
+year: 2022
+stage: ist
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 7df0a65c4c0d91a1fb046820701b7ff33a0ebad0fb52f2bdbd05e47db14faff2
+scale: euro

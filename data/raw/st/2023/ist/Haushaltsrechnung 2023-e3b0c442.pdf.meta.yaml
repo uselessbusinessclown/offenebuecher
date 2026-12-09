@@ -1,0 +1,8 @@
+url: https://mf.sachsen-anhalt.de/api/media/Haushaltsrechnung%202023-e3b0c442.pdf?collection=document
+jurisdiction: st
+year: 2023
+stage: ist
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 505a7d70f813e3cd23bd937d408451aa8bbca5b583f4270c8871377f286060bc
+scale: euro

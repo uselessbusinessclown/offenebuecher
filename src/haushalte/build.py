@@ -61,6 +61,9 @@ def _dedupe(frame: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
     work["_rank"] = work["extraction"].map(lambda value: EXTRACTION_RANK.get(str(value), 0))
     work["_conf"] = work["confidence"].map(lambda value: _RANK.get(str(value), 0))
     work["_rev"] = work["source_file"].map(_revision)
+    work["_account"] = (
+        ~work["notes"].fillna("").astype(str).str.contains("Ist-Spalte im Haushaltsplan")
+    ).astype(int)
     work["_key"] = (
         work["jurisdiction"].fillna("").astype(str)
         + "|"
@@ -81,9 +84,12 @@ def _dedupe(frame: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
     work.loc[missing, "_source"] = "extraction:" + work.loc[missing, "extraction"].fillna("").astype(str)
     source_rank = (
         work.groupby(["_key", "_source"], sort=False)
-        .agg(_rank=("_rank", "max"), _conf=("_conf", "max"), _rev=("_rev", "max"))
+        .agg(_rank=("_rank", "max"), _account=("_account", "max"), _conf=("_conf", "max"), _rev=("_rev", "max"))
         .reset_index()
-        .sort_values(["_key", "_rank", "_conf", "_rev", "_source"], ascending=[True, False, False, False, False])
+        .sort_values(
+            ["_key", "_rank", "_account", "_conf", "_rev", "_source"],
+            ascending=[True, False, False, False, False, False],
+        )
     )
     winners = source_rank.drop_duplicates("_key", keep="first")[["_key", "_source"]].rename(columns={"_source": "_winner"})
     work = work.merge(winners, on="_key", how="left")
@@ -113,7 +119,7 @@ def _dedupe(frame: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
             )
     identity = ["_key", "parent_entity", "entity", "funktion", "titelgruppe", "titel_name", "amount_eur", "page", "source_sha256"]
     kept = kept.drop_duplicates(identity, keep="first")
-    kept = kept.drop(columns=["_rank", "_conf", "_rev", "_key", "_source", "_winner"])
+    kept = kept.drop(columns=["_rank", "_conf", "_rev", "_account", "_key", "_source", "_winner"])
     kept["line_id"] = None
     refreshed = budget_frame(kept.to_dict(orient="records"))
     return refreshed, conflicts_frame
@@ -237,7 +243,7 @@ def _coverage(
     lines = [
         "# Abdeckung der Haushaltsdaten",
         "",
-        "Jede Summe ist die Addition der gespeicherten Titelzeilen. Sie ist nicht das politisch genannte Haushaltsvolumen, weil Verrechnungen, Tilgungen, Summenzeilen und leere Ansätze darin anders liegen als in der Übersicht eines Haushaltsgesetzes. Unterzeilen derselben Titelnummer, etwa Titelgruppen oder Berliner Bezirke, bleiben einzeln erhalten. Liegt dieselbe Titelzeile in einer späteren Nachtragsdatei noch einmal vor, gilt die höhere Nachtragsnummer und sonst die im Dateinamen spätere Fassung; abweichende Beträge der älteren Datei stehen unter den Betragsabweichungen.",
+        "Jede Summe ist die Addition der gespeicherten Titelzeilen. Sie ist nicht das politisch genannte Haushaltsvolumen, weil Verrechnungen, Tilgungen, Summenzeilen und leere Ansätze darin anders liegen als in der Übersicht eines Haushaltsgesetzes. Unterzeilen derselben Titelnummer, etwa Titelgruppen oder Berliner Bezirke, bleiben einzeln erhalten. Liegt dieselbe Titelzeile in einer späteren Nachtragsdatei noch einmal vor, gilt die höhere Nachtragsnummer und sonst die im Dateinamen spätere Fassung. Die Haushaltsrechnung behält den Vorzug vor der Ist-Spalte eines Haushaltsplans. Abweichende Beträge der anderen Datei stehen unter den Betragsabweichungen.",
         "",
         f"Haushaltszeilen: {len(budget)}. Stellenzeilen: {len(stellen)}. Dokumente: {len(documents)}. Behörden: {len(authorities)}. Zuordnungsvorschläge: {len(matches)}. Betragsabweichungen zwischen Quellen: {len(conflicts)}.",
         "",

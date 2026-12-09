@@ -1,0 +1,8 @@
+url: https://mf.sachsen-anhalt.de/api/media/Nachtragshaushalt%202020-e3b0c442.pdf?collection=document
+jurisdiction: st
+year: 2020
+stage: nachtrag
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: d92e7e9fff298725682ab5dd6e861326a2f70735c36bfdd19f82834ceda443dc
+scale: euro

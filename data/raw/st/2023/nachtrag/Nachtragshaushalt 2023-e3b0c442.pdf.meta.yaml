@@ -1,0 +1,8 @@
+url: https://mf.sachsen-anhalt.de/api/media/Nachtragshaushalt%202023-e3b0c442.pdf?collection=document
+jurisdiction: st
+year: 2023
+stage: nachtrag
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 390553139fea1eee7501c582ea203fa3ef13775dddb989dbd0189caf81105509
+scale: euro

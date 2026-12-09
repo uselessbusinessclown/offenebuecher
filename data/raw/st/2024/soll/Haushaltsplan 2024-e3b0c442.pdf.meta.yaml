@@ -1,0 +1,8 @@
+url: https://mf.sachsen-anhalt.de/api/media/Haushaltsplan%202024-e3b0c442.pdf?collection=document
+jurisdiction: st
+year: 2024
+stage: soll
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 3befcc7b1775514b0a3af63580535a2fc4701455ef846bf8bf8ecf5cef9ea94e
+scale: euro

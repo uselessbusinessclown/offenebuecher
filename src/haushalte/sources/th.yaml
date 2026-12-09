@@ -2,65 +2,76 @@ id: th
 name: Landeshaushalt Thüringen
 license: Amtliches Werk des Landes
 parser: tabular
-documents: []
+documents:
+- url: https://finanzen.thueringen.de/fileadmin/TFM/haushalt/nachtragshaushalt_2020_01.pdf
+  year: 2020
+  stage: nachtrag
+  parser: pdf
+  filename: nachtragshaushalt_2020_01.pdf
+  scale: euro
 gaps:
-  - year: 2020
-    stage: soll
-    reason: Landeshaushalt nur als PDF-Gesamtplan und Einzelpläne. Keine CSV, XLSX oder ODS beim Thüringer Finanzministerium und nicht auf ckan.govdata.de. Stichprobe Einzelplan 12/2024 (pdfplumber) ergibt 0 Haushaltszeilen, weil Titel, Funktion und Beträge in einer Zeile stehen und die Einheit „Angaben in EUR“ heißt.
-    url: https://finanzen.thueringen.de/fileadmin/user_upload/haushalt/haushalt_2020/gesamtplan.pdf
-  - year: 2020
-    stage: nachtrag
-    reason: Nachtrag 2020 nur als PDF, keine Tabelle.
-    url: https://finanzen.thueringen.de/fileadmin/TFM/haushalt/nachtragshaushalt_2020_01.pdf
-  - year: 2021
-    stage: soll
-    reason: Landeshaushalt 2021 nur als PDF, keine Tabelle.
-    url: https://finanzen.thueringen.de/fileadmin/TFM/haushalt/gesamtplan_2021_01.pdf
-  - year: 2022
-    stage: soll
-    reason: Landeshaushalt 2022 nur als PDF, keine Tabelle.
-    url: https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/2022/Thueringer_Haushaltgesetz_-_Gesamtplan_2022.pdf
-  - year: 2023
-    stage: soll
-    reason: Landeshaushalt 2023 nur als PDF, keine Tabelle.
-    url: https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/2023/haushaltsgesetz_gesamtplan_2023.pdf
-  - year: 2024
-    stage: soll
-    reason: Landeshaushalt 2024 nur als PDF, keine Tabelle. Einzelplan 12 liefert mit dem PDF-Parser 0 Titelzeilen.
-    url: https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/2024/gesamtplan_2024.pdf
-  - year: 2025
-    stage: soll
-    reason: Landeshaushalt 2025 nur als PDF, keine Tabelle.
-    url: https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/2025/gesamtplan_2025_01.pdf
-  - year: 2026
-    stage: soll
-    reason: Doppelhaushalt 2026/2027 nur als PDF, keine Tabelle. Gesamtplan stellt 14.807.535.300 Euro für 2026 fest.
-    url: https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/2026_2027/gesamtplan_2026_2027_01.pdf
-  - year: 2027
-    stage: soll
-    reason: Doppelhaushalt 2026/2027 nur als PDF, keine Tabelle. Gesamtplan stellt 15.135.886.100 Euro für 2027 fest.
-    url: https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/2026_2027/gesamtplan_2026_2027_01.pdf
-  - year: 2020
-    stage: ist
-    reason: Haushaltsrechnung 2020 nur als PDF, keine Tabelle. Kein Prüfbericht.
-    url: https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/thuer_hh_rechnung_2020_01.pdf
-  - year: 2021
-    stage: ist
-    reason: Haushaltsrechnung 2021 nur als PDF, keine Tabelle.
-    url: https://finanzen.thueringen.de/fileadmin/user_upload/HHR_2021_Band_1.pdf
-  - year: 2022
-    stage: ist
-    reason: Haushaltsrechnung 2022 nur als PDF, keine Tabelle.
-    url: https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/hhr_2022_band_1.pdf
-  - year: 2023
-    stage: ist
-    reason: Haushaltsrechnung 2023 nur als PDF, keine Tabelle.
-    url: https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/hhr_2023_band_01a.pdf
-  - year: 2024
-    stage: ist
-    reason: Haushaltsrechnung 2024 nur als PDF, keine Tabelle.
-    url: https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/hhr_2024_band_1.pdf
-  - year: 2025
-    stage: ist
-    reason: Auf der Seite Haushaltsrechnungen ist keine Rechnung 2025 veröffentlicht. Die letzte ist 2024.
-    url: https://finanzen.thueringen.de/themen/haushalt/rechnung
+- year: 2025
+  stage: ist
+  reason: Auf der Seite Haushaltsrechnungen ist keine Rechnung 2025 veröffentlicht.
+    Die letzte ist 2024.
+  url: https://finanzen.thueringen.de/themen/haushalt/rechnung
+- year: 2020
+  stage: soll
+  reason: Gesamtplan enthält 0 Titel mit Nummer, Bezeichnung und Betrag, weniger als
+    30. Keine Titelzeilen gespeichert.
+  url: https://finanzen.thueringen.de/fileadmin/user_upload/haushalt/haushalt_2020/gesamtplan.pdf
+- year: 2020
+  stage: ist
+  reason: Keine Titelzeile mit Nummer, Bezeichnung und Betrag.
+  url: https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/thuer_hh_rechnung_2020_01.pdf
+- year: 2021
+  stage: soll
+  reason: Gesamtplan enthält 0 Titel mit Nummer, Bezeichnung und Betrag, weniger als
+    30. Keine Titelzeilen gespeichert.
+  url: https://finanzen.thueringen.de/fileadmin/TFM/haushalt/gesamtplan_2021_01.pdf
+- year: 2021
+  stage: ist
+  reason: Keine Titelzeile mit Nummer, Bezeichnung und Betrag.
+  url: https://finanzen.thueringen.de/fileadmin/user_upload/HHR_2021_Band_1.pdf
+- year: 2022
+  stage: soll
+  reason: Gesamtplan enthält 0 Titel mit Nummer, Bezeichnung und Betrag, weniger als
+    30. Keine Titelzeilen gespeichert.
+  url: https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/2022/Thueringer_Haushaltgesetz_-_Gesamtplan_2022.pdf
+- year: 2022
+  stage: ist
+  reason: Keine Titelzeile mit Nummer, Bezeichnung und Betrag.
+  url: https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/hhr_2022_band_1.pdf
+- year: 2023
+  stage: soll
+  reason: Gesamtplan enthält 0 Titel mit Nummer, Bezeichnung und Betrag, weniger als
+    30. Keine Titelzeilen gespeichert.
+  url: https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/2023/haushaltsgesetz_gesamtplan_2023.pdf
+- year: 2023
+  stage: ist
+  reason: Keine Titelzeile mit Nummer, Bezeichnung und Betrag.
+  url: https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/hhr_2023_band_01a.pdf
+- year: 2024
+  stage: soll
+  reason: Gesamtplan enthält 0 Titel mit Nummer, Bezeichnung und Betrag, weniger als
+    30. Keine Titelzeilen gespeichert.
+  url: https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/2024/gesamtplan_2024.pdf
+- year: 2024
+  stage: ist
+  reason: Keine Titelzeile mit Nummer, Bezeichnung und Betrag.
+  url: https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/hhr_2024_band_1.pdf
+- year: 2025
+  stage: soll
+  reason: Gesamtplan enthält 0 Titel mit Nummer, Bezeichnung und Betrag, weniger als
+    30. Keine Titelzeilen gespeichert.
+  url: https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/2025/gesamtplan_2025_01.pdf
+- year: 2026
+  stage: soll
+  reason: Gesamtplan enthält 0 Titel mit Nummer, Bezeichnung und Betrag, weniger als
+    30. Keine Titelzeilen gespeichert.
+  url: https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/2026_2027/gesamtplan_2026_2027_01.pdf
+- year: 2027
+  stage: soll
+  reason: Gesamtplan enthält 0 Titel mit Nummer, Bezeichnung und Betrag, weniger als
+    30. Keine Titelzeilen gespeichert.
+  url: https://finanzen.thueringen.de/fileadmin/medien_tfm/Haushalt/2026_2027/gesamtplan_2026_2027_01.pdf

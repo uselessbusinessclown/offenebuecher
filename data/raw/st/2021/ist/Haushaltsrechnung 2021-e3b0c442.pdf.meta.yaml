@@ -1,0 +1,8 @@
+url: https://mf.sachsen-anhalt.de/api/media/Haushaltsrechnung%202021-e3b0c442.pdf?collection=document
+jurisdiction: st
+year: 2021
+stage: ist
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 6e3a5ec44e67f27c24d76b4a6951d10ca029cf74fec0eb427a30e88bc81dd1dd
+scale: euro
