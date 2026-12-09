@@ -1,0 +1,17 @@
+url: https://upload.open.rlp.de/eakte/b59840a2-8e55-466c-84d2-9fc89407e43c/resource/3e83f4fe-cdb2-4c84-a293-74b02f7f1967/download/top-03-aufstellung-des-haushaltsplans-fur-die-haushaltsjahre-2027-2028.pdf
+jurisdiction: rp
+year: 2027
+stage: entwurf
+parser: pdf_collect
+license: Creative Commons CC Zero License (cc-zero)
+sha256: f5d2d9d8c6dd2a26552c3951af8b6340325763eb1981ad1301c9ac9d603b4a6e
+scale: null
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:59:46.967533+00:00'
+row_count: 0
+collect_notes: Keine Titelzeile mit Nummer, Bezeichnung und Betrag.

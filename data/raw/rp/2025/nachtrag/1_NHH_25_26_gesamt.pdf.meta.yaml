@@ -1,0 +1,17 @@
+url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Nachtragshaushalt_2025_2026/1_NHH_25_26_gesamt.pdf
+jurisdiction: rp
+year: 2025
+stage: nachtrag
+parser: pdf_collect
+license: Creative Commons CC Zero License (cc-zero)
+sha256: 64b805072d96975df8a2522aabf87a3654a9bfc514a9fe2637e302683456e57e
+scale: euro
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:59:46.965744+00:00'
+row_count: 12
+collect_notes: 12 Titelzeilen, Einheit euro.

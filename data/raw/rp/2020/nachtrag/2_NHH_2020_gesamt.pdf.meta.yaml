@@ -1,0 +1,17 @@
+url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/2_NHH_2020_gesamt.pdf
+jurisdiction: rp
+year: 2020
+stage: nachtrag
+parser: pdf_collect
+license: Creative Commons CC Zero License (cc-zero)
+sha256: 949bb83a9d10222c924bcac11a44b40dbb130f577934a4788674264af86060d4
+scale: euro
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:59:46.714980+00:00'
+row_count: 105
+collect_notes: 105 Titelzeilen, Einheit euro.

@@ -115,6 +115,10 @@ def parse_stored(only: set[str] | None = None) -> dict[str, int]:
                 bucket["stellen"].extend(stellen)
                 row_count = len(lines)
                 status = "ok" if lines else "partial"
+            elif parser == "pdf_collect":
+                row_count = int(meta.get("row_count") or 0)
+                notes = str(meta.get("collect_notes") or "Titelzeilen stehen in der pdf_lines-Datei.")
+                status = "ok" if row_count else "partial"
             elif parser == "pdf_text":
                 lines, stellen, notes = parse_plan_text(
                     read_text(path),

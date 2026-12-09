@@ -1,0 +1,17 @@
+url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/HH2021_gesamt.pdf
+jurisdiction: rp
+year: 2021
+stage: soll
+parser: pdf_collect
+license: Creative Commons CC Zero License (cc-zero)
+sha256: b0f9a85b2055d69b3669efe2c84cc5321be1f609d8d257bace6109b2b8ee9d88
+scale: euro
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:59:46.768366+00:00'
+row_count: 7182
+collect_notes: 7182 Titelzeilen, Einheit euro.

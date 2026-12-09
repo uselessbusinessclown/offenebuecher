@@ -1,0 +1,17 @@
+url: https://www.bundesamtsozialesicherung.de/fileadmin/redaktion/Gesundheitsfonds/2024/20260515_Rechnungsergebnisse_2022-2025.pdf
+jurisdiction: gkv
+year: 2022
+stage: ist
+parser: pdf_collect
+license: Amtliches Werk oder die am Datensatz genannte Offenlizenz.
+sha256: 3c44f088a2f3650d603b058ca4d912568853dd42bd7e3d6e90c43464c4d930c4
+scale: euro
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:16:04.910750+00:00'
+row_count: 24
+collect_notes: 24 Titelzeilen, Einheit euro.

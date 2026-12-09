@@ -1,0 +1,17 @@
+url: https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202312/iiia5/abrechnung-haushaltsplan/haushaltsplan-d-0-202312-pdf.pdf?__blob=publicationFile&v=1
+jurisdiction: ba
+year: 2023
+stage: soll
+parser: pdf_collect
+license: Amtliches Werk oder die am Datensatz genannte Offenlizenz.
+sha256: 5ae535f56dc3b551ece096b779d534c4959c6c2f8d51981fc45d056afd8c535f
+scale: tausend
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:15:54.139311+00:00'
+row_count: 126
+collect_notes: 126 Titelzeilen, Einheit tausend.

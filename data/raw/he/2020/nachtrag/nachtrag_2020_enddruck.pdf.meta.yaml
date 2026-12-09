@@ -1,0 +1,18 @@
+url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2021-07/nachtrag_2020_enddruck.pdf
+jurisdiction: he
+year: 2020
+stage: nachtrag
+parser: pdf_collect
+license: Creative Commons Namensnennung (CC-BY). Open Data Hessen, Hessisches Ministerium
+  der Finanzen.
+sha256: 7a0f7056969bd04679bfdf092f16e1163579fb880aa0ac77bf7708be2175f3b2
+scale: euro
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:58:04.867743+00:00'
+row_count: 137
+collect_notes: 137 Titelzeilen, Einheit euro.

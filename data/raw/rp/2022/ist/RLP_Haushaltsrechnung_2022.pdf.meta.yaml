@@ -1,0 +1,17 @@
+url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsrechnung/RLP_Haushaltsrechnung_2022.pdf
+jurisdiction: rp
+year: 2022
+stage: ist
+parser: pdf_collect
+license: Creative Commons CC Zero License (cc-zero)
+sha256: 8d8ed5b7ca2f5b70d5f9a2e5d8c598be7d7f08cf91f8c5119a6aee64e404702f
+scale: null
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:59:46.953688+00:00'
+row_count: 0
+collect_notes: Keine Titelzeile mit Nummer, Bezeichnung und Betrag.

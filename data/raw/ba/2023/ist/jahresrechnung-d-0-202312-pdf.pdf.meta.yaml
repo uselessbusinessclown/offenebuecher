@@ -1,0 +1,17 @@
+url: https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202312/iiia5/abrechnung-jahresrechnung/jahresrechnung-d-0-202312-pdf.pdf?__blob=publicationFile&v=1
+jurisdiction: ba
+year: 2023
+stage: ist
+parser: pdf_collect
+license: Amtliches Werk oder die am Datensatz genannte Offenlizenz.
+sha256: 9ce717a94a98b120fa7ae49948246dfb0943ecb24f4e0bf6c90d693ab4f1d2b3
+scale: euro
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:15:54.164750+00:00'
+row_count: 126
+collect_notes: 126 Titelzeilen, Einheit euro.

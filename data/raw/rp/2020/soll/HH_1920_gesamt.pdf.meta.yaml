@@ -1,0 +1,17 @@
+url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/HH_1920_gesamt.pdf
+jurisdiction: rp
+year: 2020
+stage: soll
+parser: pdf_collect
+license: Creative Commons CC Zero License (cc-zero)
+sha256: d083cca1ceef32baf3a9d8222d118c38cc4c61cc7e7a1e95d3fe31a059ec6ae1
+scale: euro
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:59:46.709917+00:00'
+row_count: 6819
+collect_notes: 6819 Titelzeilen, Einheit euro.

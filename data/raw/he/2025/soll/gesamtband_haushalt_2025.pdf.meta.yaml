@@ -1,0 +1,18 @@
+url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2025-05/gesamtband_haushalt_2025.pdf
+jurisdiction: he
+year: 2025
+stage: soll
+parser: pdf_collect
+license: Creative Commons Namensnennung (CC-BY). Open Data Hessen, Hessisches Ministerium
+  der Finanzen.
+sha256: 179b707ea1847ee683f042ea832569c432cb1b335922d9ad54e41d9d79489843
+scale: euro
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:58:04.966676+00:00'
+row_count: 138
+collect_notes: 138 Titelzeilen, Einheit euro.

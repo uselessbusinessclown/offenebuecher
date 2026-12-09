@@ -1,0 +1,17 @@
+url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/2022_final_Haushalt_2022.pdf
+jurisdiction: rp
+year: 2022
+stage: soll
+parser: pdf_collect
+license: Creative Commons CC Zero License (cc-zero)
+sha256: 9227ce286aaebef56b5bd1f573b63b8dc5e0a68a1f9067b213bf25d14a06abc8
+scale: euro
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:59:46.826858+00:00'
+row_count: 7173
+collect_notes: 7173 Titelzeilen, Einheit euro.

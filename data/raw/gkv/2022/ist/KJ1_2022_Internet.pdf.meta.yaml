@@ -1,0 +1,18 @@
+url: https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/GKV/Finanzergebnisse/KJ1_2022_Internet.pdf
+jurisdiction: gkv
+year: 2022
+stage: ist
+parser: pdf_collect
+license: Amtliches Werk oder die am Datensatz genannte Offenlizenz.
+sha256: 0877622561535bd7443ab123b2731bead591eba5769b5911800789cf91d47795
+scale: null
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:16:53.045509+00:00'
+row_count: 0
+collect_notes: Keine Aggregatzeile. Die Seiten führen Kassenarten nebeneinander und
+  keine Gesamtspalte. 2023 nennt Volumen, aber nicht Euro, Tsd. oder Mio.

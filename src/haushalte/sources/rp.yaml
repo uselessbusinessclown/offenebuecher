@@ -23,62 +23,90 @@ documents:
     amounts:
       2025: Ansatz 2025 in EUR
       2026: Ansatz 2026 in EUR
+  - url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/HH_1920_gesamt.pdf
+    year: 2020
+    stage: soll
+    parser: pdf_collect
+    filename: HH_1920_gesamt.pdf
+    scale: euro
+    row_count: 6819
+    collect_notes: 6819 Einzelplantitel, Ansatz 2020, Angaben in EUR.
+  - url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/2_NHH_2020_gesamt.pdf
+    year: 2020
+    stage: nachtrag
+    parser: pdf_collect
+    filename: 2_NHH_2020_gesamt.pdf
+    scale: euro
+    row_count: 105
+    collect_notes: 105 Einzelplantitel des zweiten Nachtrags, Ansatz 2020, Angaben in EUR.
+  - url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/HH2021_gesamt.pdf
+    year: 2021
+    stage: soll
+    parser: pdf_collect
+    filename: HH2021_gesamt.pdf
+    scale: euro
+    row_count: 7182
+    collect_notes: 7182 Einzelplantitel, Ansatz 2021, Angaben in EUR.
+  - url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/2022_final_Haushalt_2022.pdf
+    year: 2022
+    stage: soll
+    parser: pdf_collect
+    filename: 2022_final_Haushalt_2022.pdf
+    scale: euro
+    row_count: 7173
+    collect_notes: 7173 Einzelplantitel, Ansatz 2022, Angaben in EUR.
+  - url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/HH2324_gesamt.pdf
+    year: 2023
+    stage: soll
+    parser: pdf_collect
+    filename: HH2324_gesamt.pdf
+    scale: euro
+    row_count: 7396
+    collect_notes: 7396 Einzelplantitel, Ansatz 2023, Angaben in EUR.
+  - url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/HH2324_gesamt.pdf
+    year: 2024
+    stage: soll
+    parser: pdf_collect
+    filename: HH2324_gesamt.pdf
+    scale: euro
+    row_count: 7342
+    collect_notes: 7342 Einzelplantitel, Ansatz 2024, Angaben in EUR.
+  - url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Nachtragshaushalt_2025_2026/1_NHH_25_26_gesamt.pdf
+    year: 2025
+    stage: nachtrag
+    parser: pdf_collect
+    filename: 1_NHH_25_26_gesamt.pdf
+    scale: euro
+    row_count: 12
+    collect_notes: 12 geänderte Einzelplantitel, Ansatz neu 2025. Die Spalte 2026 steht unter derselben Ansatz-Überschrift und wurde nicht gelesen.
 gaps:
   - year: 2020
-    stage: soll
-    reason: Doppelhaushalt 2019/2020 nur als PDF. Keine CSV/XLSX-Titeldatei auf fm.rlp.de oder Open.RLP.
-    url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/HH_1920_gesamt.pdf
-  - year: 2020
-    stage: nachtrag
-    reason: Erster und zweiter Nachtragshaushalt 2020 nur als PDF.
-    url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/2_NHH_2020_gesamt.pdf
-  - year: 2020
     stage: ist
-    reason: Haushaltsrechnung 2020 nur als PDF, keine Titeltabelle.
+    reason: Haushaltsrechnung 2020 als PDF. Die Textschicht stellt Titelnummer und Ist-Betrag nicht in einer Zeile. Die Datei bleibt ohne Zeilen.
     url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsrechnung/RLP_Haushaltsrechnung_2020_Datei_nicht_barrierefrei.pdf
   - year: 2021
-    stage: soll
-    reason: Haushaltsplan 2021 nur als PDF. Keine CSV/XLSX-Titeldatei.
-    url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/HH2021_gesamt.pdf
-  - year: 2021
     stage: ist
-    reason: Haushaltsrechnung 2021 nur als PDF, keine Titeltabelle.
+    reason: Haushaltsrechnung 2021 als PDF. Die Textschicht stellt Titelnummer und Ist-Betrag nicht in einer Zeile. Die Datei bleibt ohne Zeilen.
     url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsrechnung/RLP_Haushaltsrechnung_2021_Datei_nicht_barrierefrei.pdf
   - year: 2022
-    stage: soll
-    reason: Haushaltsplan 2022 nur als PDF. Keine CSV/XLSX-Titeldatei.
-    url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/2022_final_Haushalt_2022.pdf
-  - year: 2022
     stage: ist
-    reason: Haushaltsrechnung 2022 nur als PDF, keine Titeltabelle.
+    reason: Haushaltsrechnung 2022 als PDF. Die Textschicht stellt Titelnummer und Ist-Betrag nicht in einer Zeile. Die Datei bleibt ohne Zeilen.
     url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsrechnung/RLP_Haushaltsrechnung_2022.pdf
   - year: 2023
-    stage: soll
-    reason: Doppelhaushalt 2023/2024 nur als PDF. Keine CSV/XLSX-Titeldatei.
-    url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/HH2324_gesamt.pdf
-  - year: 2023
     stage: ist
-    reason: Haushaltsrechnung 2023 nur als PDF, keine Titeltabelle.
+    reason: Haushaltsrechnung 2023 als PDF. Die Textschicht stellt Titelnummer und Ist-Betrag nicht in einer Zeile. Die Datei bleibt ohne Zeilen.
     url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsrechnung/RLP_Haushaltsrechnung_2023.pdf
   - year: 2024
-    stage: soll
-    reason: Doppelhaushalt 2023/2024 nur als PDF. Keine CSV/XLSX-Titeldatei.
-    url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/HH2324_gesamt.pdf
-  - year: 2024
     stage: ist
-    reason: Haushaltsrechnung 2024 nur als PDF, keine Titeltabelle.
+    reason: Haushaltsrechnung 2024 als PDF. Die Textschicht stellt Titelnummer und Ist-Betrag nicht in einer Zeile. Die Datei bleibt ohne Zeilen.
     url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsrechnung/RLP_Haushaltsrechnung_2024.pdf
-  - year: 2025
-    stage: nachtrag
-    reason: Nachtragshaushalt 2025/2026 nur als PDF (Gesamtplan und geänderte Einzelpläne), keine Titeltabelle.
-    url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Nachtragshaushalt_2025_2026/1_NHH_25_26_gesamt.pdf
   - year: 2025
     stage: ist
     reason: Keine Haushaltsrechnung 2025. Veröffentlicht ist nur eine Eckwerte-Übersicht zum vorläufigen Ist.
     url: https://fm.rlp.de/themen/finanzen/landeshaushalt/haushaltsrechnung
   - year: 2026
     stage: nachtrag
-    reason: Nachtragshaushalt 2025/2026 nur als PDF, keine Titeltabelle.
+    reason: Dieselbe PDF wie der Nachtrag 2025. Die Spalte 2026 steht unter derselben Ansatz-Überschrift wie 2025 und wurde nicht als eigene Betragsspalte gelesen.
     url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Nachtragshaushalt_2025_2026/1_NHH_25_26_gesamt.pdf
   - year: 2026
     stage: ist
@@ -86,9 +114,9 @@ gaps:
     url: https://fm.rlp.de/themen/finanzen/landeshaushalt/haushaltsrechnung
   - year: 2027
     stage: entwurf
-    reason: Kein veröffentlichter Haushaltsplan 2027/2028. Vorhanden ist die Ministerratsvorlage als PDF, keine Titeltabelle.
+    reason: Kein veröffentlichter Haushaltsplan 2027/2028. Die Ministerratsvorlage hat zwei Seiten und keine Titelzeilen.
     url: https://upload.open.rlp.de/eakte/b59840a2-8e55-466c-84d2-9fc89407e43c/resource/3e83f4fe-cdb2-4c84-a293-74b02f7f1967/download/top-03-aufstellung-des-haushaltsplans-fur-die-haushaltsjahre-2027-2028.pdf
   - year: 2028
     stage: entwurf
-    reason: Kein veröffentlichter Haushaltsplan 2027/2028. Vorhanden ist die Ministerratsvorlage als PDF, keine Titeltabelle.
+    reason: Kein veröffentlichter Haushaltsplan 2027/2028. Die Ministerratsvorlage hat zwei Seiten und keine Titelzeilen.
     url: https://upload.open.rlp.de/eakte/b59840a2-8e55-466c-84d2-9fc89407e43c/resource/3e83f4fe-cdb2-4c84-a293-74b02f7f1967/download/top-03-aufstellung-des-haushaltsplans-fur-die-haushaltsjahre-2027-2028.pdf

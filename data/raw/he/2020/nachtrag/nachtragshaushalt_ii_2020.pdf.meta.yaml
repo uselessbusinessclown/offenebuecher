@@ -1,0 +1,18 @@
+url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2021-07/nachtragshaushalt_ii_2020.pdf
+jurisdiction: he
+year: 2020
+stage: nachtrag
+parser: pdf_collect
+license: Creative Commons Namensnennung (CC-BY). Open Data Hessen, Hessisches Ministerium
+  der Finanzen.
+sha256: 1c4c5479931ba3d01ddc28201320c72f5b53963358eac9872567c6c7b03ed120
+scale: euro
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:58:04.869760+00:00'
+row_count: 138
+collect_notes: 138 Titelzeilen, Einheit euro.

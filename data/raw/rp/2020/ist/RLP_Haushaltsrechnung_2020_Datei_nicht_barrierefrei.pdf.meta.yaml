@@ -1,0 +1,17 @@
+url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsrechnung/RLP_Haushaltsrechnung_2020_Datei_nicht_barrierefrei.pdf
+jurisdiction: rp
+year: 2020
+stage: ist
+parser: pdf_collect
+license: Creative Commons CC Zero License (cc-zero)
+sha256: 1299e2189fcf66589b1ff872b3511225b34dac59230f4c4496b33a775bec54b0
+scale: null
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:59:46.942738+00:00'
+row_count: 0
+collect_notes: Keine Titelzeile mit Nummer, Bezeichnung und Betrag.

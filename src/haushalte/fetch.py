@@ -53,6 +53,10 @@ def _write_meta(path: Path, source: dict[str, Any], item: dict[str, Any], digest
         "matrix": item.get("matrix") or source.get("matrix") or {},
         "retrieved_at": datetime.now(timezone.utc).isoformat(),
     }
+    if item.get("row_count") is not None:
+        meta["row_count"] = item.get("row_count")
+    if item.get("collect_notes"):
+        meta["collect_notes"] = item.get("collect_notes")
     path.with_suffix(path.suffix + ".meta.yaml").write_text(
         yaml.safe_dump(meta, allow_unicode=True, sort_keys=False),
         encoding="utf-8",

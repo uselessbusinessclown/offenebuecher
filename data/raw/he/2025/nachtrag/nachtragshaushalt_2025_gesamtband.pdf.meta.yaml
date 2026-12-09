@@ -1,0 +1,18 @@
+url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2025-12/nachtragshaushalt_2025_gesamtband.pdf
+jurisdiction: he
+year: 2025
+stage: nachtrag
+parser: pdf_collect
+license: Creative Commons Namensnennung (CC-BY). Open Data Hessen, Hessisches Ministerium
+  der Finanzen.
+sha256: 77b4b09d4f87402a6dc29620b3c71cde369ca32e27f6428f7fcdef3d06075a8b
+scale: null
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:58:04.969237+00:00'
+row_count: 0
+collect_notes: Keine Titelzeile mit Nummer, Bezeichnung und Betrag.

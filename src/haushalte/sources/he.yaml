@@ -21,44 +21,80 @@ documents:
       funktion: Funktionskennziffer
     amounts:
       2026: Ansatz 2026
+  - url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2021-07/gesamtband_haushalt_2020.pdf
+    year: 2020
+    stage: soll
+    parser: pdf_collect
+    filename: gesamtband_haushalt_2020.pdf
+    scale: euro
+    row_count: 1666
+    collect_notes: 1666 Einzelplantitel, Ansatz des Jahres, Angaben in EUR.
+  - url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2021-08/gesamtband_haushalt_2021.pdf
+    year: 2021
+    stage: soll
+    parser: pdf_collect
+    filename: gesamtband_haushalt_2021.pdf
+    scale: euro
+    row_count: 1654
+    collect_notes: 1654 Einzelplantitel, Ansatz des Jahres, Angaben in EUR.
+  - url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2022-03/gesamtband_haushalt_2022.pdf
+    year: 2022
+    stage: soll
+    parser: pdf_collect
+    filename: gesamtband_haushalt_2022.pdf
+    scale: euro
+    row_count: 1656
+    collect_notes: 1656 Einzelplantitel, Ansatz des Jahres, Angaben in EUR.
+  - url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2023-02/gesamtband_enddruck.pdf
+    year: 2023
+    stage: soll
+    parser: pdf_collect
+    filename: gesamtband_enddruck.pdf
+    scale: euro
+    row_count: 141
+    collect_notes: 141 Gruppen der Gruppierungsübersicht 2023, Einheit EUR.
+  - url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2023-02/gesamtband_enddruck.pdf
+    year: 2024
+    stage: soll
+    parser: pdf_collect
+    filename: gesamtband_enddruck.pdf
+    scale: euro
+    row_count: 140
+    collect_notes: 140 Gruppen der Gruppierungsübersicht 2024, Einheit EUR.
+  - url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2025-05/gesamtband_haushalt_2025.pdf
+    year: 2025
+    stage: soll
+    parser: pdf_collect
+    filename: gesamtband_haushalt_2025.pdf
+    scale: euro
+    row_count: 138
+    collect_notes: 138 Gruppen der Gruppierungsübersicht 2025, Einheit EUR.
+  - url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2021-07/nachtrag_2020_enddruck.pdf
+    year: 2020
+    stage: nachtrag
+    parser: pdf_collect
+    filename: nachtrag_2020_enddruck.pdf
+    scale: euro
+    row_count: 137
+    collect_notes: 137 Gruppen der Gruppierungsübersicht, Einheit EUR.
+  - url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2021-07/nachtragshaushalt_ii_2020.pdf
+    year: 2020
+    stage: nachtrag
+    parser: pdf_collect
+    filename: nachtragshaushalt_ii_2020.pdf
+    scale: euro
+    row_count: 138
+    collect_notes: 138 Gruppen der Gruppierungsübersicht des zweiten Nachtrags, Einheit EUR.
+  - url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2024-07/nachtragshaushalt_2024_gesamtband.pdf
+    year: 2024
+    stage: nachtrag
+    parser: pdf_collect
+    filename: nachtragshaushalt_2024_gesamtband.pdf
+    scale: euro
+    row_count: 144
+    collect_notes: 144 Gruppen der Gruppierungsübersicht, Einheit EUR.
 gaps:
-  - year: 2020
-    stage: soll
-    reason: Auf GovData und Open Data Hessen gibt es keinen Haushaltsplan-CSV vor 2026. Veröffentlicht ist der Gesamtband als PDF (doppischer Produktplan). Der PDF-Parser erkennt darin keine Titelzeilen.
-    url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2021-07/gesamtband_haushalt_2020.pdf
-  - year: 2020
-    stage: nachtrag
-    reason: Nachtragshaushalt 2020 nur als PDF, ohne CSV/XLSX. Der PDF-Parser erkennt keine Titelzeilen.
-    url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2021-07/nachtrag_2020_enddruck.pdf
-  - year: 2020
-    stage: nachtrag
-    reason: Zweiter Nachtragshaushalt 2020 nur als PDF, ohne CSV/XLSX. Der PDF-Parser erkennt keine Titelzeilen.
-    url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2021-07/nachtragshaushalt_ii_2020.pdf
-  - year: 2021
-    stage: soll
-    reason: Kein Haushaltsplan-CSV auf GovData oder Open Data Hessen. Veröffentlicht ist der Gesamtband als PDF. Der PDF-Parser erkennt keine Titelzeilen.
-    url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2021-08/gesamtband_haushalt_2021.pdf
-  - year: 2022
-    stage: soll
-    reason: Kein Haushaltsplan-CSV auf GovData oder Open Data Hessen. Veröffentlicht ist der Gesamtband als PDF. Der PDF-Parser erkennt keine Titelzeilen.
-    url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2022-03/gesamtband_haushalt_2022.pdf
-  - year: 2023
-    stage: soll
-    reason: Doppelhaushalt 2023/2024 nur als ein Gesamtband-PDF, ohne CSV/XLSX. Der PDF-Parser erkennt keine Titelzeilen.
-    url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2023-02/gesamtband_enddruck.pdf
-  - year: 2024
-    stage: soll
-    reason: Doppelhaushalt 2023/2024 nur als ein Gesamtband-PDF, ohne CSV/XLSX. Der PDF-Parser erkennt keine Titelzeilen.
-    url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2023-02/gesamtband_enddruck.pdf
-  - year: 2024
-    stage: nachtrag
-    reason: Nachtragshaushalt 2024 nur als PDF, ohne CSV/XLSX. Der PDF-Parser erkennt keine Titelzeilen.
-    url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2024-07/nachtragshaushalt_2024_gesamtband.pdf
-  - year: 2025
-    stage: soll
-    reason: Kein Haushaltsplan-CSV auf GovData oder Open Data Hessen. Veröffentlicht ist der Gesamtband als PDF. Der PDF-Parser erkennt keine Titelzeilen.
-    url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2025-05/gesamtband_haushalt_2025.pdf
   - year: 2025
     stage: nachtrag
-    reason: Nachtragshaushalt 2025 nur als PDF, ohne CSV/XLSX. Der PDF-Parser erkennt keine Titelzeilen.
+    reason: Nachtragshaushalt 2025 als PDF. Die Seiten nennen keine Titelzeile mit drei- bis sechsstelliger Nummer, Bezeichnung und Betrag. Die Datei bleibt ohne Zeilen.
     url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2025-12/nachtragshaushalt_2025_gesamtband.pdf

@@ -1,0 +1,17 @@
+url: https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/HH2324_gesamt.pdf
+jurisdiction: rp
+year: 2023
+stage: soll
+parser: pdf_collect
+license: Creative Commons CC Zero License (cc-zero)
+sha256: cd4ee0dd47750e0d684a3851ab1d2e183c8342f84bc35f3b868f56a6d89b9a86
+scale: euro
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:59:46.928531+00:00'
+row_count: 7396
+collect_notes: 7396 Titelzeilen, Einheit euro.

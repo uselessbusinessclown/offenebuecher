@@ -2,7 +2,71 @@ id: ba
 name: Bundesagentur für Arbeit
 license: Amtliches Werk oder die am Datensatz genannte Offenlizenz.
 parser: tabular
-documents: []
+documents:
+  - url: https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202212/iiia5/abrechnung-haushaltsplan/haushaltsplan-d-0-202212-pdf.pdf?__blob=publicationFile&v=1
+    year: 2022
+    stage: soll
+    parser: pdf_collect
+    filename: haushaltsplan-d-0-202212-pdf.pdf
+    scale: tausend
+    row_count: 127
+    collect_notes: 127 Titelzeilen, Einheit tausend. Soll des Planjahres.
+  - url: https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202312/iiia5/abrechnung-haushaltsplan/haushaltsplan-d-0-202312-pdf.pdf?__blob=publicationFile&v=1
+    year: 2023
+    stage: soll
+    parser: pdf_collect
+    filename: haushaltsplan-d-0-202312-pdf.pdf
+    scale: tausend
+    row_count: 126
+    collect_notes: 126 Titelzeilen, Einheit tausend. Soll des Planjahres.
+  - url: https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202412/iiia5/abrechnung-haushaltsplan/haushaltsplan-d-0-202412-pdf.pdf?__blob=publicationFile&v=1
+    year: 2024
+    stage: soll
+    parser: pdf_collect
+    filename: haushaltsplan-d-0-202412-pdf.pdf
+    scale: tausend
+    row_count: 123
+    collect_notes: 123 Titelzeilen, Einheit tausend. Soll des Planjahres.
+  - url: https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202512/iiia5/abrechnung-haushaltsplan/haushaltsplan-d-0-202512-pdf.pdf?__blob=publicationFile&v=1
+    year: 2025
+    stage: soll
+    parser: pdf_collect
+    filename: haushaltsplan-d-0-202512-pdf.pdf
+    scale: tausend
+    row_count: 123
+    collect_notes: 123 Titelzeilen, Einheit tausend. Soll des Planjahres.
+  - url: https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202612/iiia5/abrechnung-haushaltsplan/haushaltsplan-d-0-202612-pdf.pdf?__blob=publicationFile&v=1
+    year: 2026
+    stage: soll
+    parser: pdf_collect
+    filename: haushaltsplan-d-0-202612-pdf.pdf
+    scale: tausend
+    row_count: 122
+    collect_notes: 122 Titelzeilen, Einheit tausend. Soll des Planjahres.
+  - url: https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202212/iiia5/abrechnung-jahresrechnung/jahresrechnung-d-0-202212-pdf.pdf?__blob=publicationFile&v=1
+    year: 2022
+    stage: ist
+    parser: pdf_collect
+    filename: jahresrechnung-d-0-202212-pdf.pdf
+    scale: euro
+    row_count: 127
+    collect_notes: 127 Titelzeilen, Einheit euro. Ist-Spalte der Jahresrechnung.
+  - url: https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202312/iiia5/abrechnung-jahresrechnung/jahresrechnung-d-0-202312-pdf.pdf?__blob=publicationFile&v=1
+    year: 2023
+    stage: ist
+    parser: pdf_collect
+    filename: jahresrechnung-d-0-202312-pdf.pdf
+    scale: euro
+    row_count: 126
+    collect_notes: 126 Titelzeilen, Einheit euro. Ist-Spalte der Jahresrechnung.
+  - url: https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202412/iiia5/abrechnung-jahresrechnung/jahresrechnung-d-0-202412-pdf.pdf?__blob=publicationFile&v=1
+    year: 2024
+    stage: ist
+    parser: pdf_collect
+    filename: jahresrechnung-d-0-202412-pdf.pdf
+    scale: euro
+    row_count: 123
+    collect_notes: 123 Titelzeilen, Einheit euro. Ist-Spalte der Jahresrechnung.
 gaps:
   - year: 2020
     stage: soll
@@ -12,46 +76,14 @@ gaps:
     stage: soll
     reason: Die Einzelheftsuche listet Haushaltspläne erst ab 2022. Der naheliegende Pfad haushaltsplan-d-0-202112-pdf.pdf antwortet mit HTTP 404.
     url: https://statistik.arbeitsagentur.de/SiteGlobals/Forms/Suche/Einzelheftsuche/Einzelheftsuche_Formular.html?topic_f=abrechnung-haushaltsplan
-  - year: 2022
-    stage: soll
-    reason: Amtlicher Haushaltsplan als PDF. Der PDF-Parser liefert an diesem Layout keine verwertbaren Titelzeilen (Kapitel ohne vierstellige Nummer, Titel wie 1/099 01, Beträge in TEUR). Am Plan 2025 blieb eine Fehlzeile mit Betrag 0. Die Datei wird nicht als Erfolg gespeichert.
-    url: https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202212/iiia5/abrechnung-haushaltsplan/haushaltsplan-d-0-202212-pdf.pdf?__blob=publicationFile&v=1
-  - year: 2023
-    stage: soll
-    reason: Amtlicher Haushaltsplan als PDF, gleiches unlesbares Layout wie der geprüfte Plan 2025. Keine Titelzeilen übernommen.
-    url: https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202312/iiia5/abrechnung-haushaltsplan/haushaltsplan-d-0-202312-pdf.pdf?__blob=publicationFile&v=1
-  - year: 2024
-    stage: soll
-    reason: Amtlicher Haushaltsplan als PDF, gleiches unlesbares Layout wie der geprüfte Plan 2025. Keine Titelzeilen übernommen.
-    url: https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202412/iiia5/abrechnung-haushaltsplan/haushaltsplan-d-0-202412-pdf.pdf?__blob=publicationFile&v=1
-  - year: 2025
-    stage: soll
-    reason: Amtlicher Haushaltsplan als PDF, 192 Seiten. Der PDF-Parser ergibt eine Fehlzeile (Titel 68101, Betrag 0) und falsche Stellentreffer. Keine belastbaren Beträge.
-    url: https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202512/iiia5/abrechnung-haushaltsplan/haushaltsplan-d-0-202512-pdf.pdf?__blob=publicationFile&v=1
-  - year: 2026
-    stage: soll
-    reason: Amtlicher Haushaltsplan als PDF in derselben Reihe. Das Layout entspricht dem geprüften Plan 2025 und wird vom PDF-Parser nicht als Titelzeilen gelesen.
-    url: https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202612/iiia5/abrechnung-haushaltsplan/haushaltsplan-d-0-202612-pdf.pdf?__blob=publicationFile&v=1
   - year: 2020
     stage: ist
-    reason: Amtliche Jahresrechnung als PDF. Die Jahresrechnung 2024 derselben Reihe ergibt 16 Fehlzeilen mit Eurobeträgen im zweistelligen Bereich statt der Milliardenansätze. Das PDF wird nicht gespeichert.
+    reason: Amtliche Jahresrechnung als PDF. Ausgewertet werden die Jahresrechnungen ab 2022.
     url: https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202012/iiia5/abrechnung-jahresrechnung/jahresrechnung-d-0-202012-pdf.pdf?__blob=publicationFile&v=1
   - year: 2021
     stage: ist
-    reason: Amtliche Jahresrechnung als PDF, gleiches unlesbares Layout wie die geprüfte Jahresrechnung 2024.
+    reason: Amtliche Jahresrechnung als PDF. Ausgewertet werden die Jahresrechnungen ab 2022.
     url: https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202112/iiia5/abrechnung-jahresrechnung/jahresrechnung-d-0-202112-pdf.pdf?__blob=publicationFile&v=1
-  - year: 2022
-    stage: ist
-    reason: Amtliche Jahresrechnung als PDF, gleiches unlesbares Layout wie die geprüfte Jahresrechnung 2024.
-    url: https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202212/iiia5/abrechnung-jahresrechnung/jahresrechnung-d-0-202212-pdf.pdf?__blob=publicationFile&v=1
-  - year: 2023
-    stage: ist
-    reason: Amtliche Jahresrechnung als PDF, gleiches unlesbares Layout wie die geprüfte Jahresrechnung 2024.
-    url: https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202312/iiia5/abrechnung-jahresrechnung/jahresrechnung-d-0-202312-pdf.pdf?__blob=publicationFile&v=1
-  - year: 2024
-    stage: ist
-    reason: Amtliche Jahresrechnung als PDF geprüft. Der Parser erkennt die Einheit nicht als TEUR und zieht 16 Fehlzeilen (zum Beispiel Insolvenzgeld als 41 Euro). Keine Beträge übernommen.
-    url: https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202412/iiia5/abrechnung-jahresrechnung/jahresrechnung-d-0-202412-pdf.pdf?__blob=publicationFile&v=1
   - year: 2025
     stage: ist
     reason: In der Einzelheftsuche der Jahresrechnungen sind nur die Jahre 2020 bis 2024 gelistet. Eine Jahresrechnung 2025 ist dort nicht veröffentlicht.

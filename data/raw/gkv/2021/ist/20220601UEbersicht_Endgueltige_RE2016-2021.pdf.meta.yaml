@@ -1,0 +1,17 @@
+url: https://www.bundesamtsozialesicherung.de/fileadmin/redaktion/Gesundheitsfonds/20220601UEbersicht_Endgueltige_RE2016-2021.pdf
+jurisdiction: gkv
+year: 2021
+stage: ist
+parser: pdf_collect
+license: Amtliches Werk oder die am Datensatz genannte Offenlizenz.
+sha256: bc86edcf13339910d7beeff28c8437297d80d39d4e8d11a571c84140f680bcb6
+scale: euro
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:16:04.901016+00:00'
+row_count: 86
+collect_notes: 86 Titelzeilen, Einheit euro.

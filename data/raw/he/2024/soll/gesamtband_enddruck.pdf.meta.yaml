@@ -1,0 +1,18 @@
+url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2023-02/gesamtband_enddruck.pdf
+jurisdiction: he
+year: 2024
+stage: soll
+parser: pdf_collect
+license: Creative Commons Namensnennung (CC-BY). Open Data Hessen, Hessisches Ministerium
+  der Finanzen.
+sha256: a74c8919a46bc85bfda2bed8aa15756606e4150cea5cbb9275994cf9245135b6
+scale: euro
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:58:04.934114+00:00'
+row_count: 140
+collect_notes: 140 Titelzeilen, Einheit euro.

@@ -1,0 +1,18 @@
+url: https://finanzen.hessen.de/sites/finanzen.hessen.de/files/2021-07/gesamtband_haushalt_2020.pdf
+jurisdiction: he
+year: 2020
+stage: soll
+parser: pdf_collect
+license: Creative Commons Namensnennung (CC-BY). Open Data Hessen, Hessisches Ministerium
+  der Finanzen.
+sha256: 0314b6b8eb98bbf8e6e8fcd12a9d9fec044280f3a24f658225a26d261856fd83
+scale: euro
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:58:04.865464+00:00'
+row_count: 1666
+collect_notes: 1666 Titelzeilen, Einheit euro.

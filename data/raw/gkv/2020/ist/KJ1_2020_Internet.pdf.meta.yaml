@@ -1,0 +1,18 @@
+url: https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/GKV/Finanzergebnisse/KJ1_2020_Internet.pdf
+jurisdiction: gkv
+year: 2020
+stage: ist
+parser: pdf_collect
+license: Amtliches Werk oder die am Datensatz genannte Offenlizenz.
+sha256: ee4359ed46f831b8b446609d33db1ec30011d1e341bf8ce86f2c07ab26f38941
+scale: null
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-09T00:16:53.023716+00:00'
+row_count: 0
+collect_notes: Keine Aggregatzeile. Die Seiten führen Kassenarten nebeneinander und
+  keine Gesamtspalte. 2023 nennt Volumen, aber nicht Euro, Tsd. oder Mio.
