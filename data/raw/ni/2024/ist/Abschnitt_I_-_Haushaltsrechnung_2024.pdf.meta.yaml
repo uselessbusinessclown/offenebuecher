@@ -1,0 +1,8 @@
+url: https://www.mf.niedersachsen.de/download/224194/Abschnitt_I_-_Haushaltsrechnung_2024.pdf
+jurisdiction: ni
+year: 2024
+stage: ist
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 9c845f942003cbc070f5b83704f0be091108e45e57d154997f443c04c70f00e2
+scale: euro

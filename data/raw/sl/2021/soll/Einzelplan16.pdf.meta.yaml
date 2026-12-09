@@ -1,0 +1,8 @@
+url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan16.pdf?__blob=publicationFile&v=1
+jurisdiction: sl
+year: 2021
+stage: soll
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: b483c7a0aad62314d88c3783c3f6161c6ff8065cb272f4802b3e31afb9ee9a81
+scale: euro

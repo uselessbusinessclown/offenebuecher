@@ -1,0 +1,8 @@
+url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan2019-2020/Einzelplan_08.pdf?__blob=publicationFile&v=1
+jurisdiction: sl
+year: 2020
+stage: soll
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 039cc8e773c7bd1991862d0b5ba08093fd1fdfb557a5eddd1e124a64835b3ca1
+scale: euro

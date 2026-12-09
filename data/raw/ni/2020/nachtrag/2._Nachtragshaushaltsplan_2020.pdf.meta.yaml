@@ -1,0 +1,8 @@
+url: https://www.mf.niedersachsen.de/download/157882/2._Nachtragshaushaltsplan_2020.pdf
+jurisdiction: ni
+year: 2020
+stage: nachtrag
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: e67560ec46130bfed06a51d2272aeaf914a0712532cff8d186d05092fc65b85e
+scale: tausend

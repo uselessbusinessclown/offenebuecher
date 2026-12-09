@@ -1,0 +1,8 @@
+url: https://www.mf.niedersachsen.de/download/220752/Haushaltsplan-2026_gesamt.pdf.pdf
+jurisdiction: ni
+year: 2026
+stage: soll
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 863ff3c6b943f9049b11b10c248279c9684d941cf75e6777a30c8b7d2130a5b3
+scale: tausend

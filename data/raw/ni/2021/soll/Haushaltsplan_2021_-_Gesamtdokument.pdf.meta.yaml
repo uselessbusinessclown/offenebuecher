@@ -1,0 +1,8 @@
+url: https://www.mf.niedersachsen.de/download/165033/Haushaltsplan_2021_-_Gesamtdokument.pdf
+jurisdiction: ni
+year: 2021
+stage: soll
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: e3292b4b5705ce26568374dfdbc30035ae5ad3d65fc1c23918727fddc4887212
+scale: tausend

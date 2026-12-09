@@ -1,0 +1,8 @@
+url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_01.pdf?__blob=publicationFile&v=2
+jurisdiction: sl
+year: 2026
+stage: soll
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 71b65d7938edfa5ff5fc9720e306b1784e01d8910c9cb24ea5226cbc745ba680
+scale: euro

@@ -1,0 +1,8 @@
+url: https://www.mf.niedersachsen.de/download/231382/Haushaltsplanentwurf_2027-2028_gesamt.pdf.pdf
+jurisdiction: ni
+year: 2027
+stage: entwurf
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 72479a53114313f3ed2fe90d8076715ff85002589c9357f1dd192e7cd82f88cf
+scale: tausend

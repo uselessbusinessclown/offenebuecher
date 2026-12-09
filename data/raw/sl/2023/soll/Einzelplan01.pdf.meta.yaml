@@ -1,0 +1,8 @@
+url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2023_final/Einzelplan01.pdf?__blob=publicationFile&v=1
+jurisdiction: sl
+year: 2023
+stage: soll
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: fb354df9258613f8ef1705120ec1f5fa23a8cb671621014973bff4f1a15b026d
+scale: euro

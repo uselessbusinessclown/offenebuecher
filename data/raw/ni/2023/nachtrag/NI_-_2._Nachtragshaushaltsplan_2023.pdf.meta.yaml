@@ -1,0 +1,8 @@
+url: https://www.mf.niedersachsen.de/download/195902/NI_-_2._Nachtragshaushaltsplan_2023.pdf.pdf
+jurisdiction: ni
+year: 2023
+stage: nachtrag
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 817d97125d378df01e15fa72bea49f2032a19f8a3b8f739ea81881c2f67dc816
+scale: tausend

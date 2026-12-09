@@ -1,0 +1,8 @@
+url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_20.pdf?__blob=publicationFile&v=1
+jurisdiction: sl
+year: 2024
+stage: soll
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 4fd3b64c0e9c91faf3fc7eef11b413c29f0d89224df388142e2dd753f15ada9f
+scale: euro

@@ -1,0 +1,8 @@
+url: https://www.mf.niedersachsen.de/download/152298/Haushaltsplan_2020.pdf
+jurisdiction: ni
+year: 2020
+stage: soll
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 2ea8496056f4f42b5e98cd228195327f4d5e614eca24d95ad7e9b31310253a2c
+scale: tausend

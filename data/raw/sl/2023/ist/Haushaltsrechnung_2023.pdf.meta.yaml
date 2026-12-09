@@ -1,0 +1,8 @@
+url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsrechnungen/Haushaltsrechnung_2023.pdf?__blob=publicationFile&v=1
+jurisdiction: sl
+year: 2023
+stage: ist
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 65bce6a56cc322ec5b530cb1730327a8894c93e11924d39ce8789813eea70518
+scale: euro

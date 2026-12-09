@@ -1,0 +1,8 @@
+url: https://www.mf.niedersachsen.de/download/213188/Abschnitt_I_-_Haushaltsrechnung_2023.pdf
+jurisdiction: ni
+year: 2023
+stage: ist
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 0b9ddc3090439690d21021d5f31a9e9111f1911f9982c8f1af9f96108de5c710
+scale: euro

@@ -1,0 +1,8 @@
+url: https://www.mf.niedersachsen.de/download/223692/Nachtragshaushaltsplan_2025_nicht_barrierefrei_.pdf
+jurisdiction: ni
+year: 2025
+stage: nachtrag
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 8e7782cd63dcb8ae4954aed3c38e5618d722f1e33d3e647ef15b536a36421d40
+scale: tausend

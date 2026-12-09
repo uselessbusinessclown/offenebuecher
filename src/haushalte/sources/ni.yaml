@@ -2,89 +2,161 @@ id: ni
 name: Landeshaushalt Niedersachsen
 license: Amtliches Werk des Landes
 parser: tabular
-documents: []
+documents:
+- url: https://www.mf.niedersachsen.de/download/152298/Haushaltsplan_2020.pdf
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: Haushaltsplan_2020.pdf
+  scale: tausend
+  row_count: 4620
+  collect_notes: 4620 Titelzeilen. 4580 in tausend Euro, 40 Titel des Kapitels 0321 auf den Seiten 346 und 348 in Euro.
+- url: https://www.mf.niedersachsen.de/download/157882/2._Nachtragshaushaltsplan_2020.pdf
+  year: 2020
+  stage: nachtrag
+  parser: pdf
+  filename: 2._Nachtragshaushaltsplan_2020.pdf
+  scale: tausend
+  row_count: 80
+  collect_notes: 80 Titelzeilen, Einheit tausend.
+- url: https://www.mf.niedersachsen.de/download/178174/Abschnitt_I_-_Haushaltsrechnung_2020.pdf
+  year: 2020
+  stage: ist
+  parser: pdf
+  filename: Abschnitt_I_-_Haushaltsrechnung_2020.pdf
+  scale: euro
+  row_count: 4786
+  collect_notes: 4786 Titelzeilen, Einheit euro.
+- url: https://www.mf.niedersachsen.de/download/165033/Haushaltsplan_2021_-_Gesamtdokument.pdf
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: Haushaltsplan_2021_-_Gesamtdokument.pdf
+  scale: tausend
+  row_count: 4790
+  collect_notes: 4790 Titelzeilen, Einheit tausend.
+- url: https://www.mf.niedersachsen.de/download/190987/Abschnitt_I_-_Haushaltsrechnung_2021.pdf.pdf
+  year: 2021
+  stage: ist
+  parser: pdf
+  filename: Abschnitt_I_-_Haushaltsrechnung_2021.pdf
+  scale: euro
+  row_count: 4748
+  collect_notes: 4748 Titelzeilen, Einheit euro.
+- url: https://www.mf.niedersachsen.de/download/180014/Haushaltsplan_2022_und_2023_gesamt.pdf
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: Haushaltsplan_2022_und_2023_gesamt.pdf
+  scale: tausend
+  row_count: 4663
+  collect_notes: 4663 Titelzeilen, Einheit tausend.
+- url: https://www.mf.niedersachsen.de/download/202301/Abschnitt_I_-_Haushaltsrechnung_2022.pdf
+  year: 2022
+  stage: ist
+  parser: pdf
+  filename: Abschnitt_I_-_Haushaltsrechnung_2022.pdf
+  scale: euro
+  row_count: 4865
+  collect_notes: 4865 Titelzeilen, Einheit euro.
+- url: https://www.mf.niedersachsen.de/download/180014/Haushaltsplan_2022_und_2023_gesamt.pdf
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: Haushaltsplan_2022_und_2023_gesamt.pdf
+  scale: tausend
+  row_count: 4581
+  collect_notes: 4581 Titelzeilen, Einheit tausend.
+- url: https://www.mf.niedersachsen.de/download/195902/NI_-_2._Nachtragshaushaltsplan_2023.pdf.pdf
+  year: 2023
+  stage: nachtrag
+  parser: pdf
+  filename: NI_-_2._Nachtragshaushaltsplan_2023.pdf
+  scale: tausend
+  row_count: 374
+  collect_notes: 374 Titelzeilen, Einheit tausend.
+- url: https://www.mf.niedersachsen.de/download/213188/Abschnitt_I_-_Haushaltsrechnung_2023.pdf
+  year: 2023
+  stage: ist
+  parser: pdf
+  filename: Abschnitt_I_-_Haushaltsrechnung_2023.pdf
+  scale: euro
+  row_count: 4931
+  collect_notes: 4931 Titelzeilen, Einheit euro.
+- url: https://www.mf.niedersachsen.de/download/203762/Haushaltsplan_2024.pdf
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Haushaltsplan_2024.pdf
+  scale: tausend
+  row_count: 4698
+  collect_notes: 4698 Titelzeilen, Einheit tausend.
+- url: https://www.mf.niedersachsen.de/download/204640/Nachtragshaushaltsplan_2024.pdf
+  year: 2024
+  stage: nachtrag
+  parser: pdf
+  filename: Nachtragshaushaltsplan_2024.pdf
+  scale: tausend
+  row_count: 16
+  collect_notes: 16 Titelzeilen, Einheit tausend.
+- url: https://www.mf.niedersachsen.de/download/224194/Abschnitt_I_-_Haushaltsrechnung_2024.pdf
+  year: 2024
+  stage: ist
+  parser: pdf
+  filename: Abschnitt_I_-_Haushaltsrechnung_2024.pdf
+  scale: euro
+  row_count: 4952
+  collect_notes: 4952 Titelzeilen, Einheit euro.
+- url: https://www.mf.niedersachsen.de/download/210419/Haushaltsplan_2025_gesamt.pdf
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Haushaltsplan_2025_gesamt.pdf
+  scale: tausend
+  row_count: 4724
+  collect_notes: 4724 Titelzeilen, Einheit tausend.
+- url: https://www.mf.niedersachsen.de/download/223692/Nachtragshaushaltsplan_2025_nicht_barrierefrei_.pdf
+  year: 2025
+  stage: nachtrag
+  parser: pdf
+  filename: Nachtragshaushaltsplan_2025.pdf
+  scale: tausend
+  row_count: 23
+  collect_notes: 23 Titelzeilen, Einheit tausend.
+- url: https://www.mf.niedersachsen.de/download/220752/Haushaltsplan-2026_gesamt.pdf.pdf
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Haushaltsplan_2026_gesamt.pdf
+  scale: tausend
+  row_count: 4777
+  collect_notes: 4777 Titelzeilen, Einheit tausend.
+- url: https://www.mf.niedersachsen.de/download/231382/Haushaltsplanentwurf_2027-2028_gesamt.pdf.pdf
+  year: 2027
+  stage: entwurf
+  parser: pdf
+  filename: Haushaltsplanentwurf_2027-2028_gesamt.pdf
+  scale: tausend
+  row_count: 4816
+  collect_notes: 4816 Titelzeilen, Einheit tausend.
+- url: https://www.mf.niedersachsen.de/download/231382/Haushaltsplanentwurf_2027-2028_gesamt.pdf.pdf
+  year: 2028
+  stage: entwurf
+  parser: pdf
+  filename: Haushaltsplanentwurf_2027-2028_gesamt.pdf
+  scale: tausend
+  row_count: 4761
+  collect_notes: 4761 Titelzeilen, Einheit tausend.
 gaps:
-  - year: 2020
-    stage: soll
-    reason: Keine CSV/XLSX/ODS-Titeldatei. Haushaltsplan 2020 nur als PDF auf mf.niedersachsen.de; GovData-Organisation Land Niedersachsen enthält keinen Landeshaushalt.
-    url: https://www.mf.niedersachsen.de/download/152298/Haushaltsplan_2020.pdf
-  - year: 2020
-    stage: nachtrag
-    reason: Erster und zweiter Nachtragshaushalt 2020 nur als PDF.
-    url: https://www.mf.niedersachsen.de/download/157882/2._Nachtragshaushaltsplan_2020.pdf
-  - year: 2020
-    stage: ist
-    reason: Haushaltsrechnung 2020 (Abschnitt I) nur als PDF, keine Titeltabelle.
-    url: https://www.mf.niedersachsen.de/download/178174/Abschnitt_I_-_Haushaltsrechnung_2020.pdf
-  - year: 2021
-    stage: soll
-    reason: Haushaltsplan 2021 nur als PDF, keine Titeltabelle.
-    url: https://www.mf.niedersachsen.de/download/165033/Haushaltsplan_2021_-_Gesamtdokument.pdf
-  - year: 2021
-    stage: ist
-    reason: Haushaltsrechnung 2021 (Abschnitt I) nur als PDF, keine Titeltabelle.
-    url: https://www.mf.niedersachsen.de/download/190987/Abschnitt_I_-_Haushaltsrechnung_2021.pdf.pdf
-  - year: 2022
-    stage: soll
-    reason: Doppelhaushalt 2022/2023 nur als PDF, keine Titeltabelle.
-    url: https://www.mf.niedersachsen.de/download/180014/Haushaltsplan_2022_und_2023_gesamt.pdf
-  - year: 2022
-    stage: nachtrag
-    reason: Nachtragshaushalt 2022/2023 nur als PDF.
-    url: https://www.mf.niedersachsen.de/download/191036/Nachtragshaushaltsplan_2022-2023.pdf
-  - year: 2022
-    stage: ist
-    reason: Haushaltsrechnung 2022 (Abschnitt I) nur als PDF, keine Titeltabelle.
-    url: https://www.mf.niedersachsen.de/download/202301/Abschnitt_I_-_Haushaltsrechnung_2022.pdf
-  - year: 2023
-    stage: soll
-    reason: Doppelhaushalt 2022/2023 nur als PDF, keine Titeltabelle.
-    url: https://www.mf.niedersachsen.de/download/180014/Haushaltsplan_2022_und_2023_gesamt.pdf
-  - year: 2023
-    stage: nachtrag
-    reason: Zweiter Nachtragshaushalt 2023 nur als PDF.
-    url: https://www.mf.niedersachsen.de/download/195902/NI_-_2._Nachtragshaushaltsplan_2023.pdf.pdf
-  - year: 2023
-    stage: ist
-    reason: Haushaltsrechnung 2023 (Abschnitt I) nur als PDF, keine Titeltabelle.
-    url: https://www.mf.niedersachsen.de/download/213188/Abschnitt_I_-_Haushaltsrechnung_2023.pdf
-  - year: 2024
-    stage: soll
-    reason: Haushaltsplan 2024 nur als PDF, keine Titeltabelle.
-    url: https://www.mf.niedersachsen.de/download/203762/Haushaltsplan_2024.pdf
-  - year: 2024
-    stage: nachtrag
-    reason: Nachtragshaushalt 2024 nur als PDF.
-    url: https://www.mf.niedersachsen.de/download/204640/Nachtragshaushaltsplan_2024.pdf
-  - year: 2024
-    stage: ist
-    reason: Haushaltsrechnung 2024 (Abschnitt I) nur als PDF, keine Titeltabelle.
-    url: https://www.mf.niedersachsen.de/download/224194/Abschnitt_I_-_Haushaltsrechnung_2024.pdf
-  - year: 2025
-    stage: soll
-    reason: Haushaltsplan 2025 nur als PDF, keine Titeltabelle.
-    url: https://www.mf.niedersachsen.de/download/210419/Haushaltsplan_2025_gesamt.pdf
-  - year: 2025
-    stage: nachtrag
-    reason: Nachtragshaushalt 2025 nur als PDF.
-    url: https://www.mf.niedersachsen.de/download/223692/Nachtragshaushaltsplan_2025_nicht_barrierefrei_.pdf
-  - year: 2025
-    stage: ist
-    reason: Haushaltsrechnung 2025 auf der Übersichtsseite 2019 bis 2024 nicht veröffentlicht.
-    url: https://www.mf.niedersachsen.de/startseite/themen/haushalt/haushaltsrechnung/haushaltsrechnung-fur-die-haushaltsjahre-2019-bis-2024-1583.html
-  - year: 2026
-    stage: soll
-    reason: Haushaltsplan 2026 nur als PDF, keine Titeltabelle.
-    url: https://www.mf.niedersachsen.de/download/220752/Haushaltsplan-2026_gesamt.pdf.pdf
-  - year: 2026
-    stage: ist
-    reason: Haushaltsrechnung 2026 nicht veröffentlicht.
-    url: https://www.mf.niedersachsen.de/startseite/themen/haushalt/haushaltsrechnung/haushaltsrechnung-fur-die-haushaltsjahre-2019-bis-2024-1583.html
-  - year: 2027
-    stage: entwurf
-    reason: Haushaltsplanentwurf 2027/2028 nur als PDF, keine Titeltabelle.
-    url: https://www.mf.niedersachsen.de/download/231382/Haushaltsplanentwurf_2027-2028_gesamt.pdf.pdf
-  - year: 2028
-    stage: entwurf
-    reason: Haushaltsplanentwurf 2027/2028 nur als PDF, keine Titeltabelle.
-    url: https://www.mf.niedersachsen.de/download/231382/Haushaltsplanentwurf_2027-2028_gesamt.pdf.pdf
+- year: 2022
+  stage: nachtrag
+  reason: Nachtragshaushaltsplan 2022/2023 gelesen. Die Titelblätter setzen Ansatz 2022 und Ansatz 2023 auf dieselbe Spalte, deshalb keine eindeutige Titelzeile für 2022.
+  url: https://www.mf.niedersachsen.de/download/191036/Nachtragshaushaltsplan_2022-2023.pdf
+- year: 2025
+  stage: ist
+  reason: Haushaltsrechnung 2025 auf der Übersichtsseite 2019 bis 2024 nicht veröffentlicht. Die Seite ist HTML, kein PDF.
+  url: https://www.mf.niedersachsen.de/startseite/themen/haushalt/haushaltsrechnung/haushaltsrechnung-fur-die-haushaltsjahre-2019-bis-2024-1583.html
+- year: 2026
+  stage: ist
+  reason: Haushaltsrechnung 2026 nicht veröffentlicht. Die Übersichtsseite ist HTML, kein PDF.
+  url: https://www.mf.niedersachsen.de/startseite/themen/haushalt/haushaltsrechnung/haushaltsrechnung-fur-die-haushaltsjahre-2019-bis-2024-1583.html

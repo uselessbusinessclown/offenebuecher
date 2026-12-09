@@ -1,0 +1,8 @@
+url: https://www.mf.niedersachsen.de/download/203762/Haushaltsplan_2024.pdf
+jurisdiction: ni
+year: 2024
+stage: soll
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 9a0ff0e70e4682cd792bc9fc9166e53d1d4395506d2c4805c4ea2e8564a9b9b5
+scale: tausend

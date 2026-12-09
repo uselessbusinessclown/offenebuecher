@@ -1,0 +1,8 @@
+url: https://www.mf.niedersachsen.de/download/178174/Abschnitt_I_-_Haushaltsrechnung_2020.pdf
+jurisdiction: ni
+year: 2020
+stage: ist
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 0b6f4f6f20bfa3d19ce05d8a226006bcf4be89a446753d15a4afaf260b9bff0f
+scale: euro

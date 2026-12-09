@@ -1,0 +1,8 @@
+url: https://www.mf.niedersachsen.de/download/180014/Haushaltsplan_2022_und_2023_gesamt.pdf
+jurisdiction: ni
+year: 2022
+stage: soll
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 38d357ef06136851ecc568cb8db9d6a100dab265e2ce321809604516b65359af
+scale: tausend

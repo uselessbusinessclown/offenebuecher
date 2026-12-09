@@ -1,0 +1,8 @@
+url: https://www.mf.niedersachsen.de/download/190987/Abschnitt_I_-_Haushaltsrechnung_2021.pdf.pdf
+jurisdiction: ni
+year: 2021
+stage: ist
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 7389f72334abd9d6e88aeb075c5bab666d26b83943bc1dc03154424534f7d10c
+scale: euro

@@ -1,0 +1,8 @@
+url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsrechnungen/Haushaltsrechnung_2021.pdf?__blob=publicationFile&v=1
+jurisdiction: sl
+year: 2021
+stage: ist
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: f49fa0b50eebb291b9913f36ad11f6d619da2cceb30989ef48e5c3f9c3f88314
+scale: euro

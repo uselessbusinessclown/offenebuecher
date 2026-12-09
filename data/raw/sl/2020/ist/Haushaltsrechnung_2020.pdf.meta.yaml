@@ -1,0 +1,8 @@
+url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsrechnungen/Haushaltsrechnung_2020.pdf?__blob=publicationFile&v=1
+jurisdiction: sl
+year: 2020
+stage: ist
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 01ab7b15ca3d380284149154122afada3f7d931f2e34222813e68036653e32bc
+scale: euro

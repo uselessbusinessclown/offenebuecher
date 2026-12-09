@@ -1,0 +1,8 @@
+url: https://www.mf.niedersachsen.de/download/210419/Haushaltsplan_2025_gesamt.pdf
+jurisdiction: ni
+year: 2025
+stage: soll
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 27c6cc0ac89202c9862fb832753b6950e46b2906fd5d24151b5b375b700711af
+scale: tausend

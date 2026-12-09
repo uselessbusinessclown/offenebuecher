@@ -2,93 +2,981 @@ id: sl
 name: Landeshaushalt Saarland
 license: Amtliches Werk des Landes
 parser: tabular
-documents: []
+documents:
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan2019-2020/Einzelplan_01.pdf?__blob=publicationFile&v=1
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_01.pdf
+  scale: euro
+  row_count: 59
+  collect_notes: 59 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan2019-2020/Einzelplan_02.pdf?__blob=publicationFile&v=1
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_02.pdf
+  scale: euro
+  row_count: 123
+  collect_notes: 123 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan2019-2020/Einzelplan_03.pdf?__blob=publicationFile&v=1
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_03.pdf
+  scale: euro
+  row_count: 276
+  collect_notes: 276 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan2019-2020/Einzelplan_04.pdf?__blob=publicationFile&v=1
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_04.pdf
+  scale: euro
+  row_count: 98
+  collect_notes: 98 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan2019-2020/Einzelplan_05a.pdf?__blob=publicationFile&v=2
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_05a.pdf
+  scale: euro
+  row_count: 0
+  collect_notes: Bytegleich mit Einzelplan_05b.pdf. Die Titelzeilen sind dort einmal gespeichert.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan2019-2020/Einzelplan_05b.pdf?__blob=publicationFile&v=1
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_05b.pdf
+  scale: euro
+  row_count: 188
+  collect_notes: 188 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan2019-2020/Einzelplan_06.pdf?__blob=publicationFile&v=1
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_06.pdf
+  scale: euro
+  row_count: 338
+  collect_notes: 338 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan2019-2020/Einzelplan_08.pdf?__blob=publicationFile&v=1
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_08.pdf
+  scale: euro
+  row_count: 132
+  collect_notes: 132 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan2019-2020/Einzelplan_09.pdf?__blob=publicationFile&v=1
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_09.pdf
+  scale: euro
+  row_count: 283
+  collect_notes: 283 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan2019-2020/Einzelplan_10.pdf?__blob=publicationFile&v=1
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_10.pdf
+  scale: euro
+  row_count: 200
+  collect_notes: 200 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan2019-2020/Einzelplan_16.pdf?__blob=publicationFile&v=1
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_16.pdf
+  scale: euro
+  row_count: 132
+  collect_notes: 132 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan2019-2020/Einzelplan_17.pdf?__blob=publicationFile&v=1
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_17.pdf
+  scale: euro
+  row_count: 117
+  collect_notes: 117 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan2019-2020/Einzelplan_18.pdf?__blob=publicationFile&v=1
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_18.pdf
+  scale: euro
+  row_count: 2
+  collect_notes: 2 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan2019-2020/Einzelplan_19.pdf?__blob=publicationFile&v=1
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_19.pdf
+  scale: euro
+  row_count: 12
+  collect_notes: 12 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan2019-2020/Einzelplan_20.pdf?__blob=publicationFile&v=1
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_20.pdf
+  scale: euro
+  row_count: 51
+  collect_notes: 51 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan2019-2020/Einzelplan_21.pdf?__blob=publicationFile&v=1
+  year: 2020
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_21.pdf
+  scale: euro
+  row_count: 134
+  collect_notes: 134 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Nachtragshaushaltsplan2020/Nachtragshaushalt_2020.pdf?__blob=publicationFile&v=3
+  year: 2020
+  stage: nachtrag
+  parser: pdf
+  filename: Nachtragshaushalt_2020.pdf
+  scale: euro
+  row_count: 21
+  collect_notes: 21 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsrechnungen/Haushaltsrechnung_2020.pdf?__blob=publicationFile&v=1
+  year: 2020
+  stage: ist
+  parser: pdf
+  filename: Haushaltsrechnung_2020.pdf
+  scale: euro
+  row_count: 2304
+  collect_notes: 2304 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan01.pdf?__blob=publicationFile&v=1
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: Einzelplan01.pdf
+  scale: euro
+  row_count: 68
+  collect_notes: 68 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan02.pdf?__blob=publicationFile&v=1
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: Einzelplan02.pdf
+  scale: euro
+  row_count: 141
+  collect_notes: 141 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan03.pdf?__blob=publicationFile&v=1
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: Einzelplan03.pdf
+  scale: euro
+  row_count: 323
+  collect_notes: 323 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan04.pdf?__blob=publicationFile&v=1
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: Einzelplan04.pdf
+  scale: euro
+  row_count: 100
+  collect_notes: 100 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan05.pdf?__blob=publicationFile&v=1
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: Einzelplan05.pdf
+  scale: euro
+  row_count: 226
+  collect_notes: 226 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan06.pdf?__blob=publicationFile&v=2
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: Einzelplan06.pdf
+  scale: euro
+  row_count: 344
+  collect_notes: 344 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan08.pdf?__blob=publicationFile&v=1
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: Einzelplan08.pdf
+  scale: euro
+  row_count: 136
+  collect_notes: 136 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan09.pdf?__blob=publicationFile&v=1
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: Einzelplan09.pdf
+  scale: euro
+  row_count: 300
+  collect_notes: 300 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan10.pdf?__blob=publicationFile&v=1
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: Einzelplan10.pdf
+  scale: euro
+  row_count: 206
+  collect_notes: 206 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan16.pdf?__blob=publicationFile&v=1
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: Einzelplan16.pdf
+  scale: euro
+  row_count: 136
+  collect_notes: 136 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan17.pdf?__blob=publicationFile&v=1
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: Einzelplan17.pdf
+  scale: euro
+  row_count: 107
+  collect_notes: 107 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan18.pdf?__blob=publicationFile&v=1
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: Einzelplan18.pdf
+  scale: euro
+  row_count: 2
+  collect_notes: 2 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan19.pdf?__blob=publicationFile&v=1
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: Einzelplan19.pdf
+  scale: euro
+  row_count: 12
+  collect_notes: 12 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan20.pdf?__blob=publicationFile&v=1
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: Einzelplan20.pdf
+  scale: euro
+  row_count: 48
+  collect_notes: 48 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan21.pdf?__blob=publicationFile&v=1
+  year: 2021
+  stage: soll
+  parser: pdf
+  filename: Einzelplan21.pdf
+  scale: euro
+  row_count: 351
+  collect_notes: 351 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsrechnungen/Haushaltsrechnung_2021.pdf?__blob=publicationFile&v=1
+  year: 2021
+  stage: ist
+  parser: pdf
+  filename: Haushaltsrechnung_2021.pdf
+  scale: euro
+  row_count: 2484
+  collect_notes: 2484 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan01.pdf?__blob=publicationFile&v=1
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: Einzelplan01.pdf
+  scale: euro
+  row_count: 67
+  collect_notes: 67 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan02.pdf?__blob=publicationFile&v=1
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: Einzelplan02.pdf
+  scale: euro
+  row_count: 145
+  collect_notes: 145 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan03.pdf?__blob=publicationFile&v=1
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: Einzelplan03.pdf
+  scale: euro
+  row_count: 320
+  collect_notes: 320 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan04.pdf?__blob=publicationFile&v=1
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: Einzelplan04.pdf
+  scale: euro
+  row_count: 98
+  collect_notes: 98 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan05.pdf?__blob=publicationFile&v=1
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: Einzelplan05.pdf
+  scale: euro
+  row_count: 186
+  collect_notes: 186 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan06.pdf?__blob=publicationFile&v=2
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: Einzelplan06.pdf
+  scale: euro
+  row_count: 343
+  collect_notes: 343 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan08.pdf?__blob=publicationFile&v=1
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: Einzelplan08.pdf
+  scale: euro
+  row_count: 136
+  collect_notes: 136 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan09.pdf?__blob=publicationFile&v=1
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: Einzelplan09.pdf
+  scale: euro
+  row_count: 302
+  collect_notes: 302 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan10.pdf?__blob=publicationFile&v=1
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: Einzelplan10.pdf
+  scale: euro
+  row_count: 207
+  collect_notes: 207 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan16.pdf?__blob=publicationFile&v=1
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: Einzelplan16.pdf
+  scale: euro
+  row_count: 133
+  collect_notes: 133 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan17.pdf?__blob=publicationFile&v=1
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: Einzelplan17.pdf
+  scale: euro
+  row_count: 107
+  collect_notes: 107 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan18.pdf?__blob=publicationFile&v=1
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: Einzelplan18.pdf
+  scale: euro
+  row_count: 2
+  collect_notes: 2 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan19.pdf?__blob=publicationFile&v=1
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: Einzelplan19.pdf
+  scale: euro
+  row_count: 12
+  collect_notes: 12 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan20.pdf?__blob=publicationFile&v=1
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: Einzelplan20.pdf
+  scale: euro
+  row_count: 51
+  collect_notes: 51 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfe/Haushaltsplan_2021-2022/Einzelplan21.pdf?__blob=publicationFile&v=1
+  year: 2022
+  stage: soll
+  parser: pdf
+  filename: Einzelplan21.pdf
+  scale: euro
+  row_count: 355
+  collect_notes: 355 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2023_final/Nachtragshaushalt_2022/Nachtragshaushalt2022.pdf?__blob=publicationFile&v=1
+  year: 2022
+  stage: nachtrag
+  parser: pdf
+  filename: Nachtragshaushalt2022.pdf
+  scale: euro
+  row_count: 28
+  collect_notes: 28 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsrechnungen/Haushaltsrechnung_2022.pdf?__blob=publicationFile&v=2
+  year: 2022
+  stage: ist
+  parser: pdf
+  filename: Haushaltsrechnung_2022.pdf
+  scale: euro
+  row_count: 2717
+  collect_notes: 2717 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2023_final/Einzelplan01.pdf?__blob=publicationFile&v=1
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: Einzelplan01.pdf
+  scale: euro
+  row_count: 66
+  collect_notes: 66 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2023_final/Einzelplan02.pdf?__blob=publicationFile&v=2
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: Einzelplan02.pdf
+  scale: euro
+  row_count: 67
+  collect_notes: 67 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2023_final/Einzelplan03.pdf?__blob=publicationFile&v=1
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: Einzelplan03.pdf
+  scale: euro
+  row_count: 326
+  collect_notes: 326 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2023_final/Einzelplan04.pdf?__blob=publicationFile&v=1
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: Einzelplan04.pdf
+  scale: euro
+  row_count: 152
+  collect_notes: 152 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2023_final/Einzelplan05.pdf?__blob=publicationFile&v=1
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: Einzelplan05.pdf
+  scale: euro
+  row_count: 226
+  collect_notes: 226 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2023_final/Einzelplan06.pdf?__blob=publicationFile&v=1
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: Einzelplan06.pdf
+  scale: euro
+  row_count: 340
+  collect_notes: 340 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2023_final/Einzelplan08.pdf?__blob=publicationFile&v=1
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: Einzelplan08.pdf
+  scale: euro
+  row_count: 117
+  collect_notes: 117 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2023_final/Einzelplan09.pdf?__blob=publicationFile&v=1
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: Einzelplan09.pdf
+  scale: euro
+  row_count: 351
+  collect_notes: 351 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2023_final/Einzelplan10.pdf?__blob=publicationFile&v=1
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: Einzelplan10.pdf
+  scale: euro
+  row_count: 208
+  collect_notes: 208 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2023_final/Einzelplan16.pdf?__blob=publicationFile&v=1
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: Einzelplan16.pdf
+  scale: euro
+  row_count: 134
+  collect_notes: 134 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2023_final/Einzelplan17.pdf?__blob=publicationFile&v=1
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: Einzelplan17.pdf
+  scale: euro
+  row_count: 104
+  collect_notes: 104 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2023_final/Einzelplan18.pdf?__blob=publicationFile&v=1
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: Einzelplan18.pdf
+  scale: euro
+  row_count: 2
+  collect_notes: 2 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2023_final/Einzelplan19.pdf?__blob=publicationFile&v=1
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: Einzelplan19.pdf
+  scale: euro
+  row_count: 14
+  collect_notes: 14 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2023_final/Einzelplan20.pdf?__blob=publicationFile&v=1
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: Einzelplan20.pdf
+  scale: euro
+  row_count: 54
+  collect_notes: 54 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2023_final/Einzelplan21.pdf?__blob=publicationFile&v=2
+  year: 2023
+  stage: soll
+  parser: pdf
+  filename: Einzelplan21.pdf
+  scale: euro
+  row_count: 117
+  collect_notes: 117 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsrechnungen/Haushaltsrechnung_2023.pdf?__blob=publicationFile&v=1
+  year: 2023
+  stage: ist
+  parser: pdf
+  filename: Haushaltsrechnung_2023.pdf
+  scale: euro
+  row_count: 2470
+  collect_notes: 2470 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_01.pdf?__blob=publicationFile&v=1
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_01.pdf
+  scale: euro
+  row_count: 64
+  collect_notes: 64 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_02.pdf?__blob=publicationFile&v=1
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_02.pdf
+  scale: euro
+  row_count: 73
+  collect_notes: 73 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_03.pdf?__blob=publicationFile&v=1
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_03.pdf
+  scale: euro
+  row_count: 330
+  collect_notes: 330 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_04.pdf?__blob=publicationFile&v=1
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_04.pdf
+  scale: euro
+  row_count: 157
+  collect_notes: 157 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_05.pdf?__blob=publicationFile&v=1
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_05.pdf
+  scale: euro
+  row_count: 286
+  collect_notes: 286 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_06.pdf?__blob=publicationFile&v=1
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_06.pdf
+  scale: euro
+  row_count: 344
+  collect_notes: 344 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_08.pdf?__blob=publicationFile&v=1
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_08.pdf
+  scale: euro
+  row_count: 108
+  collect_notes: 108 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_09.pdf?__blob=publicationFile&v=1
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_09.pdf
+  scale: euro
+  row_count: 344
+  collect_notes: 344 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_10.pdf?__blob=publicationFile&v=1
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_10.pdf
+  scale: euro
+  row_count: 210
+  collect_notes: 210 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_16.pdf?__blob=publicationFile&v=1
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_16.pdf
+  scale: euro
+  row_count: 136
+  collect_notes: 136 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_17.pdf?__blob=publicationFile&v=1
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_17.pdf
+  scale: euro
+  row_count: 107
+  collect_notes: 107 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_18.pdf?__blob=publicationFile&v=1
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_18.pdf
+  scale: euro
+  row_count: 2
+  collect_notes: 2 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_19.pdf?__blob=publicationFile&v=1
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_19.pdf
+  scale: euro
+  row_count: 14
+  collect_notes: 14 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_20.pdf?__blob=publicationFile&v=1
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_20.pdf
+  scale: euro
+  row_count: 44
+  collect_notes: 44 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_21.pdf?__blob=publicationFile&v=1
+  year: 2024
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_21.pdf
+  scale: euro
+  row_count: 123
+  collect_notes: 123 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_01.pdf?__blob=publicationFile&v=1
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_01.pdf
+  scale: euro
+  row_count: 64
+  collect_notes: 64 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_02.pdf?__blob=publicationFile&v=1
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_02.pdf
+  scale: euro
+  row_count: 73
+  collect_notes: 73 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_03.pdf?__blob=publicationFile&v=1
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_03.pdf
+  scale: euro
+  row_count: 321
+  collect_notes: 321 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_04.pdf?__blob=publicationFile&v=1
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_04.pdf
+  scale: euro
+  row_count: 153
+  collect_notes: 153 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_05.pdf?__blob=publicationFile&v=1
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_05.pdf
+  scale: euro
+  row_count: 246
+  collect_notes: 246 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_06.pdf?__blob=publicationFile&v=1
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_06.pdf
+  scale: euro
+  row_count: 342
+  collect_notes: 342 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_08.pdf?__blob=publicationFile&v=1
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_08.pdf
+  scale: euro
+  row_count: 108
+  collect_notes: 108 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_09.pdf?__blob=publicationFile&v=1
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_09.pdf
+  scale: euro
+  row_count: 341
+  collect_notes: 341 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_10.pdf?__blob=publicationFile&v=1
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_10.pdf
+  scale: euro
+  row_count: 211
+  collect_notes: 211 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_16.pdf?__blob=publicationFile&v=1
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_16.pdf
+  scale: euro
+  row_count: 138
+  collect_notes: 138 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_17.pdf?__blob=publicationFile&v=1
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_17.pdf
+  scale: euro
+  row_count: 107
+  collect_notes: 107 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_18.pdf?__blob=publicationFile&v=1
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_18.pdf
+  scale: euro
+  row_count: 2
+  collect_notes: 2 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_19.pdf?__blob=publicationFile&v=1
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_19.pdf
+  scale: euro
+  row_count: 14
+  collect_notes: 14 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_20.pdf?__blob=publicationFile&v=1
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_20.pdf
+  scale: euro
+  row_count: 40
+  collect_notes: 40 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Einzelplan_21.pdf?__blob=publicationFile&v=1
+  year: 2025
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_21.pdf
+  scale: euro
+  row_count: 124
+  collect_notes: 124 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_01.pdf?__blob=publicationFile&v=2
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_01.pdf
+  scale: euro
+  row_count: 59
+  collect_notes: 59 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_03.pdf?__blob=publicationFile&v=2
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_03.pdf
+  scale: euro
+  row_count: 321
+  collect_notes: 321 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_04.pdf?__blob=publicationFile&v=2
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_04.pdf
+  scale: euro
+  row_count: 139
+  collect_notes: 139 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_05.pdf?__blob=publicationFile&v=2
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_05.pdf
+  scale: euro
+  row_count: 323
+  collect_notes: 323 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_09.pdf?__blob=publicationFile&v=2
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_09.pdf
+  scale: euro
+  row_count: 365
+  collect_notes: 365 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_10.pdf?__blob=publicationFile&v=2
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_10.pdf
+  scale: euro
+  row_count: 209
+  collect_notes: 209 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_16.pdf?__blob=publicationFile&v=2
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_16.pdf
+  scale: euro
+  row_count: 146
+  collect_notes: 146 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_17.pdf?__blob=publicationFile&v=2
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_17.pdf
+  scale: euro
+  row_count: 108
+  collect_notes: 108 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_20.pdf?__blob=publicationFile&v=2
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_20.pdf
+  scale: euro
+  row_count: 40
+  collect_notes: 40 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_21.pdf?__blob=publicationFile&v=3
+  year: 2026
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_21.pdf
+  scale: euro
+  row_count: 116
+  collect_notes: 116 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_01.pdf?__blob=publicationFile&v=2
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_01.pdf
+  scale: euro
+  row_count: 59
+  collect_notes: 59 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_03.pdf?__blob=publicationFile&v=2
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_03.pdf
+  scale: euro
+  row_count: 320
+  collect_notes: 320 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_04.pdf?__blob=publicationFile&v=2
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_04.pdf
+  scale: euro
+  row_count: 137
+  collect_notes: 137 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_05.pdf?__blob=publicationFile&v=2
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_05.pdf
+  scale: euro
+  row_count: 273
+  collect_notes: 273 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_09.pdf?__blob=publicationFile&v=2
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_09.pdf
+  scale: euro
+  row_count: 363
+  collect_notes: 363 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_10.pdf?__blob=publicationFile&v=2
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_10.pdf
+  scale: euro
+  row_count: 209
+  collect_notes: 209 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_16.pdf?__blob=publicationFile&v=2
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_16.pdf
+  scale: euro
+  row_count: 145
+  collect_notes: 145 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_17.pdf?__blob=publicationFile&v=2
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_17.pdf
+  scale: euro
+  row_count: 108
+  collect_notes: 108 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_20.pdf?__blob=publicationFile&v=2
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_20.pdf
+  scale: euro
+  row_count: 50
+  collect_notes: 50 Titelzeilen, Einheit euro.
+- url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_21.pdf?__blob=publicationFile&v=3
+  year: 2027
+  stage: soll
+  parser: pdf
+  filename: Einzelplan_21.pdf
+  scale: euro
+  row_count: 120
+  collect_notes: 120 Titelzeilen, Einheit euro.
 gaps:
-  - year: 2020
-    stage: soll
-    reason: Haushaltsplan 2019/2020 nur als PDF-Einzelpläne. Keine CSV/XLSX auf saarland.de; Open Data Saarland hat auf GovData keine Pakete. Eine IFG-Auskunft von 2017 lehnte eine Excel-Fassung ab, die aktuelle Seite listet weiter nur PDF.
-    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
-  - year: 2020
-    stage: nachtrag
-    reason: Nachtragshaushalt 2020 nur als PDF.
-    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
-  - year: 2020
-    stage: ist
-    reason: Haushaltsrechnung 2020 nur als PDF.
-    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
-  - year: 2021
-    stage: soll
-    reason: Doppelhaushalt 2021/2022 nur als PDF-Einzelpläne.
-    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
-  - year: 2021
-    stage: ist
-    reason: Haushaltsrechnung 2021 nur als PDF.
-    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
-  - year: 2022
-    stage: soll
-    reason: Doppelhaushalt 2021/2022 nur als PDF-Einzelpläne.
-    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
-  - year: 2022
-    stage: nachtrag
-    reason: Nachtragshaushalt 2022 nur als PDF.
-    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
-  - year: 2022
-    stage: ist
-    reason: Haushaltsrechnung 2022 nur als PDF.
-    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
-  - year: 2023
-    stage: soll
-    reason: Haushaltsplan 2023 nur als PDF-Einzelpläne.
-    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
-  - year: 2023
-    stage: nachtrag
-    reason: Nachtragshaushalt 2023 nur als PDF.
-    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
-  - year: 2023
-    stage: ist
-    reason: Haushaltsrechnung 2023 nur als PDF.
-    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
-  - year: 2024
-    stage: soll
-    reason: Doppelhaushalt 2024/2025 nur als PDF-Einzelpläne.
-    url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Haushaltsplan_2024-2025
-  - year: 2024
-    stage: nachtrag
-    reason: Erster und zweiter Nachtrag 2024/2025 nur als PDF.
-    url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/2.-Nachtragshaushalt-2024-2025.pdf?__blob=publicationFile&v=1
-  - year: 2024
-    stage: ist
-    reason: Haushaltsrechnung 2024 nur als PDF.
-    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
-  - year: 2025
-    stage: soll
-    reason: Doppelhaushalt 2024/2025 nur als PDF-Einzelpläne.
-    url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Haushaltsplan_2024-2025
-  - year: 2025
-    stage: nachtrag
-    reason: Nachträge 2024/2025 nur als PDF.
-    url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/2.-Nachtragshaushalt-2024-2025.pdf?__blob=publicationFile&v=1
-  - year: 2025
-    stage: ist
-    reason: Haushaltsrechnung 2025 auf der Downloadseite nicht veröffentlicht (letzter Stand 2024).
-    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
-  - year: 2026
-    stage: soll
-    reason: Doppelhaushalt 2026/2027 nur als PDF-Einzelpläne.
-    url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_05.pdf?__blob=publicationFile&v=2
-  - year: 2026
-    stage: nachtrag
-    reason: Nachtragshaushalt 2026/2027 nur als PDF.
-    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
-  - year: 2026
-    stage: ist
-    reason: Haushaltsrechnung 2026 nicht veröffentlicht.
-    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
-  - year: 2027
-    stage: soll
-    reason: Doppelhaushalt 2026/2027 nur als PDF-Einzelpläne.
-    url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_05.pdf?__blob=publicationFile&v=2
-  - year: 2027
-    stage: nachtrag
-    reason: Nachtragshaushalt 2026/2027 nur als PDF.
-    url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
+- year: 2023
+  stage: nachtrag
+  reason: Nachtragshaushalt-2023.pdf hat zwei Seiten und keine Titelzeile mit Nummer, Bezeichnung und Betrag.
+  url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/Nachtragshaushalt-2023.pdf?__blob=publicationFile&v=1
+- year: 2024
+  stage: nachtrag
+  reason: Erster und zweiter Nachtrag 2024/2025. saarland.de antwortet mit HTTP 403. Im Wayback-Archiv liegen die PDFs nicht. Nicht gespeichert.
+  url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/2.-Nachtragshaushalt-2024-2025.pdf?__blob=publicationFile&v=1
+- year: 2024
+  stage: ist
+  reason: Haushaltsrechnung 2024 im Wayback-Archiv nur als HTML-Platzhalter, kein PDF. saarland.de antwortet mit HTTP 403.
+  url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
+- year: 2025
+  stage: nachtrag
+  reason: Nachträge 2024/2025. saarland.de antwortet mit HTTP 403. Im Wayback-Archiv liegen die PDFs nicht. Nicht gespeichert.
+  url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2024-2025_final/2.-Nachtragshaushalt-2024-2025.pdf?__blob=publicationFile&v=1
+- year: 2025
+  stage: ist
+  reason: Haushaltsrechnung 2025 auf der Downloadseite nicht veröffentlicht.
+  url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
+- year: 2026
+  stage: soll
+  reason: Einzelpläne 02, 06, 08, 18 und 19 des Doppelhaushalts 2026/2027 liegen im Wayback-Archiv nur als HTML-Platzhalter, nicht als PDF. Die übrigen Einzelpläne sind gelesen.
+  url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_05.pdf?__blob=publicationFile&v=2
+- year: 2026
+  stage: nachtrag
+  reason: Ein Nachtragshaushalt 2026 ist auf der Downloadseite nicht als PDF veröffentlicht. saarland.de antwortet mit HTTP 403.
+  url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
+- year: 2026
+  stage: ist
+  reason: Haushaltsrechnung 2026 nicht veröffentlicht.
+  url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home
+- year: 2027
+  stage: soll
+  reason: Einzelpläne 02, 06, 08, 18 und 19 des Doppelhaushalts 2026/2027 liegen im Wayback-Archiv nur als HTML-Platzhalter, nicht als PDF. Die übrigen Einzelpläne sind gelesen.
+  url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsplan_2026-2027/Einzelplan_05.pdf?__blob=publicationFile&v=2
+- year: 2027
+  stage: nachtrag
+  reason: Ein Nachtragshaushalt 2027 ist auf der Downloadseite nicht als PDF veröffentlicht. saarland.de antwortet mit HTTP 403.
+  url: https://www.saarland.de/mfw/DE/portale/haushaltundfinanzen/home

@@ -1,0 +1,8 @@
+url: https://www.saarland.de/SharedDocs/Downloads/DE/mfw/Haushaltsrechnungen/Haushaltsrechnung_2022.pdf?__blob=publicationFile&v=2
+jurisdiction: sl
+year: 2022
+stage: ist
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 3e804bee6e03bd98ab6d3850d274a177ac2044c394a57dae91199e5d12b21761
+scale: euro

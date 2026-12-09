@@ -1,0 +1,8 @@
+url: https://www.mf.niedersachsen.de/download/204640/Nachtragshaushaltsplan_2024.pdf
+jurisdiction: ni
+year: 2024
+stage: nachtrag
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: 796e80bd01520b0e2abbc111a6deb32f1417efdd7237d424051ce3ed4bd0aa7f
+scale: tausend

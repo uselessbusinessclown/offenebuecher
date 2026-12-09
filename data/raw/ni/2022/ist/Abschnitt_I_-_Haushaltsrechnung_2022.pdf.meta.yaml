@@ -1,0 +1,8 @@
+url: https://www.mf.niedersachsen.de/download/202301/Abschnitt_I_-_Haushaltsrechnung_2022.pdf
+jurisdiction: ni
+year: 2022
+stage: ist
+parser: pdf
+license: Amtliches Werk des Landes
+sha256: c0303d84abad3aae7345d92623dc602e63ea6e12e9cc8149a1391e4bbd657570
+scale: euro
