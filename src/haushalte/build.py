@@ -22,6 +22,9 @@ from haushalte.schema import (
 )
 
 _RANK = {"high": 3, "medium": 2, "low": 1}
+_ABSURD_EUR = 1_000_000_000_000
+_STRUCTURED = {"csv", "xlsx", "xls", "ods", "api", "api-summe"}
+_KAPITEL_PAD = {"be", "sn", "sh"}
 
 
 def _read_many(pattern: str, columns: list[str]) -> pd.DataFrame:
@@ -125,6 +128,123 @@ def _dedupe(frame: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
     return refreshed, conflicts_frame
 
 
+def _pad_code(value: object, width: int) -> str:
+    text = "" if value is None or (isinstance(value, float) and pd.isna(value)) else str(value).strip()
+    if text.isdigit() and len(text) < width:
+        return text.zfill(width)
+    return text
+
+
+def _normalize_codes(frame: pd.DataFrame) -> pd.DataFrame:
+    """Führende Nullen an Einzelplan und, wo die Jahre sie unterschiedlich führen, am Kapitel."""
+    if frame.empty:
+        return frame
+    work = frame.copy()
+    work["einzelplan"] = work["einzelplan"].map(lambda value: _pad_code(value, 2))
+    pad = work["jurisdiction"].isin(_KAPITEL_PAD)
+    work.loc[pad, "kapitel"] = work.loc[pad, "kapitel"].map(lambda value: _pad_code(value, 4))
+    return work
+
+
+def _apply_direction(frame: pd.DataFrame) -> pd.DataFrame:
+    """Leere Richtung und ein- oder zweistellige Steuergruppen aus dem Gruppierungsplan."""
+    if frame.empty:
+        return frame
+    work = frame.copy()
+    digits = work["titel"].map(lambda value: re.sub(r"\D", "", "" if value is None else str(value)))
+    inferred = digits.map(io_from_titel)
+    current = work["io"].fillna("").astype(str).str.strip()
+    short = digits.str.len().between(1, 2)
+    work.loc[current.eq("") | short, "io"] = inferred[current.eq("") | short]
+    return work
+
+
+def _drop_absurd(frame: pd.DataFrame) -> tuple[pd.DataFrame, int]:
+    """Beträge über einer Billion Euro sind verklebte PDF-Spalten, kein Titel."""
+    if frame.empty:
+        return frame, 0
+    amounts = pd.to_numeric(frame["amount_eur"], errors="coerce").abs()
+    bad = amounts > _ABSURD_EUR
+    return frame.loc[~bad.fillna(False)].copy(), int(bad.fillna(False).sum())
+
+
+def _drop_pdf_outliers(frame: pd.DataFrame) -> tuple[pd.DataFrame, int]:
+    """PDF-Betrag verwerfen, der denselben Titel in der Tabelle um ein Vielfaches übersteigt."""
+    if frame.empty:
+        return frame, 0
+    work = frame.copy()
+    work["_digits"] = work["titel"].map(lambda value: re.sub(r"\D", "", "" if value is None else str(value)))
+    work["_abs"] = pd.to_numeric(work["amount_eur"], errors="coerce").abs()
+    structured = work[work["extraction"].isin(_STRUCTURED) & work["_digits"].ne("")]
+    if structured.empty:
+        return frame, 0
+    ceiling = (
+        structured.groupby(["jurisdiction", "year", "stage", "_digits"], dropna=False)["_abs"].max().to_dict()
+    )
+    pdf = work["extraction"].isin({"pdf", "txt"})
+    drop = []
+    for is_pdf, jurisdiction, year, stage, digits, amount in zip(
+        pdf,
+        work["jurisdiction"],
+        work["year"],
+        work["stage"],
+        work["_digits"],
+        work["_abs"],
+        strict=False,
+    ):
+        if not is_pdf or not digits:
+            drop.append(False)
+            continue
+        limit = ceiling.get((jurisdiction, year, stage, digits))
+        drop.append(limit is not None and pd.notna(amount) and amount > max(1_000_000_000, 20 * float(limit)))
+    mask = pd.Series(drop, index=work.index)
+    return frame.loc[~mask].copy(), int(mask.sum())
+
+
+def _normalize_signed(frame: pd.DataFrame) -> pd.DataFrame:
+    """Ausgaben negativ und Einnahmen positiv: der Betrag wird die Größe, Minderungen bleiben negativ."""
+    if frame.empty:
+        return frame
+    work = frame.copy()
+    work["_eur"] = pd.to_numeric(work["amount_eur"], errors="coerce")
+    for _, index in work.groupby(["jurisdiction", "extraction"], dropna=False).groups.items():
+        part = work.loc[index]
+        expenses = part.loc[part["io"].eq("A"), "_eur"].dropna()
+        revenues = part.loc[part["io"].eq("E"), "_eur"].dropna()
+        expenses = expenses[expenses != 0]
+        revenues = revenues[revenues != 0]
+        if expenses.empty or revenues.empty or float(expenses.median()) >= 0 or float(revenues.median()) <= 0:
+            continue
+        euros = part["_eur"]
+        direction = part["io"]
+        agree = ((direction.eq("A") & euros.lt(0)) | (direction.eq("E") & euros.gt(0))).fillna(False).to_numpy()
+        contradict = ((direction.eq("A") & euros.gt(0)) | (direction.eq("E") & euros.lt(0))).fillna(False).to_numpy()
+        agree_idx = part.index[agree]
+        contradict_idx = part.index[contradict]
+        work.loc[agree_idx, "amount_eur"] = euros.loc[agree_idx].abs()
+        work.loc[contradict_idx, "amount_eur"] = -euros.loc[contradict_idx].abs()
+    return work.drop(columns=["_eur"])
+
+
+def _rows_for_sums(budget: pd.DataFrame) -> pd.DataFrame:
+    """Summenzeilen nicht zu ihren Teilzeilen addieren.
+
+    Gibt eine Übersicht „Einnahmen insgesamt“ oder „Ausgaben insgesamt“ vor, zählt nur sie.
+    Sonst fallen Zeilen mit „insgesamt“ oder „nachrichtlich“ aus der Summe.
+    """
+    if budget.empty:
+        return budget
+    work = budget.dropna(subset=["amount_eur"]).copy()
+    if work.empty:
+        return work
+    name = work["titel_name"].fillna("").astype(str).str.strip()
+    work["_top"] = name.str.match(r"(?i)^(Einnahmen|Ausgaben) insgesamt\b")
+    work["_rollup"] = name.str.contains(r"(?i)insgesamt|nachrichtlich")
+    has_top = work.groupby(["jurisdiction", "year", "stage"], dropna=False)["_top"].transform("any")
+    keep = (has_top & work["_top"]) | (~has_top & ~work["_rollup"])
+    return work.loc[keep].drop(columns=["_top", "_rollup"])
+
+
 def _authorities() -> pd.DataFrame:
     frames = []
     for name in ("authorities.abbr.parquet", "authorities.address.parquet"):
@@ -151,10 +271,13 @@ def _read_budget() -> pd.DataFrame:
 def build() -> dict[str, int]:
     ensure_dirs()
     budget = _read_budget()
-    if not budget.empty:
-        missing_io = budget["io"].fillna("").astype(str).str.strip().eq("")
-        budget.loc[missing_io, "io"] = budget.loc[missing_io, "titel"].map(io_from_titel)
+    budget = _normalize_codes(budget)
+    budget = _apply_direction(budget)
+    budget, absurd = _drop_absurd(budget)
+    budget, outliers = _drop_pdf_outliers(budget)
+    budget = _normalize_signed(budget)
     budget, conflicts = _dedupe(budget)
+    dropped = absurd + outliers
     stellen = _read_many("*.stellen.parquet", STELLEN_COLUMNS)
     documents = _read_many("*.documents.parquet", DOCUMENT_COLUMNS)
     gaps = _read_many("*.gaps.parquet", GAP_COLUMNS)
@@ -172,20 +295,21 @@ def build() -> dict[str, int]:
     sums = _sums(budget)
     sums.to_parquet(NORMALIZED / "sum_checks.parquet", index=False)
     _duckdb(budget, stellen, documents, gaps, authorities, matches, sums)
-    _coverage(budget, stellen, documents, gaps, authorities, matches, conflicts, sums)
+    _coverage(budget, stellen, documents, gaps, authorities, matches, conflicts, sums, dropped)
     return {
         "budget_lines": len(budget),
         "stellen": len(stellen),
         "documents": len(documents),
         "authorities": len(authorities),
         "conflicts": len(conflicts),
+        "dropped": dropped,
     }
 
 
 def _sums(budget: pd.DataFrame) -> pd.DataFrame:
     if budget.empty:
         return pd.DataFrame(columns=["jurisdiction", "year", "stage", "io", "extraction", "zeilen", "summe_eur"])
-    work = budget.dropna(subset=["amount_eur"]).copy()
+    work = _rows_for_sums(budget)
     if work.empty:
         return pd.DataFrame(columns=["jurisdiction", "year", "stage", "io", "extraction", "zeilen", "summe_eur"])
     grouped = (
@@ -230,6 +354,22 @@ def _euro(value: int) -> str:
     return f"{value:,.0f}".replace(",", ".") + " Euro"
 
 
+def _stored_lines(budget: pd.DataFrame, jurisdiction: object, year: object, stage: object) -> int:
+    if budget.empty:
+        return 0
+    try:
+        wanted = int(year)
+    except (TypeError, ValueError):
+        return 0
+    years = pd.to_numeric(budget["year"], errors="coerce")
+    mask = (
+        budget["jurisdiction"].astype(str).eq(str(jurisdiction))
+        & budget["stage"].fillna("").astype(str).eq("" if stage is None or (isinstance(stage, float) and pd.isna(stage)) else str(stage))
+        & years.eq(wanted)
+    )
+    return int(mask.sum())
+
+
 def _coverage(
     budget: pd.DataFrame,
     stellen: pd.DataFrame,
@@ -239,13 +379,14 @@ def _coverage(
     matches: pd.DataFrame,
     conflicts: pd.DataFrame,
     sums: pd.DataFrame,
+    dropped: int = 0,
 ) -> None:
     lines = [
         "# Abdeckung der Haushaltsdaten",
         "",
-        "Jede Summe ist die Addition der gespeicherten Titelzeilen. Sie ist nicht das politisch genannte Haushaltsvolumen, weil Verrechnungen, Tilgungen, Summenzeilen und leere Ansätze darin anders liegen als in der Übersicht eines Haushaltsgesetzes. Unterzeilen derselben Titelnummer, etwa Titelgruppen oder Berliner Bezirke, bleiben einzeln erhalten. Liegt dieselbe Titelzeile in einer späteren Nachtragsdatei noch einmal vor, gilt die höhere Nachtragsnummer und sonst die im Dateinamen spätere Fassung. Die Haushaltsrechnung behält den Vorzug vor der Ist-Spalte eines Haushaltsplans. Abweichende Beträge der anderen Datei stehen unter den Betragsabweichungen.",
+        "Jede Summe ist die Addition der gespeicherten Titelzeilen ohne Summenzeilen. Sie ist nicht das politisch genannte Haushaltsvolumen, weil Verrechnungen, Tilgungen und leere Ansätze darin anders liegen als in der Übersicht eines Haushaltsgesetzes. Gibt eine Übersicht die Zeilen „Einnahmen insgesamt“ und „Ausgaben insgesamt“ vor, zählt nur sie. Sonst bleiben Zeilen mit „insgesamt“ oder „nachrichtlich“ aus der Summe. Unterzeilen derselben Titelnummer, etwa Titelgruppen oder Berliner Bezirke, bleiben einzeln erhalten. Liegt dieselbe Titelzeile in einer späteren Nachtragsdatei noch einmal vor, gilt die höhere Nachtragsnummer und sonst die im Dateinamen spätere Fassung. Die Haushaltsrechnung behält den Vorzug vor der Ist-Spalte eines Haushaltsplans. Abweichende Beträge der anderen Datei stehen unter den Betragsabweichungen.",
         "",
-        f"Haushaltszeilen: {len(budget)}. Stellenzeilen: {len(stellen)}. Dokumente: {len(documents)}. Behörden: {len(authorities)}. Zuordnungsvorschläge: {len(matches)}. Betragsabweichungen zwischen Quellen: {len(conflicts)}.",
+        f"Haushaltszeilen: {len(budget)}. Stellenzeilen: {len(stellen)}. Dokumente: {len(documents)}. Behörden: {len(authorities)}. Zuordnungsvorschläge: {len(matches)}. Betragsabweichungen zwischen Quellen: {len(conflicts)}. Verworfene Ausreißer: {dropped}.",
         "",
         "## Zeilen je Gebiet",
         "",
@@ -279,7 +420,9 @@ def _coverage(
         lines.append("Keine erfasste Lücke. Was nie als amtliche Datei gefunden wurde, steht zusätzlich in den Notizen der Sammlung.")
     else:
         for _, row in gaps.iterrows():
-            lines.append(f"- {row['jurisdiction']} {row['year']} {row['stage']}: {row['reason']} ({row['url']})")
+            stored = _stored_lines(budget, row["jurisdiction"], row["year"], row["stage"])
+            suffix = f" In der Tabelle stehen dazu {stored} Zeilen." if stored else ""
+            lines.append(f"- {row['jurisdiction']} {row['year']} {row['stage']}: {row['reason']}{suffix} ({row['url']})")
     lines.extend(
         [
             "",

@@ -48,6 +48,14 @@ def test_parse_amount_german() -> None:
     assert to_eur(Decimal("260"), "tausend") == 260_000
 
 
+def test_column_unit_beats_prose_billions() -> None:
+    from haushalte.money import scale_from_text
+
+    text = "Soll 2024 1 000 €\nDas Stammkapital beträgt 248,8 Mrd. €."
+    assert scale_from_text(text) == "tausend"
+    assert scale_from_text("Angaben in Mrd. €") == "milliarden"
+
+
 def test_detect_scale_thousands() -> None:
     assert detect_scale([Decimal(v) for v in (10, 200, 1100, 5000, 90, 0)]) == "tausend"
 
@@ -173,6 +181,9 @@ def test_title_group_sets_direction() -> None:
     assert io_from_titel("119") == "E"
     assert io_from_titel("421 01") == "A"
     assert io_from_titel("000") == ""
+    assert io_from_titel("52") == "E"
+    assert io_from_titel("01101") == "E"
+    assert io_from_titel("93") == "E"
 
 
 def test_year_column_splits_long_format(tmp_path: Path) -> None:
@@ -231,6 +242,8 @@ def test_bund_api_title_is_euro(tmp_path: Path) -> None:
     assert lines[0]["amount_scale"] == "euro"
     assert lines[0]["io"] == "A"
     assert lines[0]["funktion"] == "011"
+    assert lines[0]["einzelplan_name"] == ""
+    assert lines[0]["kapitel_name"] == "Bundespräsident"
 
 
 def test_dedupe_keeps_sublines_and_later_nachtrag() -> None:
@@ -349,3 +362,159 @@ def test_dedupe_keeps_csv_and_records_conflict() -> None:
     assert kept.iloc[0]["extraction"] == "csv"
     assert len(conflicts) == 1
     assert isinstance(conflicts, pd.DataFrame)
+
+
+def test_amount_column_keeps_ist_apart_from_soll(tmp_path: Path) -> None:
+    from haushalte.parse_table import parse_table
+
+    path = tmp_path / "sh.csv"
+    path.write_text(
+        "EP;Kapitel;Titel;Zweckbestimmung;Ist 2021 T€;Soll 2022 T€;Ansatz 2023 T€\n"
+        "01;0101;42101;Bezuege;10;20;30\n",
+        encoding="utf-8",
+    )
+    lines, note = parse_table(
+        path,
+        jurisdiction="sh",
+        year=2023,
+        stage="soll",
+        source_url="https://example.test/sh.csv",
+        source_sha256="abc",
+        license_name="Amtliches Werk (§ 5 UrhG)",
+        mapping={
+            "columns": {"einzelplan": 0, "kapitel": 1, "titel": 2, "titel_name": 3},
+            "amounts": {2021: 4, 2022: 5, 2023: 6},
+        },
+        scale="tausend",
+    )
+    assert "3 Zeilen" in note
+    by_year = {row["year"]: row for row in lines}
+    assert by_year[2021]["stage"] == "ist"
+    assert by_year[2021]["amount_eur"] == 10_000
+    assert "nicht die Haushaltsrechnung" in by_year[2021]["notes"]
+    assert by_year[2022]["stage"] == "soll"
+    assert by_year[2023]["stage"] == "soll"
+    assert by_year[2023]["amount_eur"] == 30_000
+
+
+def test_build_drops_glued_pdf_and_unsigned_hessen() -> None:
+    from haushalte.build import _apply_direction, _drop_absurd, _normalize_signed, _rows_for_sums, _sums
+
+    glued = pd.DataFrame(
+        [
+            {
+                "jurisdiction": "bund",
+                "year": 2024,
+                "stage": "soll",
+                "einzelplan": "60",
+                "kapitel": "0901",
+                "titel": "57501",
+                "titel_name": "Zinsen",
+                "io": "A",
+                "extraction": "pdf",
+                "amount_eur": 2_322_097_702_940_000,
+            },
+            {
+                "jurisdiction": "he",
+                "year": 2026,
+                "stage": "soll",
+                "einzelplan": "1",
+                "kapitel": "100",
+                "titel": "52",
+                "titel_name": "Erbschaftsteuer",
+                "io": "A",
+                "extraction": "csv",
+                "amount_eur": 1_000,
+            },
+            {
+                "jurisdiction": "he",
+                "year": 2026,
+                "stage": "soll",
+                "einzelplan": "1",
+                "kapitel": "100",
+                "titel": "422",
+                "titel_name": "Bezuege",
+                "io": "A",
+                "extraction": "csv",
+                "amount_eur": -5_000,
+            },
+            {
+                "jurisdiction": "he",
+                "year": 2026,
+                "stage": "soll",
+                "einzelplan": "1",
+                "kapitel": "100",
+                "titel": "11",
+                "titel_name": "Lohnsteuer",
+                "io": "E",
+                "extraction": "csv",
+                "amount_eur": 8_000,
+            },
+            {
+                "jurisdiction": "he",
+                "year": 2026,
+                "stage": "soll",
+                "einzelplan": "1",
+                "kapitel": "100",
+                "titel": "972",
+                "titel_name": "Globale Minderausgaben",
+                "io": "A",
+                "extraction": "csv",
+                "amount_eur": 700,
+            },
+            {
+                "jurisdiction": "he",
+                "year": 2026,
+                "stage": "soll",
+                "einzelplan": "1",
+                "kapitel": "100",
+                "titel": "511",
+                "titel_name": "Geschaeftsbedarf",
+                "io": "A",
+                "extraction": "pdf",
+                "amount_eur": 9_000,
+            },
+            {
+                "jurisdiction": "he",
+                "year": 2026,
+                "stage": "soll",
+                "einzelplan": "1",
+                "kapitel": "100",
+                "titel": "111",
+                "titel_name": "Steuern",
+                "io": "E",
+                "extraction": "pdf",
+                "amount_eur": 9_000,
+            },
+        ]
+    )
+    kept, dropped = _drop_absurd(glued)
+    assert dropped == 1
+    assert set(kept["jurisdiction"]) == {"he"}
+    directed = _apply_direction(kept)
+    tax = directed[directed["titel"] == "52"].iloc[0]
+    assert tax["io"] == "E"
+    signed = _normalize_signed(directed)
+    by_titel = {row.titel: int(row.amount_eur) for row in signed.itertuples()}
+    assert by_titel["422"] == 5_000
+    assert by_titel["11"] == 8_000
+    assert by_titel["52"] == 1_000
+    assert by_titel["972"] == -700
+    assert by_titel["511"] == 9_000
+
+    overview = pd.DataFrame(
+        [
+            {"jurisdiction": "drv", "year": 2024, "stage": "ist", "io": "A", "extraction": "xlsx", "titel_name": "Ausgaben insgesamt", "amount_eur": 100},
+            {"jurisdiction": "drv", "year": 2024, "stage": "ist", "io": "A", "extraction": "xlsx", "titel_name": "Renten", "amount_eur": 80},
+            {"jurisdiction": "drv", "year": 2024, "stage": "ist", "io": "A", "extraction": "xlsx", "titel_name": "nachrichtlich: Vermögen", "amount_eur": 40},
+            {"jurisdiction": "unfall", "year": 2024, "stage": "ist", "io": "", "extraction": "csv", "titel_name": "000 bis 090 insgesamt", "amount_eur": 50},
+            {"jurisdiction": "unfall", "year": 2024, "stage": "ist", "io": "", "extraction": "csv", "titel_name": "Renten an Versicherte", "amount_eur": 20},
+        ]
+    )
+    summed = _sums(overview)
+    drv = summed[summed["jurisdiction"] == "drv"].iloc[0]
+    assert int(drv["summe_eur"]) == 100
+    assert int(drv["zeilen"]) == 1
+    unfall = summed[summed["jurisdiction"] == "unfall"].iloc[0]
+    assert int(unfall["summe_eur"]) == 20
+    assert len(_rows_for_sums(overview)) == 2

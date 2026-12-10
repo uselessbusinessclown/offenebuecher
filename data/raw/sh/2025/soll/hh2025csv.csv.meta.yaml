@@ -13,5 +13,10 @@ columns:
   funktion: 3
   titel_name: 4
 amounts:
+  2023: 5
   2025: 7
-retrieved_at: '2026-12-08T22:24:00.323367+00:00'
+year_column: null
+amount_column: null
+sheet: null
+matrix: {}
+retrieved_at: '2026-12-10T23:47:45.564021+00:00'

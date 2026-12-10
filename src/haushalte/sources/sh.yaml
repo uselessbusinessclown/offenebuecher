@@ -40,6 +40,8 @@ documents:
       titel: 3
       titel_name: 4
     amounts:
+      2021: 5
+      2022: 6
       2023: 7
   - url: https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HHE2024/hh2024csv.csv?__blob=publicationFile&v=5
     year: 2024
@@ -53,6 +55,7 @@ documents:
       funktion: 3
       titel_name: 4
     amounts:
+      2022: 5
       2024: 7
   - url: https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HHE2025/hh2025csv.csv?__blob=publicationFile&v=5
     year: 2025
@@ -66,6 +69,7 @@ documents:
       funktion: 3
       titel_name: 4
     amounts:
+      2023: 5
       2025: 7
   - url: https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HHE2026/hh2026csv.csv?__blob=publicationFile&v=5
     year: 2026
@@ -79,6 +83,7 @@ documents:
       funktion: 3
       titel_name: 4
     amounts:
+      2024: 5
       2026: 7
   - url: https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HHE2027/hh2027csv.csv?__blob=publicationFile&v=1
     year: 2027
@@ -92,11 +97,12 @@ documents:
       funktion: 3
       titel_name: 4
     amounts:
+      2025: 6
       2027: 8
 gaps:
   - year: 2022
     stage: soll
-    reason: Die Titelliste 2022 liegt nur als ZIP (hh22_zip.zip) auf der Haushaltsseite. www.schleswig-holstein.de schließt den TLS-Handshake aus dieser Umgebung nicht ab, und die Wayback Machine hat keine Kopie der ZIP. Der Parser liest ZIP-Archive nicht.
+    reason: Eine eigene Titelliste 2022 liegt nur als ZIP und ist hier nicht geladen. Das Soll 2022 ist die Spalte Soll 2022 aus Haushaltcsv.csv des Haushalts 2023.
     url: https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HH2022/hh22_zip.zip?__blob=publicationFile&v=1
   - year: 2022
     stage: nachtrag
@@ -124,21 +130,21 @@ gaps:
     url: https://opendata.schleswig-holstein.de/dataset/?q=Haushaltsrechnung&organization=finanzministerium
   - year: 2021
     stage: ist
-    reason: Keine Titeltabelle der Haushaltsrechnung. Letzter Datensatz im Portal ist 2017.
+    reason: Keine Haushaltsrechnung als Titeltabelle. Gespeichert ist die Ist-Spalte eines späteren Haushaltsplans, nicht die Rechnung.
     url: https://opendata.schleswig-holstein.de/dataset/?q=Haushaltsrechnung&organization=finanzministerium
   - year: 2022
     stage: ist
-    reason: Keine Titeltabelle der Haushaltsrechnung. Letzter Datensatz im Portal ist 2017.
+    reason: Keine Haushaltsrechnung als Titeltabelle. Gespeichert ist die Ist-Spalte eines späteren Haushaltsplans, nicht die Rechnung.
     url: https://opendata.schleswig-holstein.de/dataset/?q=Haushaltsrechnung&organization=finanzministerium
   - year: 2023
     stage: ist
-    reason: Keine Titeltabelle der Haushaltsrechnung. Letzter Datensatz im Portal ist 2017.
+    reason: Keine Haushaltsrechnung als Titeltabelle. Gespeichert ist die Ist-Spalte eines späteren Haushaltsplans, nicht die Rechnung.
     url: https://opendata.schleswig-holstein.de/dataset/?q=Haushaltsrechnung&organization=finanzministerium
   - year: 2024
     stage: ist
-    reason: Keine Titeltabelle der Haushaltsrechnung. Letzter Datensatz im Portal ist 2017.
+    reason: Keine Haushaltsrechnung als Titeltabelle. Gespeichert ist die Ist-Spalte eines späteren Haushaltsplans, nicht die Rechnung.
     url: https://opendata.schleswig-holstein.de/dataset/?q=Haushaltsrechnung&organization=finanzministerium
   - year: 2025
     stage: ist
-    reason: Keine Titeltabelle der Haushaltsrechnung. Letzter Datensatz im Portal ist 2017.
+    reason: Keine Haushaltsrechnung als Titeltabelle. Gespeichert ist die Ist-Spalte eines späteren Haushaltsplans, nicht die Rechnung.
     url: https://opendata.schleswig-holstein.de/dataset/?q=Haushaltsrechnung&organization=finanzministerium

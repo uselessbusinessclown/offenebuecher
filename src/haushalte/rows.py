@@ -32,11 +32,15 @@ def clean(value: object) -> str:
 def io_from_titel(titel: object) -> str:
     """Einnahme oder Ausgabe nach dem Gruppierungsplan, wenn die Datei keine Richtung nennt.
 
-    Hauptgruppen 1 bis 3 sind Einnahmen, 4 bis 9 Ausgaben. Eine 0 am Anfang bleibt offen.
+    Hauptgruppe 0 und die Hauptgruppen 1 bis 3 sind Einnahmen, 4 bis 9 Ausgaben.
+    Eine ein- oder zweistellige Gruppe ist eine Hauptgruppe 0, der die führende Null fehlt.
+    Eine Gruppe aus lauter Nullen bleibt offen.
     """
     digits = re.sub(r"\D", "", clean(titel))
-    if not digits:
+    if not digits or set(digits) == {"0"}:
         return ""
+    if len(digits) <= 2 or digits[0] == "0":
+        return "E"
     if digits[0] in "123":
         return "E"
     if digits[0] in "456789":
