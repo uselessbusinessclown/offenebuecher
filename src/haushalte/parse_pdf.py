@@ -8,8 +8,10 @@ from pathlib import Path
 
 import pdfplumber
 
-from haushalte.money import parse_amount, scale_from_text, split_text_and_amounts
+from haushalte.money import parse_amount, scale_from_text, split_text_and_amounts, to_eur
 from haushalte.rows import clean, line_from_amount
+
+_ABSURD_EUR = 1_000_000_000_000
 
 _TITEL_LINE = re.compile(r"^(\d{3})\s+(\d{2})\s*$")
 _TITEL_INLINE = re.compile(r"\b(\d{5})\b")
@@ -76,6 +78,12 @@ def parse_plan_text(
         else:
             return
         for row_year, row_stage, amount, confidence in choices:
+            used_scale = scale if scale != "unbekannt" else "tausend" if header_seen else scale
+            if used_scale == "unbekannt":
+                continue
+            euro = to_eur(amount, used_scale)
+            if euro is None or abs(euro) > _ABSURD_EUR:
+                continue
             note = ""
             if confidence == "low":
                 note = "Erster Betrag der Zeile, Spaltenzuordnung unsicher."
@@ -84,7 +92,7 @@ def parse_plan_text(
             lines_out.append(
                 line_from_amount(
                     amount=amount,
-                    scale=scale if scale != "unbekannt" else "tausend" if header_seen else scale,
+                    scale=used_scale,
                     jurisdiction=jurisdiction,
                     year=row_year,
                     stage=row_stage,

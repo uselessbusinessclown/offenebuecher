@@ -73,6 +73,18 @@ def _guess_amount(columns: list[str]) -> str | None:
     return None
 
 
+def _amount_stage(column: str, default: str) -> str:
+    """Ist-, Soll- oder Ansatzspalte, sonst das Stadium der Datei."""
+    folded = _norm(column)
+    if "ist" in folded:
+        return "ist"
+    if default == "entwurf" and "ansatz" in folded:
+        return "entwurf"
+    if "soll" in folded or "ansatz" in folded:
+        return "soll"
+    return default
+
+
 def _guess(columns: list[str], field: str) -> str | None:
     hints = _NAME_HINTS.get(field, ())
     ranked = [(column, _norm(column)) for column in columns]
@@ -147,7 +159,7 @@ def parse_table(
 
     header_blob = " ".join(columns)
     chosen_scale = scale or ("tausend" if re.search(r"t€|1[\s.]?000|tsd", header_blob, re.I) else None)
-    pending: list[tuple[int, str, pd.Series, Decimal]] = []
+    pending: list[tuple[int, str, str, pd.Series, Decimal]] = []
     values: list[Decimal] = []
     for _, series in frame.iterrows():
         if year_column and amount_column:
@@ -157,20 +169,20 @@ def parse_table(
             amount = parse_amount(series.get(amount_column))
             if amount is None:
                 continue
-            pending.append((int(raw_year), amount_column, series, amount))
+            pending.append((int(raw_year), stage, amount_column, series, amount))
             values.append(amount)
             continue
         for row_year, column in amount_map.items():
             amount = parse_amount(series.get(column))
             if amount is None:
                 continue
-            pending.append((row_year, column, series, amount))
+            pending.append((row_year, _amount_stage(column, stage), column, series, amount))
             values.append(amount)
     if chosen_scale is None:
         chosen_scale = detect_scale(values)
     extraction = path.suffix.lower().lstrip(".") or "csv"
     lines = []
-    for row_year, _column, series, amount in pending:
+    for row_year, row_stage, _column, series, amount in pending:
         def take(field: str) -> str:
             column = fields.get(field)
             return clean(series.get(column)) if column else ""
@@ -193,7 +205,7 @@ def parse_table(
                 scale=chosen_scale,
                 jurisdiction=jurisdiction,
                 year=row_year,
-                stage=stage,
+                stage=row_stage,
                 entity=entity,
                 parent_entity=parent,
                 entity_level_name=level,
@@ -213,6 +225,11 @@ def parse_table(
                 source_sha256=source_sha256,
                 source_file=str(path),
                 license_name=license_name,
+                notes=(
+                    "Ist-Spalte im Haushaltsplan, nicht die Haushaltsrechnung."
+                    if row_stage == "ist" and stage != "ist"
+                    else ""
+                ),
             )
         )
     return lines, f"{len(lines)} Zeilen, Einheit {chosen_scale}"
