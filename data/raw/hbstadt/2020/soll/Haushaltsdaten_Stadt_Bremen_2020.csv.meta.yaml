@@ -1,0 +1,23 @@
+url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2020.csv
+jurisdiction: hbstadt
+year: 2020
+stage: soll
+parser: tabular
+license: Creative Commons Namensnennung (CC BY 3.0), Transparenzportal Bremen. Das
+  Portal antwortet aus diesem Netz mit HTTP 403. Die gespeicherte CSV ist die amtliche
+  Datei, geholt über das Internet Archive im Juli und August 2026.
+sha256: e2e16baaae08db1d3e5db331d88abb4714a08b321afd7aafb0f861d885aac4a6
+scale: euro
+columns:
+  haushaltsstelle: 2
+  io: 1
+  titel_name: 3
+  funktion: 4
+amounts:
+  '2020': 7
+year_column: null
+amount_column: null
+sheet: null
+header: null
+matrix: {}
+retrieved_at: '2026-12-11T00:32:12.921059+00:00'

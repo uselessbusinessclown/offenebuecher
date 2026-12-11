@@ -31,22 +31,47 @@ def _norm(name: object) -> str:
     return re.sub(r"\s+", " ", text)
 
 
-def read_table(path: Path, delimiter: str | None = None, sheet: str | int | None = None) -> pd.DataFrame:
+_HAUSHALTSSTELLE = re.compile(r"(\d{2})(\d{2})\.(\d{5})-\d")
+_FINANZPOSITION = re.compile(r"^(\d{4})\.(\d{5})$")
+
+
+def read_table(
+    path: Path,
+    delimiter: str | None = None,
+    sheet: str | int | None = None,
+    header: int | None = None,
+) -> pd.DataFrame:
+    header_row = 0 if header is None else int(header)
     suffix = path.suffix.lower()
     if suffix in {".xlsx", ".xls"}:
-        return pd.read_excel(path, dtype=str, sheet_name=0 if sheet is None else sheet)
+        return pd.read_excel(path, dtype=str, sheet_name=0 if sheet is None else sheet, header=header_row)
     if suffix == ".ods":
-        return pd.read_excel(path, dtype=str, engine="odf", sheet_name=0 if sheet is None else sheet)
+        return pd.read_excel(path, dtype=str, engine="odf", sheet_name=0 if sheet is None else sheet, header=header_row)
     if delimiter is None:
         sample = path.read_bytes()[:4000].decode("utf-8", errors="replace")
         delimiter = ";" if sample.count(";") >= sample.count(",") else ","
     last_error: Exception | None = None
     for encoding in ("utf-8-sig", "cp1252", "latin-1"):
         try:
-            return pd.read_csv(path, sep=delimiter, dtype=str, encoding=encoding, keep_default_na=False)
+            return pd.read_csv(
+                path,
+                sep=delimiter,
+                dtype=str,
+                encoding=encoding,
+                keep_default_na=False,
+                header=header_row,
+            )
         except Exception as exc:
             last_error = exc
     raise RuntimeError(f"{path} nicht lesbar: {last_error}")
+
+
+def _split_haushaltsstelle(value: object) -> tuple[str, str, str]:
+    """Bremer Haushaltsstelle ``0501.98120-6`` in Einzelplan, Kapitel und Titel."""
+    match = _HAUSHALTSSTELLE.search(clean(value))
+    if not match:
+        return "", "", ""
+    return match.group(1), match.group(1) + match.group(2), match.group(3)
 
 
 def _resolve(columns: list[str], spec: object) -> str | None:
@@ -110,7 +135,12 @@ def parse_table(
     scale: str | None = None,
     delimiter: str | None = None,
 ) -> tuple[list[dict], str]:
-    frame = read_table(path, delimiter, sheet=mapping.get("sheet") if mapping else None)
+    frame = read_table(
+        path,
+        delimiter,
+        sheet=mapping.get("sheet") if mapping else None,
+        header=mapping.get("header") if mapping else None,
+    )
     columns = [str(column) for column in frame.columns]
     mapping = mapping or {}
     spec = mapping.get("columns") or {}
@@ -154,7 +184,13 @@ def parse_table(
         amount_column = _guess_amount(columns)
     if not amount_map and not (year_column and amount_column):
         return [], f"keine Betragsspalte in {columns}"
-    if fields["titel"] is None and fields["kapitel"] is None and fields["titel_name"] is None:
+    stelle_column = _resolve(columns, spec.get("haushaltsstelle"))
+    if (
+        fields["titel"] is None
+        and stelle_column is None
+        and fields["kapitel"] is None
+        and fields["titel_name"] is None
+    ):
         return [], f"keine Titelspalte in {columns}"
 
     header_blob = " ".join(columns)
@@ -196,6 +232,21 @@ def parse_table(
         if bereich:
             entity = f"{bereich}: {kapitel_name}" if kapitel_name else bereich
         titel = take("titel")
+        einzelplan = take("einzelplan")
+        kapitel = take("kapitel")
+        finanz = _FINANZPOSITION.match(titel)
+        if finanz:
+            # Excel gibt 0101 oft als 101 aus. Die Finanzposition behält die Nullen.
+            if not kapitel or finanz.group(1).endswith(kapitel):
+                kapitel = finanz.group(1)
+            if not einzelplan or len(einzelplan) < 2:
+                einzelplan = kapitel[:2]
+            titel = finanz.group(2)
+        if stelle_column:
+            stelle_ep, stelle_kap, stelle_titel = _split_haushaltsstelle(series.get(stelle_column))
+            einzelplan = einzelplan or stelle_ep
+            kapitel = kapitel or stelle_kap
+            titel = titel or stelle_titel
         io = normalize_io(take("io")) or io_from_titel(titel)
         if not titel and not kapitel_name and not take("titel_name"):
             continue
@@ -209,9 +260,9 @@ def parse_table(
                 entity=entity,
                 parent_entity=parent,
                 entity_level_name=level,
-                einzelplan=take("einzelplan"),
+                einzelplan=einzelplan,
                 einzelplan_name=einzelplan_name,
-                kapitel=take("kapitel"),
+                kapitel=kapitel,
                 kapitel_name=kapitel_name,
                 titelgruppe=take("titelgruppe"),
                 titelgruppe_name=gruppe_name,

@@ -1,0 +1,17 @@
+url: https://finanzen.thueringen.de/fileadmin/TFM/haushalt/nachtragshaushalt_2020_01.pdf
+jurisdiction: th
+year: 2020
+stage: nachtrag
+parser: tabular
+license: Amtliches Werk des Landes
+sha256: 04d21fc1e9d951d870c2f138f169cfa58ccc2b3944fe66271f1a11fe2a9ad11e
+scale: euro
+columns: {}
+amounts:
+  2020: 4
+year_column: null
+amount_column: null
+sheet: null
+header: null
+matrix: {}
+retrieved_at: '2026-12-11T00:57:11.035032+00:00'

@@ -1,0 +1,22 @@
+url: https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2024_Land_Bremen.csv
+jurisdiction: hb
+year: 2024
+stage: ist
+parser: tabular
+license: Creative Commons Namensnennung (CC BY 3.0), Transparenzportal Bremen. Das
+  Portal antwortet aus diesem Netz mit HTTP 403. Die gespeicherte CSV ist die amtliche
+  Datei, geholt über das Internet Archive im Juli und August 2026.
+sha256: 388d55968247566098595c6023e50bf71a4a9072784eb389a5683ddc6ff2c158
+scale: euro
+columns:
+  haushaltsstelle: 1
+  titel_name: 2
+  funktion: 3
+amounts:
+  '2024': 8
+year_column: null
+amount_column: null
+sheet: null
+header: null
+matrix: {}
+retrieved_at: '2026-12-11T00:32:12.917764+00:00'

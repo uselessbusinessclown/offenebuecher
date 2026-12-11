@@ -160,6 +160,7 @@ def parse_stored(only: set[str] | None = None) -> dict[str, int]:
                         "year_column": meta.get("year_column"),
                         "amount_column": meta.get("amount_column"),
                         "sheet": meta.get("sheet"),
+                        "header": meta.get("header"),
                     },
                     scale=meta.get("scale"),
                 )

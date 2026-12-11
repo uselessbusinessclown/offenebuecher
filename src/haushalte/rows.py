@@ -52,9 +52,9 @@ def normalize_io(value: str) -> str:
     text = clean(value).lower()
     if not text:
         return ""
-    if text in {"e", "einnahme", "einnahmen"} or text.startswith("einnahm"):
+    if text in {"e", "einnahme", "einnahmen"} or text.startswith("einn"):
         return "E"
-    if text in {"a", "ausgabe", "ausgaben"} or text.startswith("ausgab"):
+    if text in {"a", "ausgabe", "ausgaben"} or text.startswith("ausg"):
         return "A"
     return ""
 

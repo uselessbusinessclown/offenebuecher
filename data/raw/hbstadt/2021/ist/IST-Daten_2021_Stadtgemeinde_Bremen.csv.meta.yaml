@@ -1,0 +1,22 @@
+url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2021_Stadtgemeinde_Bremen.csv
+jurisdiction: hbstadt
+year: 2021
+stage: ist
+parser: tabular
+license: Creative Commons Namensnennung (CC BY 3.0), Transparenzportal Bremen. Das
+  Portal antwortet aus diesem Netz mit HTTP 403. Die gespeicherte CSV ist die amtliche
+  Datei, geholt über das Internet Archive im Juli und August 2026.
+sha256: b97c0d44dcfe21b8f621aabf477c2afc5d8ee2d3aa785c38453cd0cee5831a3e
+scale: euro
+columns:
+  haushaltsstelle: 1
+  titel_name: 2
+  funktion: 3
+amounts:
+  '2021': 8
+year_column: null
+amount_column: null
+sheet: null
+header: null
+matrix: {}
+retrieved_at: '2026-12-11T00:32:12.933197+00:00'
