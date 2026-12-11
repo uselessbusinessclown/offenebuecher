@@ -1,0 +1,17 @@
+url: https://www.destatis.de/DE/Themen/Staat/Oeffentlicher-Dienst/Publikationen/Downloads-Oeffentlicher-Dienst/personal-oeffentlicher-dienst-2140600217005.xlsx?__blob=publicationFile&v=9
+jurisdiction: personal
+year: 2021
+stage: ist
+parser: personalstand
+license: Datenlizenz Deutschland – Namensnennung – Version 2.0. Verbindlich ist die
+  Veröffentlichung des Statistischen Bundesamtes.
+sha256: a04f1a4433188a041ed183035e43b76926c2144fcf54fb52d1c85cd0598f272a
+scale: null
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+header: null
+matrix: {}
+retrieved_at: '2026-12-11T08:38:59.131065+00:00'

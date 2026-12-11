@@ -1,0 +1,17 @@
+url: https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/DEHeft_derivate_00077474/2140600207005_Rev_05112021.xlsx
+jurisdiction: personal
+year: 2020
+stage: ist
+parser: personalstand
+license: Datenlizenz Deutschland – Namensnennung – Version 2.0. Verbindlich ist die
+  Veröffentlichung des Statistischen Bundesamtes.
+sha256: 6a5db5f07a685d71cd027cadccb1077949a18e6c0affa027f319ce204dbf3627
+scale: null
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+header: null
+matrix: {}
+retrieved_at: '2026-12-11T08:38:59.127480+00:00'

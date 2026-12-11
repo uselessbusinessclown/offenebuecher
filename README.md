@@ -14,6 +14,8 @@ Fehlt in der amtlichen Datei eine Spalte für die Richtung, wird sie aus dem Gru
 
 Stellen aus demselben Dokument gehören in `stellen`, nicht in die Eurobeträge. Behörden des Bundes stehen in `authorities`. Die Zuordnung eines Kapitels zu einer Behörde in `authority_matches` ist ein Vorschlag und überschreibt keine Haushaltszeile.
 
+Kapitel eines Sondervermögens tragen `entity_level = sondervermoegen`. Ihre Titel bleiben in der Summe des Haushalts und sind keine zusätzlichen Milliarden daneben. Kreditermächtigungen, aufgenommene Kredite und noch nicht verwendete Mittel stehen nicht als eigene Größe in den Dateien. Personalausgaben der Hauptgruppe 4 stehen in `personal_ausgaben` und `personal_ressort`: Gruppe 422 Beamte, 423 Soldaten, 427 und 428 Tarifbeschäftigte. `stellen` enthält zusätzlich die besetzten Stellen der Personalstandstatistik zum 30. Juni, auf 5 gerundet. Das sind keine genehmigten Planstellen. Eine Zahlung an einen Empfänger wird nur übernommen, wenn die amtliche Zeile selbst den Haushaltstitel nennt.
+
 ## Lauf
 
 ```bash
