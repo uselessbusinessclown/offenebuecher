@@ -1,44 +1,8 @@
 [
   {
-    "id": "sh",
-    "url": "https://opendata.schleswig-holstein.de/data/fm/Haushalt_2020.csv",
+    "id": "th",
+    "url": "https://finanzen.thueringen.de/fileadmin/TFM/haushalt/nachtragshaushalt_2020_01.pdf",
     "status": "vorhanden",
-    "path": "/workspace/data/raw/sh/2020/soll/Haushalt_2020.csv"
-  },
-  {
-    "id": "sh",
-    "url": "https://opendata.schleswig-holstein.de/data/fm/Titelliste_2021.csv",
-    "status": "vorhanden",
-    "path": "/workspace/data/raw/sh/2021/soll/Titelliste_2021.csv"
-  },
-  {
-    "id": "sh",
-    "url": "https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HH2023/Haushaltcsv.csv?__blob=publicationFile&v=1",
-    "status": "vorhanden",
-    "path": "/workspace/data/raw/sh/2023/soll/Haushaltcsv.csv"
-  },
-  {
-    "id": "sh",
-    "url": "https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HHE2024/hh2024csv.csv?__blob=publicationFile&v=5",
-    "status": "vorhanden",
-    "path": "/workspace/data/raw/sh/2024/soll/hh2024csv.csv"
-  },
-  {
-    "id": "sh",
-    "url": "https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HHE2025/hh2025csv.csv?__blob=publicationFile&v=5",
-    "status": "vorhanden",
-    "path": "/workspace/data/raw/sh/2025/soll/hh2025csv.csv"
-  },
-  {
-    "id": "sh",
-    "url": "https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HHE2026/hh2026csv.csv?__blob=publicationFile&v=5",
-    "status": "vorhanden",
-    "path": "/workspace/data/raw/sh/2026/soll/hh2026csv.csv"
-  },
-  {
-    "id": "sh",
-    "url": "https://www.schleswig-holstein.de/DE/fachinhalte/H/haushalt_landeshaushalt/Downloads/HHE2027/hh2027csv.csv?__blob=publicationFile&v=1",
-    "status": "vorhanden",
-    "path": "/workspace/data/raw/sh/2027/entwurf/hh2027csv.csv"
+    "path": "/workspace/data/raw/th/2020/nachtrag/gruppierung_nachtrag_2020.csv"
   }
 ]

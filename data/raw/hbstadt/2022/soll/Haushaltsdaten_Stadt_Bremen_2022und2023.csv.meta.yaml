@@ -1,0 +1,24 @@
+url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2022und2023.csv
+jurisdiction: hbstadt
+year: 2022
+stage: soll
+parser: tabular
+license: Creative Commons Namensnennung (CC BY 3.0), Transparenzportal Bremen. Das
+  Portal antwortet aus diesem Netz mit HTTP 403. Die gespeicherte CSV ist die amtliche
+  Datei, geholt über das Internet Archive im Juli und August 2026.
+sha256: 9ec930d7b2ee89d873d00884b4fb661e336c4d4175a080247dbb1fcb6c792580
+scale: euro
+columns:
+  haushaltsstelle: 2
+  io: 1
+  titel_name: 3
+  funktion: 4
+amounts:
+  '2022': 7
+  '2023': 8
+year_column: null
+amount_column: null
+sheet: null
+header: null
+matrix: {}
+retrieved_at: '2026-12-11T00:32:12.923895+00:00'

@@ -1,0 +1,26 @@
+url: https://fragdenstaat.de/files/foi/1087611/fisexport-haushaltsjahr2025.xlsx?download
+jurisdiction: bw
+year: 2025
+stage: soll
+parser: tabular
+license: Amtliches Werk des Landes Baden-Württemberg, Ministerium für Finanzen. Die
+  Tabellen 2024 bis 2026 sind der FIS-Export aus der Antwort des Ministeriums auf
+  eine Anfrage nach dem Informationsfreiheitsgesetz, veröffentlicht bei FragDenStaat.
+sha256: f6d997211ab08b5921906976b4c41364ef66598e5e7cd0de15c7ade4cfd37cde
+scale: euro
+columns:
+  einzelplan: 0
+  einzelplan_name: 1
+  kapitel: 2
+  io: 3
+  titel: 4
+  titel_name: 5
+  funktion: 6
+amounts:
+  '2025': 7
+year_column: null
+amount_column: null
+sheet: null
+header: 1
+matrix: {}
+retrieved_at: '2026-12-11T00:32:12.891750+00:00'

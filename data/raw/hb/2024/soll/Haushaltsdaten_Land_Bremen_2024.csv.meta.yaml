@@ -1,0 +1,23 @@
+url: https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Land_Bremen_2024.csv
+jurisdiction: hb
+year: 2024
+stage: soll
+parser: tabular
+license: Creative Commons Namensnennung (CC BY 3.0), Transparenzportal Bremen. Das
+  Portal antwortet aus diesem Netz mit HTTP 403. Die gespeicherte CSV ist die amtliche
+  Datei, geholt über das Internet Archive im Juli und August 2026.
+sha256: 9ad78ddffa1b3b0d502927f7b2ef052c480bc162bbd27b8e5df89235726dfaa0
+scale: euro
+columns:
+  haushaltsstelle: 2
+  io: 1
+  titel_name: 3
+  funktion: 4
+amounts:
+  '2024': 7
+year_column: null
+amount_column: null
+sheet: null
+header: null
+matrix: {}
+retrieved_at: '2026-12-11T00:32:12.905129+00:00'

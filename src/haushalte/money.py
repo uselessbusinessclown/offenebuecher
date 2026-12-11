@@ -143,12 +143,12 @@ def scale_from_text(text: str) -> str:
     einen Betrag in Milliarden Euro erwähnt.
     """
     folded = text.replace("\u00a0", " ").replace("\u202f", " ").lower()
-    if re.search(r"1[\s.]?000\s*(€|eur)|in\s*t€|in\s*tsd|tausend\s*euro", folded):
+    if re.search(r"1[\s.]?000\s*(€|eur)|in\s*t€|in\s*tsd|tausend\s*euro|tsd\.?\s*(€|eur)", folded):
         return "tausend"
     if re.search(r"mrd\.?\s*(€|eur)|milliarden\s*euro", folded):
         return "milliarden"
     if re.search(r"mio\.?\s*(€|eur)|millionen\s*euro", folded):
         return "million"
-    if re.search(r"angaben\s+in\s+euro|beträge\s+in\s+euro|in\s+euro\b", folded):
+    if re.search(r"angaben\s+in\s+euro?\b|beträge\s+in\s+euro?\b|in\s+euro?\b", folded):
         return "euro"
     return "unbekannt"

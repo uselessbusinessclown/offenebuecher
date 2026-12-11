@@ -50,6 +50,7 @@ def _write_meta(path: Path, source: dict[str, Any], item: dict[str, Any], digest
         "year_column": item.get("year_column") or source.get("year_column"),
         "amount_column": item.get("amount_column") or source.get("amount_column"),
         "sheet": item.get("sheet", source.get("sheet")),
+        "header": item.get("header", source.get("header")),
         "matrix": item.get("matrix") or source.get("matrix") or {},
         "retrieved_at": datetime.now(timezone.utc).isoformat(),
     }

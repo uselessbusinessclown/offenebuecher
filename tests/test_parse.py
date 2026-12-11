@@ -54,6 +54,8 @@ def test_column_unit_beats_prose_billions() -> None:
     text = "Soll 2024 1 000 €\nDas Stammkapital beträgt 248,8 Mrd. €."
     assert scale_from_text(text) == "tausend"
     assert scale_from_text("Angaben in Mrd. €") == "milliarden"
+    assert scale_from_text("Angaben in EUR") == "euro"
+    assert scale_from_text("Tit. Zweckbestimmung Tsd. EUR") == "tausend"
 
 
 def test_detect_scale_thousands() -> None:
@@ -518,3 +520,112 @@ def test_build_drops_glued_pdf_and_unsigned_hessen() -> None:
     unfall = summed[summed["jurisdiction"] == "unfall"].iloc[0]
     assert int(unfall["summe_eur"]) == 20
     assert len(_rows_for_sums(overview)) == 2
+
+
+def test_bremen_haushaltsstelle_and_aggregat(tmp_path: Path) -> None:
+    from haushalte.parse_table import parse_table
+
+    path = tmp_path / "hb.csv"
+    path.write_text(
+        "PGR;Aggregat;Haushaltsstelle;Zweckbestimmung;FKZ;BKZ;FBZ;Anschlag 2024\n"
+        "01.01.01;EINN.KONSU;0010.11904-9;Ablichtungen;011;010;;1.250,00\n"
+        "07.01.01;AUSG.KONSU;0501.53220-6;Sachausgaben;042;501;;2.000,00\n",
+        encoding="cp1252",
+    )
+    lines, note = parse_table(
+        path,
+        jurisdiction="hb",
+        year=2024,
+        stage="soll",
+        source_url="https://example.test/hb.csv",
+        source_sha256="abc",
+        license_name="CC BY",
+        mapping={
+            "columns": {"haushaltsstelle": 2, "titel_name": 3, "funktion": 4, "io": 1},
+            "amounts": {2024: 7},
+        },
+        scale="euro",
+    )
+    assert "2 Zeilen" in note
+    by_titel = {row["titel"]: row for row in lines}
+    assert by_titel["11904"]["io"] == "E"
+    assert by_titel["11904"]["einzelplan"] == "00"
+    assert by_titel["11904"]["kapitel"] == "0010"
+    assert by_titel["11904"]["amount_eur"] == 1250
+    assert by_titel["53220"]["io"] == "A"
+    assert by_titel["53220"]["einzelplan"] == "05"
+    assert by_titel["53220"]["kapitel"] == "0501"
+
+
+def test_second_header_row_and_finanzposition(tmp_path: Path) -> None:
+    from haushalte.parse_table import parse_table
+
+    path = tmp_path / "bw.csv"
+    path.write_text(
+        ";;;;;;;in EUR\n"
+        "Einzelplan;Name;Kapitel;Einnahmen/Ausgaben;Finanzposition;Zweck;Funktion;HH-Soll\n"
+        "01;Landtag;0101;Einnahmen;0101.11901;Einnahmen aus Veroeffentlichungen;011;1000\n"
+        "01;Landtag;0101;Ausgaben;0101.51101;Geschaeftsbedarf;011;2500\n",
+        encoding="utf-8",
+    )
+    lines, note = parse_table(
+        path,
+        jurisdiction="bw",
+        year=2026,
+        stage="soll",
+        source_url="https://example.test/bw.csv",
+        source_sha256="abc",
+        license_name="Amtliches Werk",
+        mapping={
+            "header": 1,
+            "columns": {
+                "einzelplan": 0,
+                "einzelplan_name": 1,
+                "kapitel": 2,
+                "io": 3,
+                "titel": 4,
+                "titel_name": 5,
+                "funktion": 6,
+            },
+            "amounts": {2026: 7},
+        },
+        scale="euro",
+    )
+    assert "2 Zeilen" in note
+    by_titel = {row["titel"]: row for row in lines}
+    assert by_titel["11901"]["io"] == "E"
+    assert by_titel["11901"]["kapitel"] == "0101"
+    assert by_titel["11901"]["amount_eur"] == 1000
+    assert by_titel["51101"]["io"] == "A"
+    assert by_titel["51101"]["einzelplan_name"] == "Landtag"
+
+
+def test_thueringen_titel_and_amount_on_one_line() -> None:
+    text = "\n".join(
+        [
+            "Einzelplan 11",
+            "Kapitel 1101",
+            "Angaben in EUR",
+            "511 01 011 Geschäftsbedarf sowie Geräte 57.043 85.000 90.000",
+            "518 01 011 Mieten und Pachten 19.500 1.881",
+            "883 01 011 Verpflichtungsermächtigung: EUR Betrag: 0 0 45.000.000",
+            "Summe HGr. 5: 9.008.763 8.821.600 9.929.800",
+        ]
+    )
+    lines, _stellen, status = parse_plan_text(
+        text,
+        jurisdiction="th",
+        year=2025,
+        stage="soll",
+        source_url="https://example.test/ep.pdf",
+        source_sha256="abc",
+        source_file="ep.pdf",
+        license_name="Amtliches Werk",
+    )
+    assert len(lines) == 1
+    assert "1 PDF-Zeilen" in status
+    assert lines[0]["titel"] == "51101"
+    assert lines[0]["funktion"] == "011"
+    assert lines[0]["kapitel"] == "1101"
+    assert lines[0]["amount_eur"] == 90_000
+    assert lines[0]["io"] == "A"

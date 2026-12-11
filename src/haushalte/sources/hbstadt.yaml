@@ -1,0 +1,166 @@
+id: hbstadt
+name: Stadtgemeinde Bremen
+license: Creative Commons Namensnennung (CC BY 3.0), Transparenzportal Bremen. Das
+  Portal antwortet aus diesem Netz mit HTTP 403. Die gespeicherte CSV ist die amtliche
+  Datei, geholt über das Internet Archive im Juli und August 2026.
+parser: tabular
+documents:
+- url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2020.csv
+  year: 2020
+  stage: soll
+  filename: Haushaltsdaten_Stadt_Bremen_2020.csv
+  scale: euro
+  columns:
+    haushaltsstelle: 2
+    io: 1
+    titel_name: 3
+    funktion: 4
+  amounts:
+    '2020': 7
+- url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2021.csv
+  year: 2021
+  stage: soll
+  filename: Haushaltsdaten_Stadt_Bremen_2021.csv
+  scale: euro
+  columns:
+    haushaltsstelle: 2
+    io: 1
+    titel_name: 3
+    funktion: 4
+  amounts:
+    '2021': 7
+- url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2022und2023.csv
+  year: 2022
+  stage: soll
+  filename: Haushaltsdaten_Stadt_Bremen_2022und2023.csv
+  scale: euro
+  columns:
+    haushaltsstelle: 2
+    io: 1
+    titel_name: 3
+    funktion: 4
+  amounts:
+    '2022': 7
+    '2023': 8
+- url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2024_und_2025.csv
+  year: 2024
+  stage: entwurf
+  filename: Haushaltsdaten_Stadt_Bremen_2024_und_2025.csv
+  scale: euro
+  columns:
+    haushaltsstelle: 3
+    io: 2
+    titel_name: 4
+    funktion: 6
+  amounts:
+    '2024': 11
+    '2025': 12
+- url: https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2024.csv
+  year: 2024
+  stage: soll
+  filename: Haushaltsdaten_Stadt_Bremen_2024.csv
+  scale: euro
+  columns:
+    haushaltsstelle: 2
+    io: 1
+    titel_name: 3
+    funktion: 4
+  amounts:
+    '2024': 7
+- url: https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2025.csv
+  year: 2025
+  stage: soll
+  filename: Haushaltsdaten_Stadt_Bremen_2025.csv
+  scale: euro
+  columns:
+    haushaltsstelle: 2
+    io: 1
+    titel_name: 3
+    funktion: 5
+  amounts:
+    '2025': 7
+- url: https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2026_und_2027.csv
+  year: 2026
+  stage: soll
+  filename: Haushaltsdaten_Stadt_Bremen_2026_und_2027.csv
+  scale: euro
+  columns:
+    haushaltsstelle: 2
+    io: 1
+    titel_name: 3
+    funktion: 5
+  amounts:
+    '2026': 7
+    '2027': 8
+- url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2020_Stadtgemeinde_Bremen.csv
+  year: 2020
+  stage: ist
+  filename: IST-Daten_2020_Stadtgemeinde_Bremen.csv
+  scale: euro
+  columns:
+    haushaltsstelle: 1
+    titel_name: 2
+    funktion: 3
+  amounts:
+    '2020': 8
+- url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2021_Stadtgemeinde_Bremen.csv
+  year: 2021
+  stage: ist
+  filename: IST-Daten_2021_Stadtgemeinde_Bremen.csv
+  scale: euro
+  columns:
+    haushaltsstelle: 1
+    titel_name: 2
+    funktion: 3
+  amounts:
+    '2021': 8
+- url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2022_Stadtgemeinde_Bremen.csv
+  year: 2022
+  stage: ist
+  filename: IST-Daten_2022_Stadtgemeinde_Bremen.csv
+  scale: euro
+  columns:
+    haushaltsstelle: 1
+    titel_name: 2
+    funktion: 3
+  amounts:
+    '2022': 8
+- url: https://www.transparenz.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2023_Stadtgemeinde_Bremen.csv
+  year: 2023
+  stage: ist
+  filename: IST-Daten_2023_Stadtgemeinde_Bremen.csv
+  scale: euro
+  columns:
+    haushaltsstelle: 1
+    titel_name: 2
+    funktion: 3
+  amounts:
+    '2023': 8
+- url: https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2024_Stadtgemeinde_Bremen.csv
+  year: 2024
+  stage: ist
+  filename: IST-Daten_2024_Stadtgemeinde_Bremen.csv
+  scale: euro
+  columns:
+    haushaltsstelle: 1
+    titel_name: 2
+    funktion: 3
+  amounts:
+    '2024': 8
+- url: https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/IST-Daten_2025_Stadtgemeinde_Bremen.csv
+  year: 2025
+  stage: ist
+  filename: IST-Daten_2025_Stadtgemeinde_Bremen.csv
+  scale: euro
+  columns:
+    haushaltsstelle: 1
+    titel_name: 2
+    funktion: 3
+  amounts:
+    '2025': 8
+gaps:
+- year: 2020
+  stage: soll
+  reason: Bremerhaven führt einen eigenen Haushalt und ist nicht Teil der Stadtgemeinde
+    Bremen.
+  url: https://www.transparenz.bremen.de/

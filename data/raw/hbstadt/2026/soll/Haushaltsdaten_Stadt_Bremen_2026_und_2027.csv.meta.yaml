@@ -1,0 +1,24 @@
+url: https://www.finanzen.bremen.de/sixcms/media.php/bremen02.a.13.de/download/Haushaltsdaten_Stadt_Bremen_2026_und_2027.csv
+jurisdiction: hbstadt
+year: 2026
+stage: soll
+parser: tabular
+license: Creative Commons Namensnennung (CC BY 3.0), Transparenzportal Bremen. Das
+  Portal antwortet aus diesem Netz mit HTTP 403. Die gespeicherte CSV ist die amtliche
+  Datei, geholt über das Internet Archive im Juli und August 2026.
+sha256: b5417a9dbdc298ce91928b81938b0f02b22c1f16e1de6f24221ea79ddeeac9d1
+scale: euro
+columns:
+  haushaltsstelle: 2
+  io: 1
+  titel_name: 3
+  funktion: 5
+amounts:
+  '2026': 7
+  '2027': 8
+year_column: null
+amount_column: null
+sheet: null
+header: null
+matrix: {}
+retrieved_at: '2026-12-11T00:32:12.930464+00:00'
