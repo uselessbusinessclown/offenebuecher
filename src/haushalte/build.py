@@ -10,6 +10,7 @@ import pandas as pd
 
 from haushalte.authorities import match_authorities
 from haushalte.paths import COVERAGE, DUCKDB, NORMALIZED, PARTIAL, ensure_dirs
+from haushalte.personal import personal_art
 from haushalte.rows import EXTRACTION_RANK, io_from_titel
 from haushalte.schema import (
     AUTHORITY_COLUMNS,
@@ -25,6 +26,45 @@ _RANK = {"high": 3, "medium": 2, "low": 1}
 _ABSURD_EUR = 1_000_000_000_000
 _STRUCTURED = {"csv", "xlsx", "xls", "ods", "api", "api-summe"}
 _KAPITEL_PAD = {"be", "sn", "sh"}
+# Kapitel des Bundeshaushalts, die den Wirtschaftsplan eines Sondervermögens oder Fonds tragen.
+# 1106 bleibt draußen: das ist die Beteiligung an EU-Fonds, kein Sondervermögen des Bundes.
+BUND_FUNDS = {
+    "0690": "Versorgungsrücklage des Bundes",
+    "0691": "Versorgungsfonds des Bundes",
+    "1491": "Sondervermögen Bundeswehr",
+    "1790": "Sondervermögen Kinderbetreuungsausbau",
+    "1791": "Sondervermögen Ganztägige Betreuung",
+    "6091": "Investitions- und Tilgungsfonds",
+    "6092": "Klima- und Transformationsfonds",
+    "6093": "Sondervermögen Infrastruktur und Klimaneutralität",
+    "6094": "Fonds nach § 5 Mauergrundstücksgesetz",
+    "6095": "Aufbauhilfefonds",
+    "6096": "Kommunalinvestitionsförderungsfonds",
+    "6097": "Sondervermögen Digitale Infrastruktur",
+    "6098": "Aufbauhilfe 2021",
+    "6099": "Wirtschaftsstabilisierungsfonds",
+}
+_FUND_COLUMNS = ["jurisdiction", "year", "stage", "kapitel", "name", "io", "zeilen", "summe_eur"]
+_PERSONAL_COLUMNS = ["jurisdiction", "year", "stage", "personal_art", "zeilen", "summe_eur"]
+_RESSORT_COLUMNS = [
+    "jurisdiction",
+    "year",
+    "stage",
+    "einzelplan",
+    "einzelplan_name",
+    "personal_art",
+    "zeilen",
+    "summe_eur",
+]
+_ART_LABEL = {
+    "beamte": "Beamte",
+    "soldaten": "Soldaten",
+    "tarif": "Tarifbeschäftigte",
+    "abgeordnete": "Abgeordnete",
+    "versorgung": "Versorgung",
+    "beihilfe": "Beihilfe",
+    "sonstige": "sonstige Personalausgaben",
+}
 
 
 def _read_many(pattern: str, columns: list[str]) -> pd.DataFrame:
@@ -226,6 +266,19 @@ def _normalize_signed(frame: pd.DataFrame) -> pd.DataFrame:
     return work.drop(columns=["_eur"])
 
 
+def _detail_rows(budget: pd.DataFrame) -> pd.DataFrame:
+    """Titelzeilen ohne gedruckte Summen. Anders als die Gebietssumme bleibt die Einzelzeile erhalten, auch wenn eine Übersicht „insgesamt“ existiert."""
+    if budget.empty:
+        return budget
+    work = budget.dropna(subset=["amount_eur"]).copy()
+    if work.empty:
+        return work
+    name = work["titel_name"].fillna("").astype(str)
+    rollup = name.str.contains(r"(?i)insgesamt|nachrichtlich")
+    aggregat = work["entity_level"].fillna("").eq("aggregat")
+    return work.loc[~rollup & ~aggregat]
+
+
 def _rows_for_sums(budget: pd.DataFrame) -> pd.DataFrame:
     """Summenzeilen nicht zu ihren Teilzeilen addieren.
 
@@ -268,6 +321,92 @@ def _read_budget() -> pd.DataFrame:
     return pd.concat(frames, ignore_index=True)
 
 
+def _mark_funds(frame: pd.DataFrame) -> pd.DataFrame:
+    """Bekannte Fondskapitel und Kapitel mit Sondervermögen im Namen kennzeichnen."""
+    if frame.empty:
+        return frame
+    work = frame.copy()
+    kapitel = work["kapitel"].fillna("").astype(str)
+    kap_name = work["kapitel_name"].fillna("").astype(str)
+    known = work["jurisdiction"].astype(str).eq("bund") & kapitel.isin(BUND_FUNDS)
+    named = kap_name.str.lower().str.contains("sonderverm", regex=False)
+    work.loc[known, "entity_level"] = "sondervermoegen"
+    work.loc[known, "entity"] = kapitel[known].map(BUND_FUNDS)
+    work.loc[named & ~known, "entity_level"] = "sondervermoegen"
+    work.loc[named & ~known, "entity"] = kap_name[named & ~known]
+    # Ein Fondsname im PDF bleibt oft auf den folgenden Zeilen stehen, auch wenn das
+    # Kapitel ein anderes ist. Ohne Kapitelnummer oder ohne „Sondervermögen“ im
+    # Kapitelnamen ist das kein eigener Wirtschaftsplan.
+    sticky = work["entity_level"].fillna("").eq("sondervermoegen") & ~known & ~named
+    chapter = kap_name.str.strip()
+    work.loc[sticky, "entity_level"] = "kapitel"
+    work.loc[sticky & chapter.ne(""), "entity"] = chapter[sticky & chapter.ne("")]
+    return work
+
+
+def _fund_summary(budget: pd.DataFrame) -> pd.DataFrame:
+    if budget.empty or "entity_level" not in budget.columns:
+        return pd.DataFrame(columns=_FUND_COLUMNS)
+    work = _detail_rows(budget)
+    work = work[work["entity_level"].fillna("").eq("sondervermoegen")].copy()
+    if work.empty:
+        return pd.DataFrame(columns=_FUND_COLUMNS)
+    work["name"] = work["entity"].fillna("").astype(str).str.strip()
+    missing = work["name"].eq("")
+    work.loc[missing, "name"] = work.loc[missing, "kapitel_name"].fillna("").astype(str).str.strip()
+    work["kapitel"] = work["kapitel"].fillna("").astype(str)
+    grouped = (
+        work.groupby(["jurisdiction", "year", "stage", "kapitel", "name", "io"], dropna=False)
+        .agg(zeilen=("amount_eur", "size"), summe_eur=("amount_eur", "sum"))
+        .reset_index()
+    )
+    grouped["summe_eur"] = grouped["summe_eur"].round().astype("int64")
+    return grouped[_FUND_COLUMNS]
+
+
+def _personal(budget: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    empty_art = pd.DataFrame(columns=_PERSONAL_COLUMNS)
+    empty_ressort = pd.DataFrame(columns=_RESSORT_COLUMNS)
+    if budget.empty:
+        return empty_art, empty_ressort
+    work = _detail_rows(budget)
+    if work.empty:
+        return empty_art, empty_ressort
+    work = work[work["io"].fillna("").eq("A")].copy()
+    work["personal_art"] = work["titel"].map(personal_art)
+    work = work[work["personal_art"].ne("")]
+    if work.empty:
+        return empty_art, empty_ressort
+    art = (
+        work.groupby(["jurisdiction", "year", "stage", "personal_art"], dropna=False)
+        .agg(zeilen=("amount_eur", "size"), summe_eur=("amount_eur", "sum"))
+        .reset_index()
+    )
+    art["summe_eur"] = art["summe_eur"].round().astype("int64")
+    work["einzelplan"] = work["einzelplan"].fillna("").astype(str)
+    work["_name"] = work["einzelplan_name"].fillna("").astype(str).str.strip()
+    ressort = (
+        work.groupby(["jurisdiction", "year", "stage", "einzelplan", "personal_art"], dropna=False)
+        .agg(zeilen=("amount_eur", "size"), summe_eur=("amount_eur", "sum"))
+        .reset_index()
+    )
+    names = (
+        work.loc[work["_name"].ne("")]
+        .sort_values("_name")
+        .groupby(["jurisdiction", "year", "stage", "einzelplan", "personal_art"], dropna=False)["_name"]
+        .agg(lambda series: max(series, key=len))
+        .reset_index(name="einzelplan_name")
+    )
+    ressort = ressort.merge(
+        names,
+        how="left",
+        on=["jurisdiction", "year", "stage", "einzelplan", "personal_art"],
+    )
+    ressort["einzelplan_name"] = ressort["einzelplan_name"].fillna("")
+    ressort["summe_eur"] = ressort["summe_eur"].round().astype("int64")
+    return art[_PERSONAL_COLUMNS], ressort[_RESSORT_COLUMNS]
+
+
 def build() -> dict[str, int]:
     ensure_dirs()
     budget = _read_budget()
@@ -277,12 +416,15 @@ def build() -> dict[str, int]:
     budget, outliers = _drop_pdf_outliers(budget)
     budget = _normalize_signed(budget)
     budget, conflicts = _dedupe(budget)
+    budget = _mark_funds(budget)
     dropped = absurd + outliers
     stellen = _read_many("*.stellen.parquet", STELLEN_COLUMNS)
     documents = _read_many("*.documents.parquet", DOCUMENT_COLUMNS)
     gaps = _read_many("*.gaps.parquet", GAP_COLUMNS)
     authorities = _authorities()
     matches = match_authorities(budget, authorities)
+    funds = _fund_summary(budget)
+    personal, ressort = _personal(budget)
 
     budget.to_parquet(NORMALIZED / "budget_lines.parquet", index=False)
     stellen.to_parquet(NORMALIZED / "stellen.parquet", index=False)
@@ -291,11 +433,26 @@ def build() -> dict[str, int]:
     authorities.to_parquet(NORMALIZED / "authorities.parquet", index=False)
     matches.to_parquet(NORMALIZED / "authority_matches.parquet", index=False)
     conflicts.to_parquet(NORMALIZED / "amount_conflicts.parquet", index=False)
+    funds.to_parquet(NORMALIZED / "sondervermoegen.parquet", index=False)
+    personal.to_parquet(NORMALIZED / "personal_ausgaben.parquet", index=False)
+    ressort.to_parquet(NORMALIZED / "personal_ressort.parquet", index=False)
 
     sums = _sums(budget)
     sums.to_parquet(NORMALIZED / "sum_checks.parquet", index=False)
-    _duckdb(budget, stellen, documents, gaps, authorities, matches, sums)
-    _coverage(budget, stellen, documents, gaps, authorities, matches, conflicts, sums, dropped)
+    _duckdb(budget, stellen, documents, gaps, authorities, matches, sums, funds, personal, ressort)
+    _coverage(
+        budget,
+        stellen,
+        documents,
+        gaps,
+        authorities,
+        matches,
+        conflicts,
+        sums,
+        funds,
+        personal,
+        dropped,
+    )
     return {
         "budget_lines": len(budget),
         "stellen": len(stellen),
@@ -303,6 +460,8 @@ def build() -> dict[str, int]:
         "authorities": len(authorities),
         "conflicts": len(conflicts),
         "dropped": dropped,
+        "sondervermoegen": len(funds),
+        "personal": len(personal),
     }
 
 
@@ -329,6 +488,9 @@ def _duckdb(
     authorities: pd.DataFrame,
     matches: pd.DataFrame,
     sums: pd.DataFrame,
+    funds: pd.DataFrame,
+    personal: pd.DataFrame,
+    ressort: pd.DataFrame,
 ) -> None:
     if DUCKDB.exists():
         DUCKDB.unlink()
@@ -342,6 +504,9 @@ def _duckdb(
             ("authorities", authorities),
             ("authority_matches", matches),
             ("sum_checks", sums),
+            ("sondervermoegen", funds),
+            ("personal_ausgaben", personal),
+            ("personal_ressort", ressort),
         ):
             connection.register("incoming", frame)
             connection.execute(f"CREATE TABLE {name} AS SELECT * FROM incoming")
@@ -352,6 +517,10 @@ def _duckdb(
 
 def _euro(value: int) -> str:
     return f"{value:,.0f}".replace(",", ".") + " Euro"
+
+
+def _count(value: float) -> str:
+    return f"{int(round(float(value))):,}".replace(",", ".")
 
 
 def _stored_lines(budget: pd.DataFrame, jurisdiction: object, year: object, stage: object) -> int:
@@ -379,12 +548,16 @@ def _coverage(
     matches: pd.DataFrame,
     conflicts: pd.DataFrame,
     sums: pd.DataFrame,
+    funds: pd.DataFrame,
+    personal: pd.DataFrame,
     dropped: int = 0,
 ) -> None:
     lines = [
         "# Abdeckung der Haushaltsdaten",
         "",
         "Jede Summe ist die Addition der gespeicherten Titelzeilen ohne Summenzeilen. Sie ist nicht das politisch genannte Haushaltsvolumen, weil Verrechnungen, Tilgungen und leere Ansätze darin anders liegen als in der Übersicht eines Haushaltsgesetzes. Gibt eine Übersicht die Zeilen „Einnahmen insgesamt“ und „Ausgaben insgesamt“ vor, zählt nur sie. Sonst bleiben Zeilen mit „insgesamt“ oder „nachrichtlich“ aus der Summe. Unterzeilen derselben Titelnummer, etwa Titelgruppen oder Berliner Bezirke, bleiben einzeln erhalten. Liegt dieselbe Titelzeile in einer späteren Nachtragsdatei noch einmal vor, gilt die höhere Nachtragsnummer und sonst die im Dateinamen spätere Fassung. Die Haushaltsrechnung behält den Vorzug vor der Ist-Spalte eines Haushaltsplans. Abweichende Beträge der anderen Datei stehen unter den Betragsabweichungen.",
+        "",
+        "Sondervermögen, die als Kapitel im Haushalt stehen, bleiben in der Summe des Gebiets. Sie sind keine zusätzlichen Milliarden neben dem Haushalt. Nebenhaushalte mit eigener Datei, also Bundesagentur für Arbeit, Krankenversicherung, Rentenversicherung, Pflege und Unfallversicherung, sind eigene Gebiete. Ein Zuschuss des Bundes an diese Träger steht im Bundeshaushalt und noch einmal in deren Rechnung. Beide Ebenen sind brutto. Eine konsolidierte Gesamtrechnung, die Zahlungen zwischen staatlichen Einheiten herausrechnet, liegt nicht vor.",
         "",
         f"Haushaltszeilen: {len(budget)}. Stellenzeilen: {len(stellen)}. Dokumente: {len(documents)}. Behörden: {len(authorities)}. Zuordnungsvorschläge: {len(matches)}. Betragsabweichungen zwischen Quellen: {len(conflicts)}. Verworfene Ausreißer: {dropped}.",
         "",
@@ -423,15 +596,88 @@ def _coverage(
             stored = _stored_lines(budget, row["jurisdiction"], row["year"], row["stage"])
             suffix = f" In der Tabelle stehen dazu {stored} Zeilen." if stored else ""
             lines.append(f"- {row['jurisdiction']} {row['year']} {row['stage']}: {row['reason']}{suffix} ({row['url']})")
+    lines.extend(["", "## Sondervermögen im Haushalt", ""])
+    lines.append(
+        "Gezählt sind die Titelzeilen mit der Ebene sondervermoegen. Die Summe steckt schon in der Gebietssumme. "
+        "Ausgewiesen ist der Haushaltsansatz oder der Ist-Betrag des Titels, nicht die Kreditermächtigung, "
+        "nicht der aufgenommene Kredit und nicht der noch nicht verwendete Rest. "
+        "Die Soll-Dateien 2020 und 2022 des Bundes enthalten die Fondskapitel in Einzelplan 60 nicht."
+    )
+    lines.append("")
+    if funds.empty:
+        lines.append("Keine gekennzeichneten Sondervermögen.")
+    else:
+        bund_funds = funds[funds["jurisdiction"].astype(str).eq("bund")]
+        for _, row in bund_funds.sort_values(["year", "kapitel", "stage", "io"]).iterrows():
+            lines.append(
+                f"- bund {row['year']} {row['stage']} {row['kapitel']} {row['name']} {row['io'] or 'ohne Richtung'}: "
+                f"{_euro(int(row['summe_eur']))} aus {int(row['zeilen'])} Zeilen"
+            )
+        other = funds[~funds["jurisdiction"].astype(str).eq("bund")]
+        if not other.empty:
+            folded = (
+                other.groupby(["jurisdiction", "year", "stage", "io"], dropna=False)
+                .agg(zeilen=("zeilen", "sum"), summe_eur=("summe_eur", "sum"))
+                .reset_index()
+            )
+            for _, row in folded.sort_values(["jurisdiction", "year", "stage", "io"]).iterrows():
+                lines.append(
+                    f"- {row['jurisdiction']} {row['year']} {row['stage']} {row['io'] or 'ohne Richtung'}: "
+                    f"{_euro(int(row['summe_eur']))} aus {int(row['zeilen'])} Zeilen in Sondervermögenskapiteln"
+                )
+    lines.extend(["", "## Personalausgaben der Hauptgruppe 4", ""])
+    lines.append(
+        "Abgeleitet aus der Titelnummer, nicht aus einem Stellenplan. "
+        "422 sind Bezüge der Beamten, 423 Sold, 427 und 428 Entgelte der Tarifbeschäftigten, "
+        "43 Versorgung, 44 Beihilfe. Die übrigen Gruppen der Hauptgruppe 4 stehen als sonstige Personalausgaben. "
+        "Die Aufteilung nach Ressort liegt in personal_ressort."
+    )
+    lines.append("")
+    if personal.empty:
+        lines.append("Keine Personalausgaben erkannt.")
+    else:
+        for (jurisdiction, year, stage), part in personal.groupby(["jurisdiction", "year", "stage"], dropna=False):
+            total = int(part["summe_eur"].sum())
+            bits = [
+                f"{_ART_LABEL.get(str(row['personal_art']), row['personal_art'])} {_euro(int(row['summe_eur']))}"
+                for _, row in part.sort_values("personal_art").iterrows()
+            ]
+            lines.append(f"- {jurisdiction} {year} {stage}: {_euro(total)} ({'; '.join(bits)})")
+    lines.extend(["", "## Besetzte Stellen", ""])
+    lines.append(
+        "Personen am 30. Juni aus der Personalstandstatistik, auf 5 gerundet. "
+        "Das sind besetzte Stellen, keine genehmigten Planstellen. "
+        "Ab 2022 nennt die Quelle die Anzahl in 1.000 Personen; gespeichert ist das Tausendfache. "
+        "Berufs- und Zeitsoldaten stehen bei den Beamten und Richtern. "
+        "2020 und 2021 sind nach Einzelplänen des Bundes gespeichert, danach nur die Summe des Beschäftigungsbereichs. "
+        "Die Zeilen der Art besetzt dürfen addiert werden. Genehmigt und besetzt liegen nicht nebeneinander vor."
+    )
+    lines.append("")
+    filled = stellen[stellen["stellenart"].fillna("").eq("besetzt")] if not stellen.empty and "stellenart" in stellen.columns else stellen.iloc[0:0]
+    if filled.empty:
+        lines.append("Keine besetzten Stellen.")
+    else:
+        grouped_staff = (
+            filled.groupby(["jurisdiction", "year", "besoldung"], dropna=False)["anzahl"].sum().reset_index()
+        )
+        for _, row in grouped_staff.sort_values(["jurisdiction", "year", "besoldung"]).iterrows():
+            lines.append(
+                f"- {row['jurisdiction']} {int(row['year'])} {row['besoldung']}: {_count(row['anzahl'])} Personen"
+            )
     lines.extend(
         [
             "",
             "## Nicht enthalten",
             "",
-            "- Gemeinden und Kreise, soweit sie nicht Teil des Landeshaushalts sind.",
+            "- Gemeinden und Kreise, soweit sie nicht Teil des Landeshaushalts sind. Die Personalstandstatistik nennt nur die Summe des kommunalen Personals, keinen Haushaltsplan.",
             "- Eigene Haushalte einzelner Dienststellen, die nur als Kapitel der obersten Behörde erscheinen.",
             "- Interne Wirtschaftspläne einzelner Krankenkassen ohne zentrale amtliche Datei.",
             "- Prüfungsmitteilungen des Bundesrechnungshofs. Sie sind urheberrechtlich geschützt und werden nicht gespeichert.",
+            "- ERP-Sondervermögen und Bundeseisenbahnvermögen. Ihre Wirtschaftspläne liegen als PDF vor und nicht als Titelzeilen in den CSV-Dateien des Bundeshaushalts.",
+            "- Ist-Beträge der Sondervermögen in der Haushaltsrechnung 2025. Die Datei antwortet mit HTTP 503. In den Soll-Dateien sind die Fondskapitel enthalten.",
+            "- Kreditermächtigungen, tatsächlich aufgenommene Kredite und noch nicht verwendete Mittel der Sondervermögen. Die gespeicherten Beträge sind Ansätze und Ist-Ausgaben der Titel.",
+            "- Genehmigte Planstellen und der Unterschied zwischen genehmigten und besetzten Stellen.",
+            "- Empfänger von Fördermitteln, Zuwendungen und Aufträgen. Eine Verknüpfung wird nur gespeichert, wenn Empfänger und Haushaltstitel in derselben amtlichen Zeile stehen. Der Förderkatalog des Bundes und die Vergabebekanntmachungen enthalten diese Stelle nicht.",
             "",
         ]
     )

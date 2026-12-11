@@ -13,6 +13,7 @@ from haushalte.parse_api import parse_bund_api
 from haushalte.parse_bund import parse_bund_csv
 from haushalte.parse_matrix import parse_matrix
 from haushalte.parse_pdf import parse_pdf_file, parse_plan_text
+from haushalte.parse_personalstand import parse_personalstand
 from haushalte.parse_table import parse_table
 from haushalte.paths import PARTIAL, RAW, ensure_dirs
 from haushalte.rows import read_text, sha256_file
@@ -135,6 +136,18 @@ def parse_stored(only: set[str] | None = None) -> dict[str, int]:
                 bucket["stellen"].extend(stellen)
                 row_count = len(lines)
                 status = "partial" if lines else "failed"
+            elif parser == "personalstand":
+                stellen = parse_personalstand(
+                    path,
+                    year=year or 0,
+                    source_url=url,
+                    source_sha256=digest,
+                    license_name=license_name,
+                )
+                bucket["stellen"].extend(stellen)
+                row_count = len(stellen)
+                notes = f"{row_count} besetzte Stellen, keine genehmigten Planstellen"
+                status = "ok" if stellen else "partial"
             elif parser == "authorities_abbr":
                 frame = parse_abbreviations(path, url)
                 frame.to_parquet(PARTIAL / "authorities.abbr.parquet", index=False)

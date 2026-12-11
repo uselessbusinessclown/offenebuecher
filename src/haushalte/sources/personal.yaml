@@ -1,0 +1,39 @@
+id: personal
+name: Personalstand des öffentlichen Dienstes
+license: Datenlizenz Deutschland – Namensnennung – Version 2.0. Verbindlich ist die Veröffentlichung des Statistischen Bundesamtes.
+parser: personalstand
+documents:
+  - url: https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/DEHeft_derivate_00077474/2140600207005_Rev_05112021.xlsx
+    year: 2020
+    stage: ist
+    parser: personalstand
+    filename: personalstand-2020.xlsx
+  - url: https://www.destatis.de/DE/Themen/Staat/Oeffentlicher-Dienst/Publikationen/Downloads-Oeffentlicher-Dienst/personal-oeffentlicher-dienst-2140600217005.xlsx?__blob=publicationFile&v=9
+    year: 2021
+    stage: ist
+    parser: personalstand
+    filename: personalstand-2021.xlsx
+  - url: https://www.destatis.de/DE/Themen/Staat/Oeffentlicher-Dienst/Publikationen/Downloads-Oeffentlicher-Dienst/statistischer-bericht-personalstand-oeffentlicher-dienst-2140600227005.xlsx?__blob=publicationFile&v=6
+    year: 2022
+    stage: ist
+    parser: personalstand
+    filename: personalstand-2022.xlsx
+  - url: https://www.destatis.de/DE/Themen/Staat/Oeffentlicher-Dienst/Publikationen/Downloads-Oeffentlicher-Dienst/statistischer-bericht-personalstand-oeffentlicher-dienst-2140600237005.xlsx?__blob=publicationFile&v=4
+    year: 2023
+    stage: ist
+    parser: personalstand
+    filename: personalstand-2023.xlsx
+  - url: https://www.destatis.de/DE/Themen/Staat/Oeffentlicher-Dienst/Publikationen/Downloads-Oeffentlicher-Dienst/statistischer-bericht-personalstand-oeffentlicher-dienst-2140600247005.xlsx?__blob=publicationFile&v=3
+    year: 2024
+    stage: ist
+    parser: personalstand
+    filename: personalstand-2024.xlsx
+gaps:
+  - year: 2024
+    stage: ist
+    reason: Die Personalstandstatistik nennt besetzte Stellen am 30. Juni, auf 5 gerundet. Genehmigte Planstellen und der Unterschied zwischen genehmigt und besetzt stehen in diesen Dateien nicht. Ab 2022 ist der Bund nur noch nach Aufgabenbereich ausgewiesen, nicht nach Einzelplan. Gespeichert ist daraus nur die Summe des Beschäftigungsbereichs.
+    url: https://www.destatis.de/DE/Themen/Staat/Oeffentlicher-Dienst/Publikationen/Downloads-Oeffentlicher-Dienst/statistischer-bericht-personalstand-oeffentlicher-dienst-2140600247005.xlsx?__blob=publicationFile&v=3
+  - year: 2025
+    stage: ist
+    reason: Ein statistischer Bericht zum Personalstand 2025 liegt unter der bisherigen Adresse nicht vor.
+    url: https://www.destatis.de/DE/Themen/Staat/Oeffentlicher-Dienst/_inhalt.html

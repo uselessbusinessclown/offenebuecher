@@ -1,0 +1,17 @@
+url: https://www.destatis.de/DE/Themen/Staat/Oeffentlicher-Dienst/Publikationen/Downloads-Oeffentlicher-Dienst/statistischer-bericht-personalstand-oeffentlicher-dienst-2140600237005.xlsx?__blob=publicationFile&v=4
+jurisdiction: personal
+year: 2023
+stage: ist
+parser: personalstand
+license: Datenlizenz Deutschland – Namensnennung – Version 2.0. Verbindlich ist die
+  Veröffentlichung des Statistischen Bundesamtes.
+sha256: 4de273acab8f986fbc1e421efc9df53d3236c98b1812f16fd5a6e8ef7dc2a205
+scale: null
+columns: {}
+amounts: {}
+year_column: null
+amount_column: null
+sheet: null
+header: null
+matrix: {}
+retrieved_at: '2026-12-11T08:38:59.139110+00:00'

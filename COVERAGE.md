@@ -2,7 +2,9 @@
 
 Jede Summe ist die Addition der gespeicherten Titelzeilen ohne Summenzeilen. Sie ist nicht das politisch genannte Haushaltsvolumen, weil Verrechnungen, Tilgungen und leere Ansätze darin anders liegen als in der Übersicht eines Haushaltsgesetzes. Gibt eine Übersicht die Zeilen „Einnahmen insgesamt“ und „Ausgaben insgesamt“ vor, zählt nur sie. Sonst bleiben Zeilen mit „insgesamt“ oder „nachrichtlich“ aus der Summe. Unterzeilen derselben Titelnummer, etwa Titelgruppen oder Berliner Bezirke, bleiben einzeln erhalten. Liegt dieselbe Titelzeile in einer späteren Nachtragsdatei noch einmal vor, gilt die höhere Nachtragsnummer und sonst die im Dateinamen spätere Fassung. Die Haushaltsrechnung behält den Vorzug vor der Ist-Spalte eines Haushaltsplans. Abweichende Beträge der anderen Datei stehen unter den Betragsabweichungen.
 
-Haushaltszeilen: 1301784. Stellenzeilen: 0. Dokumente: 107. Behörden: 1127. Zuordnungsvorschläge: 70. Betragsabweichungen zwischen Quellen: 382. Verworfene Ausreißer: 6.
+Sondervermögen, die als Kapitel im Haushalt stehen, bleiben in der Summe des Gebiets. Sie sind keine zusätzlichen Milliarden neben dem Haushalt. Nebenhaushalte mit eigener Datei, also Bundesagentur für Arbeit, Krankenversicherung, Rentenversicherung, Pflege und Unfallversicherung, sind eigene Gebiete. Ein Zuschuss des Bundes an diese Träger steht im Bundeshaushalt und noch einmal in deren Rechnung. Beide Ebenen sind brutto. Eine konsolidierte Gesamtrechnung, die Zahlungen zwischen staatlichen Einheiten herausrechnet, liegt nicht vor.
+
+Haushaltszeilen: 1301784. Stellenzeilen: 162. Dokumente: 112. Behörden: 1127. Zuordnungsvorschläge: 70. Betragsabweichungen zwischen Quellen: 382. Verworfene Ausreißer: 6.
 
 ## Zeilen je Gebiet
 
@@ -785,6 +787,11 @@ Haushaltszeilen: 1301784. Stellenzeilen: 0. Dokumente: 107. Behörden: 1127. Zuo
 - nw 2025 soll tabular: ok, 9526 Zeilen, https://www.haushalt.fm.nrw.de/daten/hh2025.ges/daten/pdf/2025/Haushaltsplan_2025_Rohdaten.xls
 - nw 2026 soll tabular: ok, 9519 Zeilen, https://www.haushalt.fm.nrw.de/daten/hh2026.ges/daten/pdf/2026/Haushaltsplan_2026_Rohdaten.xls
 - nw 2027 entwurf tabular: ok, 9359 Zeilen, https://www.haushalt.fm.nrw.de/daten/hh2027.ges/daten/pdf/2027/Haushaltsplanentwurf_2027_Rohdaten.xls
+- personal 2020 ist personalstand: ok, 42 Zeilen, https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/DEHeft_derivate_00077474/2140600207005_Rev_05112021.xlsx
+- personal 2021 ist personalstand: ok, 42 Zeilen, https://www.destatis.de/DE/Themen/Staat/Oeffentlicher-Dienst/Publikationen/Downloads-Oeffentlicher-Dienst/personal-oeffentlicher-dienst-2140600217005.xlsx?__blob=publicationFile&v=9
+- personal 2022 ist personalstand: ok, 6 Zeilen, https://www.destatis.de/DE/Themen/Staat/Oeffentlicher-Dienst/Publikationen/Downloads-Oeffentlicher-Dienst/statistischer-bericht-personalstand-oeffentlicher-dienst-2140600227005.xlsx?__blob=publicationFile&v=6
+- personal 2023 ist personalstand: ok, 36 Zeilen, https://www.destatis.de/DE/Themen/Staat/Oeffentlicher-Dienst/Publikationen/Downloads-Oeffentlicher-Dienst/statistischer-bericht-personalstand-oeffentlicher-dienst-2140600237005.xlsx?__blob=publicationFile&v=4
+- personal 2024 ist personalstand: ok, 36 Zeilen, https://www.destatis.de/DE/Themen/Staat/Oeffentlicher-Dienst/Publikationen/Downloads-Oeffentlicher-Dienst/statistischer-bericht-personalstand-oeffentlicher-dienst-2140600247005.xlsx?__blob=publicationFile&v=3
 - pflege 2020 ist matrix: ok, 64 Zeilen, https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/Pflegeversicherung/Finanzentwicklung/03-Finanzentwicklung-der-sozialen-Pflegeversicherung__2025.xlsx
 - pflege 2022 ist matrix: ok, 135 Zeilen, https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/Pflegeversicherung/Finanzentwicklung/03-Finanzentwicklung-der-sozialen-Pflegeversicherung__2025.xlsx
 - rp 2025 soll tabular: ok, 14986 Zeilen, https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushalt_2025_2026/RP_DHH_2025_2026.xlsx
@@ -954,6 +961,8 @@ Haushaltszeilen: 1301784. Stellenzeilen: 0. Dokumente: 107. Behörden: 1127. Zuo
 - nw 2025 ist: Haushaltsrechnung 2025 ist im Verzeichnis noch nicht veröffentlicht (letzter Stand 2024). (https://www.haushalt.fm.nrw.de/daten/html/hhr.html)
 - nw 2026 ist: Haushaltsrechnung 2026 ist im Verzeichnis noch nicht veröffentlicht (letzter Stand 2024). (https://www.haushalt.fm.nrw.de/daten/html/hhr.html)
 - nw 2027 entwurf: Die Ergänzungsvorlage zum Haushaltsplanentwurf 2027 liegt nur als PDF vor und ist nicht in den Rohdaten enthalten. In der Tabelle stehen dazu 9359 Zeilen. (https://www.haushalt.fm.nrw.de/daten/hh2027.ges/daten/pdf/2027/HHP-2027EEV.pdf)
+- personal 2024 ist: Die Personalstandstatistik nennt besetzte Stellen am 30. Juni, auf 5 gerundet. Genehmigte Planstellen und der Unterschied zwischen genehmigt und besetzt stehen in diesen Dateien nicht. Ab 2022 ist der Bund nur noch nach Aufgabenbereich ausgewiesen, nicht nach Einzelplan. Gespeichert ist daraus nur die Summe des Beschäftigungsbereichs. (https://www.destatis.de/DE/Themen/Staat/Oeffentlicher-Dienst/Publikationen/Downloads-Oeffentlicher-Dienst/statistischer-bericht-personalstand-oeffentlicher-dienst-2140600247005.xlsx?__blob=publicationFile&v=3)
+- personal 2025 ist: Ein statistischer Bericht zum Personalstand 2025 liegt unter der bisherigen Adresse nicht vor. (https://www.destatis.de/DE/Themen/Staat/Oeffentlicher-Dienst/_inhalt.html)
 - pflege 2026 ist: Die Finanzentwicklung auf der BMG-Seite reicht bis 2025 (Stand 20. Juli 2026). Ein Ergebnis 2026 ist nicht veröffentlicht. (https://www.bundesgesundheitsministerium.de/themen/pflege/pflegeversicherung-zahlen-und-fakten)
 - pflege nan ist: Einzelne Pflegekassen werden nicht abgegriffen. Die gespeicherten Zeilen sind die zentrale BMG-Finanzentwicklung in Mrd. Euro, einschließlich der dort gedruckten Summen- und davon-Zeilen. (https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Statistiken/Pflegeversicherung/Finanzentwicklung/03-Finanzentwicklung-der-sozialen-Pflegeversicherung__2025.xlsx)
 - rp 2020 soll: Doppelhaushalt 2019/2020 nur als PDF. Keine CSV/XLSX-Titeldatei auf fm.rlp.de oder Open.RLP. In der Tabelle stehen dazu 6819 Zeilen. (https://fm.rlp.de/fileadmin/04/Themen/Finanzen/Landeshaushalt/Haushaltsplaene/HH_1920_gesamt.pdf)
@@ -1044,9 +1053,492 @@ Haushaltszeilen: 1301784. Stellenzeilen: 0. Dokumente: 107. Behörden: 1127. Zuo
 - unfall 2026 ist: Eine Jahres-CSV 2026 gibt es noch nicht. Die unterjährige BMAS-Übersicht (Haushaltsjahr 2026 bis Oktober, kumuliert, in 1.000 Euro) ist ein einseitiges PDF. Der PDF-Parser zieht daraus keine Titelzeilen. (https://www.bmas.de/SharedDocs/Downloads/DE/Soziale-Sicherung/einnahmen-und-ausgaben-der-gesetzlichen-unfallversicherung-guv.pdf?__blob=publicationFile&v=94)
 - unfall nan ist: Einzelne Berufsgenossenschaften und Unfallkassen werden nicht von ihren eigenen Seiten abgegriffen. Die zentrale BMAS-Datei führt sie als weitere Spalten; übernommen ist nur die Summenspalte sämtliche Versicherungsträger. (https://www.bmas.de/DE/Service/Statistiken-Open-Data/Statistiken-der-gesetzlichen-Unfallversicherung/berichtsjahr-2024.html)
 
+## Sondervermögen im Haushalt
+
+Gezählt sind die Titelzeilen mit der Ebene sondervermoegen. Die Summe steckt schon in der Gebietssumme. Ausgewiesen ist der Haushaltsansatz oder der Ist-Betrag des Titels, nicht die Kreditermächtigung, nicht der aufgenommene Kredit und nicht der noch nicht verwendete Rest. Die Soll-Dateien 2020 und 2022 des Bundes enthalten die Fondskapitel in Einzelplan 60 nicht.
+
+- bund 2023 soll 0690 Versorgungsrücklage des Bundes A: 0 Euro aus 7 Zeilen
+- bund 2023 soll 0690 Versorgungsrücklage des Bundes E: 0 Euro aus 7 Zeilen
+- bund 2023 soll 0691 Versorgungsfonds des Bundes A: 0 Euro aus 5 Zeilen
+- bund 2023 soll 0691 Versorgungsfonds des Bundes E: 0 Euro aus 4 Zeilen
+- bund 2023 soll 1491 Sondervermögen Bundeswehr A: 8.409.017.000 Euro aus 39 Zeilen
+- bund 2023 soll 1491 Sondervermögen Bundeswehr E: 8.409.017.000 Euro aus 2 Zeilen
+- bund 2023 soll 1790 Sondervermögen Kinderbetreuungsausbau A: 0 Euro aus 5 Zeilen
+- bund 2023 soll 1790 Sondervermögen Kinderbetreuungsausbau E: 0 Euro aus 6 Zeilen
+- bund 2023 soll 1791 Sondervermögen Ganztägige Betreuung A: 0 Euro aus 3 Zeilen
+- bund 2023 soll 1791 Sondervermögen Ganztägige Betreuung E: 0 Euro aus 3 Zeilen
+- bund 2023 soll 6091 Investitions- und Tilgungsfonds A: 0 Euro aus 3 Zeilen
+- bund 2023 soll 6091 Investitions- und Tilgungsfonds E: 0 Euro aus 4 Zeilen
+- bund 2023 soll 6092 Klima- und Transformationsfonds A: 100.768.705.000 Euro aus 64 Zeilen
+- bund 2023 soll 6092 Klima- und Transformationsfonds E: 100.768.705.000 Euro aus 7 Zeilen
+- bund 2023 soll 6094 Fonds nach § 5 Mauergrundstücksgesetz A: 0 Euro aus 4 Zeilen
+- bund 2023 soll 6094 Fonds nach § 5 Mauergrundstücksgesetz E: 0 Euro aus 2 Zeilen
+- bund 2023 soll 6095 Aufbauhilfefonds A: 0 Euro aus 18 Zeilen
+- bund 2023 soll 6095 Aufbauhilfefonds E: 0 Euro aus 4 Zeilen
+- bund 2023 soll 6096 Kommunalinvestitionsförderungsfonds A: 0 Euro aus 3 Zeilen
+- bund 2023 soll 6096 Kommunalinvestitionsförderungsfonds E: 0 Euro aus 2 Zeilen
+- bund 2023 soll 6097 Sondervermögen Digitale Infrastruktur A: 4.778.432.000 Euro aus 5 Zeilen
+- bund 2023 soll 6097 Sondervermögen Digitale Infrastruktur E: 4.778.432.000 Euro aus 4 Zeilen
+- bund 2023 soll 6098 Aufbauhilfe 2021 A: 12.409.260.000 Euro aus 16 Zeilen
+- bund 2023 soll 6098 Aufbauhilfe 2021 E: 12.409.260.000 Euro aus 3 Zeilen
+- bund 2023 soll 6099 Wirtschaftsstabilisierungsfonds A: 164.874.373.000 Euro aus 19 Zeilen
+- bund 2023 soll 6099 Wirtschaftsstabilisierungsfonds E: 164.874.373.000 Euro aus 3 Zeilen
+- bund 2024 soll 0690 Versorgungsrücklage des Bundes A: 0 Euro aus 7 Zeilen
+- bund 2024 soll 0690 Versorgungsrücklage des Bundes E: 0 Euro aus 7 Zeilen
+- bund 2024 soll 0691 Versorgungsfonds des Bundes A: 0 Euro aus 5 Zeilen
+- bund 2024 soll 0691 Versorgungsfonds des Bundes E: 0 Euro aus 4 Zeilen
+- bund 2024 soll 1491 Sondervermögen Bundeswehr A: 19.799.823.000 Euro aus 54 Zeilen
+- bund 2024 soll 1491 Sondervermögen Bundeswehr E: 19.799.823.000 Euro aus 2 Zeilen
+- bund 2024 soll 1790 Sondervermögen Kinderbetreuungsausbau A: 0 Euro aus 5 Zeilen
+- bund 2024 soll 1790 Sondervermögen Kinderbetreuungsausbau E: 0 Euro aus 4 Zeilen
+- bund 2024 soll 1791 Sondervermögen Ganztägige Betreuung A: 0 Euro aus 3 Zeilen
+- bund 2024 soll 1791 Sondervermögen Ganztägige Betreuung E: 0 Euro aus 3 Zeilen
+- bund 2024 soll 6091 Investitions- und Tilgungsfonds A: 0 Euro aus 3 Zeilen
+- bund 2024 soll 6091 Investitions- und Tilgungsfonds E: 0 Euro aus 4 Zeilen
+- bund 2024 soll 6092 Klima- und Transformationsfonds A: 49.454.354.000 Euro aus 66 Zeilen
+- bund 2024 soll 6092 Klima- und Transformationsfonds E: 49.454.354.000 Euro aus 7 Zeilen
+- bund 2024 soll 6094 Fonds nach § 5 Mauergrundstücksgesetz A: 0 Euro aus 1 Zeilen
+- bund 2024 soll 6094 Fonds nach § 5 Mauergrundstücksgesetz E: 0 Euro aus 1 Zeilen
+- bund 2024 soll 6095 Aufbauhilfefonds A: 0 Euro aus 18 Zeilen
+- bund 2024 soll 6095 Aufbauhilfefonds E: 0 Euro aus 4 Zeilen
+- bund 2024 soll 6096 Kommunalinvestitionsförderungsfonds A: 0 Euro aus 3 Zeilen
+- bund 2024 soll 6096 Kommunalinvestitionsförderungsfonds E: 0 Euro aus 2 Zeilen
+- bund 2024 soll 6097 Sondervermögen Digitale Infrastruktur A: 4.071.844.000 Euro aus 2 Zeilen
+- bund 2024 soll 6097 Sondervermögen Digitale Infrastruktur E: 4.071.844.000 Euro aus 2 Zeilen
+- bund 2024 soll 6098 Aufbauhilfe 2021 A: 2.657.638.000 Euro aus 14 Zeilen
+- bund 2024 soll 6098 Aufbauhilfe 2021 E: 2.657.638.000 Euro aus 3 Zeilen
+- bund 2025 soll 0690 Versorgungsrücklage des Bundes A: 0 Euro aus 7 Zeilen
+- bund 2025 soll 0690 Versorgungsrücklage des Bundes E: 0 Euro aus 7 Zeilen
+- bund 2025 soll 0691 Versorgungsfonds des Bundes A: 0 Euro aus 5 Zeilen
+- bund 2025 soll 0691 Versorgungsfonds des Bundes E: 0 Euro aus 4 Zeilen
+- bund 2025 soll 1491 Sondervermögen Bundeswehr A: 24.059.693.000 Euro aus 51 Zeilen
+- bund 2025 soll 1491 Sondervermögen Bundeswehr E: 24.059.693.000 Euro aus 2 Zeilen
+- bund 2025 soll 1790 Sondervermögen Kinderbetreuungsausbau A: 0 Euro aus 5 Zeilen
+- bund 2025 soll 1790 Sondervermögen Kinderbetreuungsausbau E: 0 Euro aus 4 Zeilen
+- bund 2025 soll 1791 Sondervermögen Ganztägige Betreuung A: 0 Euro aus 3 Zeilen
+- bund 2025 soll 1791 Sondervermögen Ganztägige Betreuung E: 0 Euro aus 3 Zeilen
+- bund 2025 soll 6091 Investitions- und Tilgungsfonds A: 0 Euro aus 3 Zeilen
+- bund 2025 soll 6091 Investitions- und Tilgungsfonds E: 0 Euro aus 4 Zeilen
+- bund 2025 soll 6092 Klima- und Transformationsfonds A: 36.703.305.000 Euro aus 62 Zeilen
+- bund 2025 soll 6092 Klima- und Transformationsfonds E: 36.703.305.000 Euro aus 7 Zeilen
+- bund 2025 soll 6093 Sondervermögen Infrastruktur und Klimaneutralität A: 37.245.173.000 Euro aus 38 Zeilen
+- bund 2025 soll 6093 Sondervermögen Infrastruktur und Klimaneutralität E: 37.245.173.000 Euro aus 2 Zeilen
+- bund 2025 soll 6095 Aufbauhilfefonds A: 0 Euro aus 18 Zeilen
+- bund 2025 soll 6095 Aufbauhilfefonds E: 0 Euro aus 4 Zeilen
+- bund 2025 soll 6096 Kommunalinvestitionsförderungsfonds A: 0 Euro aus 3 Zeilen
+- bund 2025 soll 6096 Kommunalinvestitionsförderungsfonds E: 0 Euro aus 2 Zeilen
+- bund 2025 soll 6098 Aufbauhilfe 2021 A: 2.500.000.000 Euro aus 15 Zeilen
+- bund 2025 soll 6098 Aufbauhilfe 2021 E: 2.500.000.000 Euro aus 3 Zeilen
+- bund 2026 soll 0690 Versorgungsrücklage des Bundes A: 0 Euro aus 7 Zeilen
+- bund 2026 soll 0690 Versorgungsrücklage des Bundes E: 0 Euro aus 7 Zeilen
+- bund 2026 soll 0691 Versorgungsfonds des Bundes A: 0 Euro aus 5 Zeilen
+- bund 2026 soll 0691 Versorgungsfonds des Bundes E: 0 Euro aus 4 Zeilen
+- bund 2026 soll 1491 Sondervermögen Bundeswehr A: 25.509.765.000 Euro aus 52 Zeilen
+- bund 2026 soll 1491 Sondervermögen Bundeswehr E: 25.509.765.000 Euro aus 2 Zeilen
+- bund 2026 soll 1790 Sondervermögen Kinderbetreuungsausbau A: 0 Euro aus 5 Zeilen
+- bund 2026 soll 1790 Sondervermögen Kinderbetreuungsausbau E: 0 Euro aus 4 Zeilen
+- bund 2026 soll 1791 Sondervermögen Ganztägige Betreuung A: 0 Euro aus 3 Zeilen
+- bund 2026 soll 1791 Sondervermögen Ganztägige Betreuung E: 0 Euro aus 4 Zeilen
+- bund 2026 soll 6091 Investitions- und Tilgungsfonds A: 0 Euro aus 3 Zeilen
+- bund 2026 soll 6091 Investitions- und Tilgungsfonds E: 0 Euro aus 4 Zeilen
+- bund 2026 soll 6092 Klima- und Transformationsfonds A: 34.803.623.000 Euro aus 71 Zeilen
+- bund 2026 soll 6092 Klima- und Transformationsfonds E: 34.803.623.000 Euro aus 8 Zeilen
+- bund 2026 soll 6093 Sondervermögen Infrastruktur und Klimaneutralität A: 58.067.704.000 Euro aus 51 Zeilen
+- bund 2026 soll 6093 Sondervermögen Infrastruktur und Klimaneutralität E: 58.067.704.000 Euro aus 2 Zeilen
+- bund 2026 soll 6095 Aufbauhilfefonds A: 0 Euro aus 18 Zeilen
+- bund 2026 soll 6095 Aufbauhilfefonds E: 0 Euro aus 4 Zeilen
+- bund 2026 soll 6096 Kommunalinvestitionsförderungsfonds A: 0 Euro aus 3 Zeilen
+- bund 2026 soll 6096 Kommunalinvestitionsförderungsfonds E: 0 Euro aus 2 Zeilen
+- bund 2026 soll 6098 Aufbauhilfe 2021 A: 2.500.000.000 Euro aus 15 Zeilen
+- bund 2026 soll 6098 Aufbauhilfe 2021 E: 2.500.000.000 Euro aus 3 Zeilen
+- be 2020 nachtrag A: 15.000.000 Euro aus 2 Zeilen in Sondervermögenskapiteln
+- be 2020 nachtrag E: 194.961.000 Euro aus 2 Zeilen in Sondervermögenskapiteln
+- be 2020 soll A: 13.000.000 Euro aus 2 Zeilen in Sondervermögenskapiteln
+- be 2020 soll E: 194.961.000 Euro aus 2 Zeilen in Sondervermögenskapiteln
+- be 2021 soll A: 20.100.000 Euro aus 2 Zeilen in Sondervermögenskapiteln
+- be 2021 soll E: 176.606.000 Euro aus 2 Zeilen in Sondervermögenskapiteln
+- be 2022 nachtrag A: 58.800.000 Euro aus 3 Zeilen in Sondervermögenskapiteln
+- be 2022 nachtrag E: 159.181.000 Euro aus 3 Zeilen in Sondervermögenskapiteln
+- be 2022 soll A: 58.800.000 Euro aus 3 Zeilen in Sondervermögenskapiteln
+- be 2022 soll E: 159.181.000 Euro aus 3 Zeilen in Sondervermögenskapiteln
+- be 2023 nachtrag A: 159.523.000 Euro aus 4 Zeilen in Sondervermögenskapiteln
+- be 2023 nachtrag E: 163.379.000 Euro aus 3 Zeilen in Sondervermögenskapiteln
+- be 2023 soll A: 159.523.000 Euro aus 4 Zeilen in Sondervermögenskapiteln
+- be 2023 soll E: 163.379.000 Euro aus 3 Zeilen in Sondervermögenskapiteln
+- be 2024 nachtrag A: 32.683.000 Euro aus 3 Zeilen in Sondervermögenskapiteln
+- be 2024 nachtrag E: 177.790.000 Euro aus 3 Zeilen in Sondervermögenskapiteln
+- be 2024 soll A: 32.683.000 Euro aus 3 Zeilen in Sondervermögenskapiteln
+- be 2024 soll E: 177.790.000 Euro aus 3 Zeilen in Sondervermögenskapiteln
+- be 2025 nachtrag A: 100.000 Euro aus 1 Zeilen in Sondervermögenskapiteln
+- be 2025 nachtrag E: 230.042.000 Euro aus 3 Zeilen in Sondervermögenskapiteln
+- be 2025 soll A: 19.948.000 Euro aus 2 Zeilen in Sondervermögenskapiteln
+- be 2025 soll E: 199.740.000 Euro aus 3 Zeilen in Sondervermögenskapiteln
+- be 2026 soll A: 497.176.000 Euro aus 90 Zeilen in Sondervermögenskapiteln
+- be 2026 soll E: 695.073.000 Euro aus 4 Zeilen in Sondervermögenskapiteln
+- be 2027 soll A: 719.016.000 Euro aus 89 Zeilen in Sondervermögenskapiteln
+- be 2027 soll E: 925.536.000 Euro aus 4 Zeilen in Sondervermögenskapiteln
+- mv 2024 ist A: 30.641.300 Euro aus 9 Zeilen in Sondervermögenskapiteln
+- mv 2024 ist E: 59.068.200 Euro aus 4 Zeilen in Sondervermögenskapiteln
+- ni 2020 ist A: 11.611.530.000 Euro aus 175 Zeilen in Sondervermögenskapiteln
+- ni 2020 ist E: 11.787.743.000 Euro aus 96 Zeilen in Sondervermögenskapiteln
+- ni 2020 nachtrag A: 6.961.000.000 Euro aus 53 Zeilen in Sondervermögenskapiteln
+- ni 2020 nachtrag E: 6.481.000.000 Euro aus 1 Zeilen in Sondervermögenskapiteln
+- ni 2020 soll A: 1.537.935.000 Euro aus 74 Zeilen in Sondervermögenskapiteln
+- ni 2020 soll E: 1.493.818.000 Euro aus 34 Zeilen in Sondervermögenskapiteln
+- ni 2021 soll A: 3.744.644.000 Euro aus 162 Zeilen in Sondervermögenskapiteln
+- ni 2021 soll E: 3.114.248.000 Euro aus 56 Zeilen in Sondervermögenskapiteln
+- ni 2022 ist A: 12.608.260.000 Euro aus 256 Zeilen in Sondervermögenskapiteln
+- ni 2022 ist E: 12.934.666.000 Euro aus 125 Zeilen in Sondervermögenskapiteln
+- ni 2022 soll A: 1.763.002.000 Euro aus 94 Zeilen in Sondervermögenskapiteln
+- ni 2022 soll E: 1.367.954.000 Euro aus 31 Zeilen in Sondervermögenskapiteln
+- ni 2023 ist A: 9.660.842.000 Euro aus 254 Zeilen in Sondervermögenskapiteln
+- ni 2023 ist E: 10.051.109.000 Euro aus 129 Zeilen in Sondervermögenskapiteln
+- ni 2023 nachtrag A: 123.252.000 Euro aus 5 Zeilen in Sondervermögenskapiteln
+- ni 2023 nachtrag E: 120.000.000 Euro aus 1 Zeilen in Sondervermögenskapiteln
+- ni 2023 soll A: 1.627.835.000 Euro aus 81 Zeilen in Sondervermögenskapiteln
+- ni 2023 soll E: 1.338.075.000 Euro aus 26 Zeilen in Sondervermögenskapiteln
+- ni 2024 ist A: 6.637.925.000 Euro aus 249 Zeilen in Sondervermögenskapiteln
+- ni 2024 ist E: 6.853.670.000 Euro aus 121 Zeilen in Sondervermögenskapiteln
+- ni 2024 soll A: 1.661.146.000 Euro aus 77 Zeilen in Sondervermögenskapiteln
+- ni 2024 soll E: 1.628.401.000 Euro aus 26 Zeilen in Sondervermögenskapiteln
+- ni 2025 ist A: 5.687.856.000 Euro aus 207 Zeilen in Sondervermögenskapiteln
+- ni 2025 ist E: 6.454.831.000 Euro aus 117 Zeilen in Sondervermögenskapiteln
+- ni 2025 soll A: 1.760.187.000 Euro aus 63 Zeilen in Sondervermögenskapiteln
+- ni 2025 soll E: 2.082.523.000 Euro aus 29 Zeilen in Sondervermögenskapiteln
+- ni 2026 soll A: 1.841.511.000 Euro aus 62 Zeilen in Sondervermögenskapiteln
+- ni 2026 soll E: 2.702.473.000 Euro aus 27 Zeilen in Sondervermögenskapiteln
+- ni 2027 entwurf A: 2.080.876.000 Euro aus 59 Zeilen in Sondervermögenskapiteln
+- ni 2027 entwurf E: 2.095.824.000 Euro aus 25 Zeilen in Sondervermögenskapiteln
+- ni 2028 entwurf A: 2.707.263.000 Euro aus 36 Zeilen in Sondervermögenskapiteln
+- ni 2028 entwurf E: 2.603.116.000 Euro aus 18 Zeilen in Sondervermögenskapiteln
+- sl 2020 ist ohne Richtung: 0 Euro aus 1 Zeilen in Sondervermögenskapiteln
+- sl 2020 ist A: 1.102.973.631 Euro aus 131 Zeilen in Sondervermögenskapiteln
+- sl 2020 ist E: 454.451.057 Euro aus 54 Zeilen in Sondervermögenskapiteln
+- sl 2021 ist ohne Richtung: 0 Euro aus 1 Zeilen in Sondervermögenskapiteln
+- sl 2021 ist A: 860.235.492 Euro aus 132 Zeilen in Sondervermögenskapiteln
+- sl 2021 ist E: 152.987.557 Euro aus 52 Zeilen in Sondervermögenskapiteln
+- sl 2022 ist ohne Richtung: 0 Euro aus 1 Zeilen in Sondervermögenskapiteln
+- sl 2022 ist A: 1.366.793.153 Euro aus 139 Zeilen in Sondervermögenskapiteln
+- sl 2022 ist E: 656.200.910 Euro aus 61 Zeilen in Sondervermögenskapiteln
+- sl 2023 ist ohne Richtung: 0 Euro aus 1 Zeilen in Sondervermögenskapiteln
+- sl 2023 ist A: 1.868.869.243 Euro aus 153 Zeilen in Sondervermögenskapiteln
+- sl 2023 ist E: 1.662.072.894 Euro aus 64 Zeilen in Sondervermögenskapiteln
+- sn 2021 ist A: 25.000.000 Euro aus 2 Zeilen in Sondervermögenskapiteln
+- sn 2021 soll A: 25.000.000 Euro aus 2 Zeilen in Sondervermögenskapiteln
+- sn 2022 ist A: 20.000.000 Euro aus 2 Zeilen in Sondervermögenskapiteln
+- sn 2023 ist A: 19.000.000 Euro aus 2 Zeilen in Sondervermögenskapiteln
+- sn 2023 soll A: 19.000.000 Euro aus 2 Zeilen in Sondervermögenskapiteln
+- sn 2024 ist A: 10.000.000 Euro aus 2 Zeilen in Sondervermögenskapiteln
+- sn 2024 soll A: 10.000.000 Euro aus 2 Zeilen in Sondervermögenskapiteln
+- sn 2025 soll A: 0 Euro aus 1 Zeilen in Sondervermögenskapiteln
+- sn 2026 soll A: 0 Euro aus 1 Zeilen in Sondervermögenskapiteln
+- st 2020 ist A: 115.370.878 Euro aus 47 Zeilen in Sondervermögenskapiteln
+- st 2020 ist E: 199.349.352 Euro aus 58 Zeilen in Sondervermögenskapiteln
+- st 2021 ist A: 500.193.879 Euro aus 44 Zeilen in Sondervermögenskapiteln
+- st 2021 ist E: 410.508.266 Euro aus 57 Zeilen in Sondervermögenskapiteln
+- st 2022 ist A: 339.763.795 Euro aus 48 Zeilen in Sondervermögenskapiteln
+- st 2022 ist E: 201.141.031 Euro aus 60 Zeilen in Sondervermögenskapiteln
+- st 2023 ist A: 388.929.612 Euro aus 50 Zeilen in Sondervermögenskapiteln
+- st 2023 ist E: 216.988.387 Euro aus 63 Zeilen in Sondervermögenskapiteln
+- st 2024 ist A: 547.903.756 Euro aus 47 Zeilen in Sondervermögenskapiteln
+- st 2024 ist E: 280.376.320 Euro aus 59 Zeilen in Sondervermögenskapiteln
+
+## Personalausgaben der Hauptgruppe 4
+
+Abgeleitet aus der Titelnummer, nicht aus einem Stellenplan. 422 sind Bezüge der Beamten, 423 Sold, 427 und 428 Entgelte der Tarifbeschäftigten, 43 Versorgung, 44 Beihilfe. Die übrigen Gruppen der Hauptgruppe 4 stehen als sonstige Personalausgaben. Die Aufteilung nach Ressort liegt in personal_ressort.
+
+- ba 2022 ist: 7.656.261.442 Euro (Abgeordnete 212.969 Euro; Beamte 536.936.958 Euro; Beihilfe 143.449.397 Euro; sonstige Personalausgaben 18.950.526 Euro; Tarifbeschäftigte 6.466.316.390 Euro; Versorgung 490.395.202 Euro)
+- ba 2022 soll: 7.678.373.000 Euro (Abgeordnete 400.000 Euro; Beamte 556.500.000 Euro; Beihilfe 150.490.000 Euro; sonstige Personalausgaben 24.170.000 Euro; Tarifbeschäftigte 6.456.813.000 Euro; Versorgung 490.000.000 Euro)
+- ba 2023 ist: 8.567.784.930 Euro (Abgeordnete 221.877 Euro; Beamte 537.567.412 Euro; Beihilfe 156.858.231 Euro; sonstige Personalausgaben 623.789.325 Euro; Tarifbeschäftigte 6.730.403.024 Euro; Versorgung 518.945.061 Euro)
+- ba 2023 soll: 8.943.938.000 Euro (Abgeordnete 400.000 Euro; Beamte 579.000.000 Euro; Beihilfe 156.040.000 Euro; sonstige Personalausgaben 685.170.000 Euro; Tarifbeschäftigte 7.022.328.000 Euro; Versorgung 501.000.000 Euro)
+- ba 2024 ist: 9.424.310.024 Euro (Abgeordnete 255.670 Euro; Beamte 531.501.543 Euro; Beihilfe 172.851.963 Euro; sonstige Personalausgaben 959.471.393 Euro; Tarifbeschäftigte 7.213.654.573 Euro; Versorgung 546.574.882 Euro)
+- ba 2024 soll: 9.692.624.000 Euro (Abgeordnete 400.000 Euro; Beamte 551.700.000 Euro; Beihilfe 173.830.000 Euro; sonstige Personalausgaben 1.002.910.000 Euro; Tarifbeschäftigte 7.373.784.000 Euro; Versorgung 590.000.000 Euro)
+- ba 2025 soll: 10.101.147.000 Euro (Abgeordnete 350.000 Euro; Beamte 533.900.000 Euro; Beihilfe 186.960.000 Euro; sonstige Personalausgaben 982.300.000 Euro; Tarifbeschäftigte 7.822.637.000 Euro; Versorgung 575.000.000 Euro)
+- ba 2026 soll: 10.477.954.000 Euro (Abgeordnete 300.000 Euro; Beamte 528.200.000 Euro; Beihilfe 203.895.000 Euro; sonstige Personalausgaben 974.475.000 Euro; Tarifbeschäftigte 8.171.084.000 Euro; Versorgung 600.000.000 Euro)
+- bb 2020 nachtrag: 3.316.100.200 Euro (Abgeordnete 23.701.500 Euro; Beamte 1.776.083.500 Euro; Beihilfe 124.217.600 Euro; sonstige Personalausgaben 306.826.900 Euro; Tarifbeschäftigte 737.592.500 Euro; Versorgung 347.678.200 Euro)
+- bb 2021 nachtrag: 3.382.478.700 Euro (Abgeordnete 23.686.300 Euro; Beamte 1.923.317.800 Euro; Beihilfe 145.675.900 Euro; sonstige Personalausgaben 40.562.000 Euro; Tarifbeschäftigte 854.364.700 Euro; Versorgung 394.872.000 Euro)
+- bb 2021 soll: 3.382.478.700 Euro (Abgeordnete 23.686.300 Euro; Beamte 1.923.317.800 Euro; Beihilfe 145.675.900 Euro; sonstige Personalausgaben 40.562.000 Euro; Tarifbeschäftigte 854.364.700 Euro; Versorgung 394.872.000 Euro)
+- bb 2022 soll: 3.693.128.500 Euro (Abgeordnete 24.200.000 Euro; Beamte 1.893.690.600 Euro; Beihilfe 161.378.500 Euro; sonstige Personalausgaben 311.907.500 Euro; Tarifbeschäftigte 866.419.600 Euro; Versorgung 435.532.300 Euro)
+- bb 2023 soll: 3.902.780.400 Euro (Abgeordnete 28.165.500 Euro; Beamte 1.967.186.800 Euro; Beihilfe 176.224.700 Euro; sonstige Personalausgaben 313.985.100 Euro; Tarifbeschäftigte 934.856.000 Euro; Versorgung 482.362.300 Euro)
+- bb 2024 nachtrag: 4.163.966.200 Euro (Abgeordnete 30.277.000 Euro; Beamte 1.989.791.100 Euro; Beihilfe 191.768.900 Euro; sonstige Personalausgaben 482.573.500 Euro; Tarifbeschäftigte 949.276.200 Euro; Versorgung 520.279.500 Euro)
+- bb 2024 soll: 3.952.750.100 Euro (Abgeordnete 30.277.000 Euro; Beamte 1.989.001.900 Euro; Beihilfe 191.768.900 Euro; sonstige Personalausgaben 273.673.500 Euro; Tarifbeschäftigte 947.749.300 Euro; Versorgung 520.279.500 Euro)
+- bb 2025 soll: 4.195.013.000 Euro (Abgeordnete 32.282.200 Euro; Beamte 2.213.395.500 Euro; Beihilfe 210.376.900 Euro; sonstige Personalausgaben 36.919.200 Euro; Tarifbeschäftigte 1.062.436.200 Euro; Versorgung 639.603.000 Euro)
+- bb 2026 soll: 4.418.941.500 Euro (Abgeordnete 32.207.900 Euro; Beamte 2.208.466.000 Euro; Beihilfe 230.316.600 Euro; sonstige Personalausgaben 209.704.500 Euro; Tarifbeschäftigte 1.057.562.500 Euro; Versorgung 680.684.000 Euro)
+- bb 2027 entwurf: 5.007.603.400 Euro (Abgeordnete 31.245.900 Euro; Beamte 2.215.568.900 Euro; Beihilfe 283.468.700 Euro; sonstige Personalausgaben 569.890.900 Euro; Tarifbeschäftigte 1.186.165.600 Euro; Versorgung 721.263.400 Euro)
+- bb 2028 entwurf: 5.256.392.200 Euro (Abgeordnete 31.893.600 Euro; Beamte 2.224.679.500 Euro; Beihilfe 325.968.600 Euro; sonstige Personalausgaben 712.898.400 Euro; Tarifbeschäftigte 1.202.283.900 Euro; Versorgung 758.668.200 Euro)
+- be 2020 nachtrag: 10.011.122.300 Euro (Abgeordnete 47.748.000 Euro; Beamte 3.523.031.100 Euro; Beihilfe 511.856.400 Euro; sonstige Personalausgaben -57.784.600 Euro; Tarifbeschäftigte 3.927.175.400 Euro; Versorgung 2.059.096.000 Euro)
+- be 2020 soll: 10.011.122.300 Euro (Abgeordnete 47.748.000 Euro; Beamte 3.523.031.100 Euro; Beihilfe 511.856.400 Euro; sonstige Personalausgaben -57.784.600 Euro; Tarifbeschäftigte 3.927.175.400 Euro; Versorgung 2.059.096.000 Euro)
+- be 2021 soll: 10.567.296.900 Euro (Abgeordnete 53.777.600 Euro; Beamte 3.705.029.600 Euro; Beihilfe 531.004.400 Euro; sonstige Personalausgaben 10.348.400 Euro; Tarifbeschäftigte 4.124.311.900 Euro; Versorgung 2.142.825.000 Euro)
+- be 2022 nachtrag: 11.024.499.400 Euro (Abgeordnete 60.966.300 Euro; Beamte 3.685.531.400 Euro; Beihilfe 571.979.300 Euro; sonstige Personalausgaben -45.178.200 Euro; Tarifbeschäftigte 4.529.229.600 Euro; Versorgung 2.221.971.000 Euro)
+- be 2022 soll: 11.011.999.400 Euro (Abgeordnete 60.966.300 Euro; Beamte 3.685.531.400 Euro; Beihilfe 571.979.300 Euro; sonstige Personalausgaben -57.678.200 Euro; Tarifbeschäftigte 4.529.229.600 Euro; Versorgung 2.221.971.000 Euro)
+- be 2023 nachtrag: 11.377.016.800 Euro (Abgeordnete 61.408.800 Euro; Beamte 3.792.446.200 Euro; Beihilfe 605.845.700 Euro; sonstige Personalausgaben 19.178.800 Euro; Tarifbeschäftigte 4.620.485.300 Euro; Versorgung 2.277.652.000 Euro)
+- be 2023 soll: 11.377.016.800 Euro (Abgeordnete 61.408.800 Euro; Beamte 3.792.446.200 Euro; Beihilfe 605.845.700 Euro; sonstige Personalausgaben 19.178.800 Euro; Tarifbeschäftigte 4.620.485.300 Euro; Versorgung 2.277.652.000 Euro)
+- be 2024 nachtrag: 12.299.142.100 Euro (Abgeordnete 64.494.600 Euro; Beamte 3.941.569.200 Euro; Beihilfe 640.675.800 Euro; sonstige Personalausgaben 257.727.400 Euro; Tarifbeschäftigte 4.980.339.100 Euro; Versorgung 2.414.336.000 Euro)
+- be 2024 soll: 12.299.142.100 Euro (Abgeordnete 64.494.600 Euro; Beamte 3.941.569.200 Euro; Beihilfe 640.675.800 Euro; sonstige Personalausgaben 257.727.400 Euro; Tarifbeschäftigte 4.980.339.100 Euro; Versorgung 2.414.336.000 Euro)
+- be 2025 nachtrag: 12.886.990.700 Euro (Abgeordnete 67.656.100 Euro; Beamte 4.166.352.500 Euro; Beihilfe 662.781.100 Euro; sonstige Personalausgaben 251.452.900 Euro; Tarifbeschäftigte 5.201.870.100 Euro; Versorgung 2.536.878.000 Euro)
+- be 2025 soll: 12.889.938.700 Euro (Abgeordnete 67.656.100 Euro; Beamte 4.166.352.500 Euro; Beihilfe 662.781.100 Euro; sonstige Personalausgaben 251.452.900 Euro; Tarifbeschäftigte 5.204.818.100 Euro; Versorgung 2.536.878.000 Euro)
+- be 2026 soll: 13.100.295.300 Euro (Abgeordnete 69.320.600 Euro; Beamte 4.228.138.400 Euro; Beihilfe 759.932.500 Euro; sonstige Personalausgaben 309.567.900 Euro; Tarifbeschäftigte 5.111.866.900 Euro; Versorgung 2.621.469.000 Euro)
+- be 2027 soll: 13.285.327.100 Euro (Abgeordnete 79.083.800 Euro; Beamte 4.419.942.500 Euro; Beihilfe 787.185.500 Euro; sonstige Personalausgaben 34.852.500 Euro; Tarifbeschäftigte 5.234.841.800 Euro; Versorgung 2.729.421.000 Euro)
+- bund 2020 soll: 35.412.506.000 Euro (Abgeordnete 478.572.000 Euro; Beamte 8.936.231.000 Euro; Beihilfe 1.969.582.000 Euro; Soldaten 8.132.683.000 Euro; sonstige Personalausgaben 1.268.875.000 Euro; Tarifbeschäftigte 6.787.973.000 Euro; Versorgung 7.838.590.000 Euro)
+- bund 2021 soll: 35.960.392.000 Euro (Abgeordnete 491.343.000 Euro; Beamte 9.082.032.000 Euro; Beihilfe 1.979.807.000 Euro; Soldaten 8.437.793.000 Euro; sonstige Personalausgaben 1.456.984.000 Euro; Tarifbeschäftigte 6.737.618.000 Euro; Versorgung 7.774.815.000 Euro)
+- bund 2022 ist: 50.372.000 Euro (Beihilfe 12.222.000 Euro; Versorgung 38.150.000 Euro)
+- bund 2022 soll: 37.398.701.000 Euro (Abgeordnete 514.448.000 Euro; Beamte 9.958.622.000 Euro; Beihilfe 2.144.864.000 Euro; Soldaten 8.644.016.000 Euro; sonstige Personalausgaben 981.995.000 Euro; Tarifbeschäftigte 7.063.529.000 Euro; Versorgung 8.091.227.000 Euro)
+- bund 2023 soll: 41.868.046.000 Euro (Abgeordnete 512.281.000 Euro; Beamte 10.387.316.000 Euro; Beihilfe 2.206.063.000 Euro; Soldaten 8.965.595.000 Euro; sonstige Personalausgaben 4.035.441.000 Euro; Tarifbeschäftigte 7.396.219.000 Euro; Versorgung 8.365.131.000 Euro)
+- bund 2024 soll: 45.158.436.000 Euro (Abgeordnete 551.215.000 Euro; Beamte 10.918.540.000 Euro; Beihilfe 2.397.394.000 Euro; Soldaten 9.777.112.000 Euro; sonstige Personalausgaben 4.921.263.000 Euro; Tarifbeschäftigte 7.730.829.000 Euro; Versorgung 8.862.083.000 Euro)
+- bund 2025 soll: 45.370.621.000 Euro (Abgeordnete 548.614.000 Euro; Beamte 11.554.986.000 Euro; Beihilfe 2.687.133.000 Euro; Soldaten 10.218.534.000 Euro; sonstige Personalausgaben 2.684.637.000 Euro; Tarifbeschäftigte 8.149.340.000 Euro; Versorgung 9.527.377.000 Euro)
+- bund 2026 soll: 48.215.351.000 Euro (Abgeordnete 526.798.000 Euro; Beamte 11.641.061.000 Euro; Beihilfe 2.728.791.000 Euro; Soldaten 11.096.873.000 Euro; sonstige Personalausgaben 4.301.210.000 Euro; Tarifbeschäftigte 8.271.059.000 Euro; Versorgung 9.649.559.000 Euro)
+- bw 2024 ist: 21.434.241.186 Euro (Abgeordnete 66.824.541 Euro; Beamte 10.447.471.213 Euro; Beihilfe 1.960.838.042 Euro; sonstige Personalausgaben 399.635.645 Euro; Tarifbeschäftigte 2.067.914.678 Euro; Versorgung 6.491.557.067 Euro)
+- bw 2024 soll: 22.608.380.300 Euro (Abgeordnete 66.800.300 Euro; Beamte 9.748.592.800 Euro; Beihilfe 1.831.638.800 Euro; sonstige Personalausgaben 2.811.644.700 Euro; Tarifbeschäftigte 1.853.908.300 Euro; Versorgung 6.295.795.400 Euro)
+- bw 2025 soll: 23.571.382.300 Euro (Abgeordnete 71.131.500 Euro; Beamte 10.243.229.600 Euro; Beihilfe 2.088.502.600 Euro; sonstige Personalausgaben 2.564.896.200 Euro; Tarifbeschäftigte 1.942.606.600 Euro; Versorgung 6.661.015.800 Euro)
+- bw 2026 soll: 24.523.026.500 Euro (Abgeordnete 76.718.800 Euro; Beamte 10.288.075.900 Euro; Beihilfe 2.198.771.500 Euro; sonstige Personalausgaben 3.381.486.300 Euro; Tarifbeschäftigte 1.935.188.300 Euro; Versorgung 6.642.785.700 Euro)
+- hb 2020 ist: 762.109.421 Euro (Abgeordnete 9.940.435 Euro; Beamte 311.009.904 Euro; Beihilfe 37.675.330 Euro; Soldaten 0 Euro; sonstige Personalausgaben 3.743.899 Euro; Tarifbeschäftigte 189.326.060 Euro; Versorgung 210.413.793 Euro)
+- hb 2020 soll: 755.444.980 Euro (Abgeordnete 10.686.590 Euro; Beamte 315.109.420 Euro; Beihilfe 36.580.360 Euro; Soldaten 18.500 Euro; sonstige Personalausgaben 17.497.270 Euro; Tarifbeschäftigte 165.814.520 Euro; Versorgung 209.738.320 Euro)
+- hb 2021 ist: 788.919.313 Euro (Abgeordnete 10.001.634 Euro; Beamte 318.126.725 Euro; Beihilfe 38.351.278 Euro; Soldaten 0 Euro; sonstige Personalausgaben 3.562.330 Euro; Tarifbeschäftigte 203.645.365 Euro; Versorgung 215.231.981 Euro)
+- hb 2021 soll: 775.079.060 Euro (Abgeordnete 10.689.730 Euro; Beamte 315.345.890 Euro; Beihilfe 37.705.260 Euro; Soldaten 18.690 Euro; sonstige Personalausgaben 26.197.950 Euro; Tarifbeschäftigte 170.381.630 Euro; Versorgung 214.739.910 Euro)
+- hb 2022 ist: 818.526.374 Euro (Abgeordnete 10.081.765 Euro; Beamte 330.792.532 Euro; Beihilfe 40.169.862 Euro; Soldaten 0 Euro; sonstige Personalausgaben 3.516.511 Euro; Tarifbeschäftigte 214.474.053 Euro; Versorgung 219.491.651 Euro)
+- hb 2022 soll: 828.576.650 Euro (Abgeordnete 11.094.150 Euro; Beamte 334.633.820 Euro; Beihilfe 39.491.560 Euro; Soldaten 0 Euro; sonstige Personalausgaben 40.752.270 Euro; Tarifbeschäftigte 184.273.800 Euro; Versorgung 218.331.050 Euro)
+- hb 2023 ist: 846.921.917 Euro (Abgeordnete 11.088.836 Euro; Beamte 336.641.057 Euro; Beihilfe 45.294.455 Euro; Soldaten 0 Euro; sonstige Personalausgaben 3.981.107 Euro; Tarifbeschäftigte 224.049.061 Euro; Versorgung 225.867.401 Euro)
+- hb 2023 soll: 865.684.780 Euro (Abgeordnete 12.093.790 Euro; Beamte 331.825.000 Euro; Beihilfe 40.695.000 Euro; Soldaten 0 Euro; sonstige Personalausgaben 81.166.540 Euro; Tarifbeschäftigte 180.465.650 Euro; Versorgung 219.438.800 Euro)
+- hb 2024 entwurf: 965.676.690 Euro (Abgeordnete 12.323.830 Euro; Beamte 353.438.740 Euro; Beihilfe 45.522.210 Euro; Soldaten 0 Euro; sonstige Personalausgaben 107.932.420 Euro; Tarifbeschäftigte 214.955.130 Euro; Versorgung 231.504.360 Euro)
+- hb 2024 ist: 929.321.065 Euro (Abgeordnete 11.865.895 Euro; Beamte 371.651.220 Euro; Beihilfe 47.675.528 Euro; Soldaten 0 Euro; sonstige Personalausgaben 4.292.093 Euro; Tarifbeschäftigte 246.495.807 Euro; Versorgung 247.340.522 Euro)
+- hb 2024 soll: 966.372.940 Euro (Abgeordnete 12.323.830 Euro; Beamte 354.663.420 Euro; Beihilfe 45.522.210 Euro; Soldaten 0 Euro; sonstige Personalausgaben 107.932.420 Euro; Tarifbeschäftigte 214.426.700 Euro; Versorgung 231.504.360 Euro)
+- hb 2025 entwurf: 1.010.564.920 Euro (Abgeordnete 12.547.120 Euro; Beamte 347.500.870 Euro; Beihilfe 46.838.370 Euro; Soldaten 0 Euro; sonstige Personalausgaben 158.794.160 Euro; Tarifbeschäftigte 212.496.790 Euro; Versorgung 232.387.610 Euro)
+- hb 2025 ist: 972.489.485 Euro (Abgeordnete 12.386.400 Euro; Beamte 390.320.762 Euro; Beihilfe 52.720.263 Euro; Soldaten 0 Euro; sonstige Personalausgaben 4.285.170 Euro; Tarifbeschäftigte 259.008.611 Euro; Versorgung 253.768.279 Euro)
+- hb 2025 soll: 962.029.020 Euro (Abgeordnete 12.547.120 Euro; Beamte 349.165.600 Euro; Beihilfe 46.838.370 Euro; Soldaten 0 Euro; sonstige Personalausgaben 108.794.160 Euro; Tarifbeschäftigte 212.296.160 Euro; Versorgung 232.387.610 Euro)
+- hb 2026 soll: 1.025.897.740 Euro (Abgeordnete 13.304.240 Euro; Beamte 409.205.370 Euro; Beihilfe 51.040.750 Euro; Soldaten 0 Euro; sonstige Personalausgaben 41.428.520 Euro; Tarifbeschäftigte 258.628.000 Euro; Versorgung 252.290.860 Euro)
+- hb 2027 soll: 1.058.540.970 Euro (Abgeordnete 14.429.610 Euro; Beamte 403.211.240 Euro; Beihilfe 52.723.370 Euro; Soldaten 0 Euro; sonstige Personalausgaben 81.402.770 Euro; Tarifbeschäftigte 254.558.740 Euro; Versorgung 252.215.240 Euro)
+- hbstadt 2020 ist: 825.279.159 Euro (Abgeordnete 459.474 Euro; Beamte 323.586.611 Euro; Beihilfe 40.901.020 Euro; Soldaten 0 Euro; sonstige Personalausgaben 1.106.210 Euro; Tarifbeschäftigte 193.851.506 Euro; Versorgung 265.374.338 Euro)
+- hbstadt 2020 soll: 851.544.300 Euro (Abgeordnete 471.690 Euro; Beamte 345.520.860 Euro; Beihilfe 38.347.650 Euro; Soldaten 0 Euro; sonstige Personalausgaben 12.447.550 Euro; Tarifbeschäftigte 184.701.170 Euro; Versorgung 270.055.380 Euro)
+- hbstadt 2021 ist: 857.396.765 Euro (Abgeordnete 464.121 Euro; Beamte 340.062.001 Euro; Beihilfe 42.006.487 Euro; sonstige Personalausgaben 1.231.849 Euro; Tarifbeschäftigte 206.187.716 Euro; Versorgung 267.444.591 Euro)
+- hbstadt 2021 soll: 869.017.600 Euro (Abgeordnete 476.410 Euro; Beamte 355.966.550 Euro; Beihilfe 39.520.360 Euro; sonstige Personalausgaben 10.521.970 Euro; Tarifbeschäftigte 191.813.330 Euro; Versorgung 270.718.980 Euro)
+- hbstadt 2022 ist: 888.224.875 Euro (Abgeordnete 453.507 Euro; Beamte 359.498.274 Euro; Beihilfe 44.730.154 Euro; sonstige Personalausgaben 1.002.504 Euro; Tarifbeschäftigte 215.839.037 Euro; Versorgung 266.701.399 Euro)
+- hbstadt 2022 soll: 899.363.710 Euro (Abgeordnete 472.990 Euro; Beamte 364.104.910 Euro; Beihilfe 41.674.770 Euro; sonstige Personalausgaben 13.983.430 Euro; Tarifbeschäftigte 210.195.560 Euro; Versorgung 268.932.050 Euro)
+- hbstadt 2023 ist: 925.917.691 Euro (Abgeordnete 404.650 Euro; Beamte 378.162.128 Euro; Beihilfe 52.018.866 Euro; sonstige Personalausgaben 964.756 Euro; Tarifbeschäftigte 227.250.193 Euro; Versorgung 267.117.098 Euro)
+- hbstadt 2023 soll: 912.245.840 Euro (Abgeordnete 473.640 Euro; Beamte 369.541.410 Euro; Beihilfe 42.896.890 Euro; sonstige Personalausgaben 23.320.440 Euro; Tarifbeschäftigte 210.697.720 Euro; Versorgung 265.315.740 Euro)
+- hbstadt 2024 entwurf: 1.007.855.780 Euro (Abgeordnete 538.290 Euro; Beamte 394.558.630 Euro; Beihilfe 49.418.230 Euro; sonstige Personalausgaben 56.461.380 Euro; Tarifbeschäftigte 234.906.260 Euro; Versorgung 271.972.990 Euro)
+- hbstadt 2024 ist: 1.022.213.883 Euro (Abgeordnete 520.453 Euro; Beamte 423.507.206 Euro; Beihilfe 55.115.787 Euro; sonstige Personalausgaben 1.342.273 Euro; Tarifbeschäftigte 258.806.582 Euro; Versorgung 282.921.582 Euro)
+- hbstadt 2024 soll: 1.016.655.780 Euro (Abgeordnete 538.290 Euro; Beamte 395.458.630 Euro; Beihilfe 49.443.230 Euro; sonstige Personalausgaben 56.461.380 Euro; Tarifbeschäftigte 242.781.260 Euro; Versorgung 271.972.990 Euro)
+- hbstadt 2025 entwurf: 1.061.743.750 Euro (Abgeordnete 538.950 Euro; Beamte 401.589.720 Euro; Beihilfe 50.853.170 Euro; sonstige Personalausgaben 99.395.220 Euro; Tarifbeschäftigte 236.005.260 Euro; Versorgung 273.361.430 Euro)
+- hbstadt 2025 ist: 1.073.629.891 Euro (Abgeordnete 487.887 Euro; Beamte 442.412.751 Euro; Beihilfe 60.714.171 Euro; sonstige Personalausgaben 1.091.793 Euro; Tarifbeschäftigte 283.051.308 Euro; Versorgung 285.871.981 Euro)
+- hbstadt 2025 soll: 1.068.283.740 Euro (Abgeordnete 538.950 Euro; Beamte 413.369.640 Euro; Beihilfe 50.853.170 Euro; sonstige Personalausgaben 83.612.620 Euro; Tarifbeschäftigte 246.547.930 Euro; Versorgung 273.361.430 Euro)
+- hbstadt 2026 soll: 1.116.561.320 Euro (Abgeordnete 594.160 Euro; Beamte 450.853.910 Euro; Beihilfe 59.062.380 Euro; sonstige Personalausgaben 37.523.500 Euro; Tarifbeschäftigte 279.766.650 Euro; Versorgung 288.760.720 Euro)
+- hbstadt 2027 soll: 1.153.642.130 Euro (Abgeordnete 594.160 Euro; Beamte 453.656.110 Euro; Beihilfe 60.448.560 Euro; sonstige Personalausgaben 69.558.910 Euro; Tarifbeschäftigte 280.779.280 Euro; Versorgung 288.605.110 Euro)
+- he 2020 nachtrag: 10.876.833.000 Euro (Abgeordnete 38.567.400 Euro; Beamte 5.090.457.400 Euro; Beihilfe 790.124.000 Euro; sonstige Personalausgaben 247.558.300 Euro; Tarifbeschäftigte 1.583.625.900 Euro; Versorgung 3.126.500.000 Euro)
+- he 2020 soll: 10.034.419.300 Euro (Abgeordnete 38.567.400 Euro; Beamte 5.090.457.400 Euro; Beihilfe 790.124.000 Euro; sonstige Personalausgaben 249.644.600 Euro; Tarifbeschäftigte 1.583.625.900 Euro; Versorgung 2.282.000.000 Euro)
+- he 2021 soll: 10.297.275.900 Euro (Abgeordnete 37.158.800 Euro; Beamte 5.187.962.200 Euro; Beihilfe 831.814.500 Euro; sonstige Personalausgaben 132.176.000 Euro; Tarifbeschäftigte 1.733.164.400 Euro; Versorgung 2.375.000.000 Euro)
+- he 2022 soll: 10.789.761.000 Euro (Abgeordnete 36.993.200 Euro; Beamte 5.458.257.400 Euro; Beihilfe 884.405.800 Euro; sonstige Personalausgaben 139.000.200 Euro; Tarifbeschäftigte 1.907.067.900 Euro; Versorgung 2.364.036.500 Euro)
+- he 2023 soll: 12.265.102.000 Euro (Abgeordnete 38.835.200 Euro; Beamte 5.748.230.900 Euro; Beihilfe 834.482.200 Euro; sonstige Personalausgaben 372.354.700 Euro; Tarifbeschäftigte 1.875.799.000 Euro; Versorgung 3.395.400.000 Euro)
+- he 2024 nachtrag: 13.398.636.400 Euro (Abgeordnete 45.836.700 Euro; Beamte 5.995.029.400 Euro; Beihilfe 1.063.239.200 Euro; sonstige Personalausgaben 636.696.000 Euro; Tarifbeschäftigte 1.984.295.100 Euro; Versorgung 3.673.540.000 Euro)
+- he 2024 soll: 13.242.037.300 Euro (Abgeordnete 42.188.900 Euro; Beamte 5.942.577.400 Euro; Beihilfe 874.239.200 Euro; sonstige Personalausgaben 904.070.300 Euro; Tarifbeschäftigte 1.918.961.500 Euro; Versorgung 3.560.000.000 Euro)
+- he 2025 soll: 13.740.371.300 Euro (Abgeordnete 51.660.900 Euro; Beamte 6.815.048.000 Euro; Beihilfe 954.460.700 Euro; sonstige Personalausgaben -80.071.600 Euro; Tarifbeschäftigte 2.099.273.300 Euro; Versorgung 3.900.000.000 Euro)
+- he 2026 soll: 15.060.451.900 Euro (Abgeordnete 54.777.300 Euro; Beamte 7.185.200.800 Euro; Beihilfe 1.065.610.700 Euro; sonstige Personalausgaben 383.472.500 Euro; Tarifbeschäftigte 2.191.390.600 Euro; Versorgung 4.180.000.000 Euro)
+- mv 2020 ist: 2.231.929.200 Euro (Abgeordnete 15.825.400 Euro; Beamte 781.001.500 Euro; Beihilfe 68.356.300 Euro; sonstige Personalausgaben 30.997.500 Euro; Tarifbeschäftigte 1.139.380.000 Euro; Versorgung 196.368.500 Euro)
+- mv 2020 soll: 2.325.219.800 Euro (Abgeordnete 16.468.100 Euro; Beamte 786.571.800 Euro; Beihilfe 77.817.100 Euro; sonstige Personalausgaben -16.034.300 Euro; Tarifbeschäftigte 1.258.860.100 Euro; Versorgung 201.537.000 Euro)
+- mv 2021 soll: 2.418.306.100 Euro (Abgeordnete 17.826.500 Euro; Beamte 808.366.000 Euro; Beihilfe 87.305.700 Euro; sonstige Personalausgaben -10.381.300 Euro; Tarifbeschäftigte 1.291.713.400 Euro; Versorgung 223.475.800 Euro)
+- mv 2022 ist: 2.366.515.200 Euro (Abgeordnete 19.686.000 Euro; Beamte 861.915.200 Euro; Beihilfe 78.304.900 Euro; sonstige Personalausgaben 33.318.900 Euro; Tarifbeschäftigte 1.140.634.400 Euro; Versorgung 232.655.800 Euro)
+- mv 2022 soll: 2.505.406.000 Euro (Abgeordnete 20.975.800 Euro; Beamte 855.968.100 Euro; Beihilfe 89.268.500 Euro; sonstige Personalausgaben 59.831.400 Euro; Tarifbeschäftigte 1.243.063.900 Euro; Versorgung 236.298.300 Euro)
+- mv 2023 soll: 2.637.493.700 Euro (Abgeordnete 20.868.000 Euro; Beamte 873.296.100 Euro; Beihilfe 101.757.300 Euro; sonstige Personalausgaben 107.774.600 Euro; Tarifbeschäftigte 1.265.833.000 Euro; Versorgung 267.964.700 Euro)
+- mv 2024 entwurf: 2.592.411.100 Euro (Abgeordnete 21.344.300 Euro; Beamte 887.460.200 Euro; Beihilfe 107.864.700 Euro; sonstige Personalausgaben 194.889.900 Euro; Tarifbeschäftigte 1.085.530.400 Euro; Versorgung 295.321.600 Euro)
+- mv 2024 ist: 2.319.232.800 Euro (Abgeordnete 20.640.700 Euro; Beamte 1.002.286.100 Euro; Beihilfe 96.423.300 Euro; sonstige Personalausgaben 15.163.500 Euro; Tarifbeschäftigte 1.175.448.400 Euro; Versorgung 9.270.800 Euro)
+- mv 2024 soll: 2.715.363.600 Euro (Abgeordnete 21.426.600 Euro; Beamte 917.297.100 Euro; Beihilfe 107.866.200 Euro; sonstige Personalausgaben 191.731.000 Euro; Tarifbeschäftigte 1.181.721.100 Euro; Versorgung 295.321.600 Euro)
+- mv 2025 entwurf: 2.771.435.800 Euro (Abgeordnete 21.547.500 Euro; Beamte 907.825.500 Euro; Beihilfe 120.270.200 Euro; sonstige Personalausgaben 272.772.700 Euro; Tarifbeschäftigte 1.119.206.800 Euro; Versorgung 329.813.100 Euro)
+- mv 2025 soll: 2.898.170.200 Euro (Abgeordnete 21.629.900 Euro; Beamte 938.200.500 Euro; Beihilfe 120.271.700 Euro; sonstige Personalausgaben 269.969.800 Euro; Tarifbeschäftigte 1.218.285.200 Euro; Versorgung 329.813.100 Euro)
+- mv 2026 entwurf: 2.943.302.100 Euro (Abgeordnete 23.359.100 Euro; Beamte 1.054.197.900 Euro; Beihilfe 120.385.400 Euro; sonstige Personalausgaben 188.639.300 Euro; Tarifbeschäftigte 1.235.450.900 Euro; Versorgung 321.269.500 Euro)
+- mv 2026 soll: 2.935.498.600 Euro (Abgeordnete 23.359.100 Euro; Beamte 1.054.505.900 Euro; Beihilfe 120.385.400 Euro; sonstige Personalausgaben 180.333.700 Euro; Tarifbeschäftigte 1.235.645.000 Euro; Versorgung 321.269.500 Euro)
+- mv 2027 entwurf: 3.079.421.400 Euro (Abgeordnete 24.130.600 Euro; Beamte 1.084.587.900 Euro; Beihilfe 134.537.700 Euro; sonstige Personalausgaben 213.715.500 Euro; Tarifbeschäftigte 1.271.448.400 Euro; Versorgung 351.001.300 Euro)
+- mv 2027 soll: 3.072.275.900 Euro (Abgeordnete 24.130.600 Euro; Beamte 1.084.613.100 Euro; Beihilfe 134.537.700 Euro; sonstige Personalausgaben 206.365.800 Euro; Tarifbeschäftigte 1.271.627.400 Euro; Versorgung 351.001.300 Euro)
+- ni 2020 ist: 13.378.955.999 Euro (Abgeordnete 36.588.548 Euro; Beamte 6.507.211.820 Euro; Beihilfe 960.973.346 Euro; sonstige Personalausgaben 60.696.316 Euro; Tarifbeschäftigte 1.879.755.158 Euro; Versorgung 3.933.730.811 Euro)
+- ni 2020 soll: 13.700.582.000 Euro (Abgeordnete 40.327.000 Euro; Beamte 8.304.020.000 Euro; Beihilfe 967.976.000 Euro; sonstige Personalausgaben 236.580.000 Euro; Tarifbeschäftigte 284.198.000 Euro; Versorgung 3.867.481.000 Euro)
+- ni 2021 ist: 13.709.474.915 Euro (Abgeordnete 37.224.493 Euro; Beamte 6.656.177.778 Euro; Beihilfe 996.834.026 Euro; sonstige Personalausgaben 57.774.589 Euro; Tarifbeschäftigte 1.903.646.608 Euro; Versorgung 4.057.817.421 Euro)
+- ni 2021 soll: 13.995.590.000 Euro (Abgeordnete 41.431.000 Euro; Beamte 8.508.299.000 Euro; Beihilfe 1.039.095.000 Euro; sonstige Personalausgaben 103.018.000 Euro; Tarifbeschäftigte 254.297.000 Euro; Versorgung 4.049.450.000 Euro)
+- ni 2022 ist: 14.375.514.008 Euro (Abgeordnete 39.015.364 Euro; Beamte 6.889.254.564 Euro; Beihilfe 1.030.413.222 Euro; sonstige Personalausgaben 53.870.252 Euro; Tarifbeschäftigte 2.198.325.363 Euro; Versorgung 4.164.635.243 Euro)
+- ni 2022 soll: 14.486.504.000 Euro (Abgeordnete 45.322.000 Euro; Beamte 8.635.644.000 Euro; Beihilfe 1.099.006.000 Euro; sonstige Personalausgaben 247.874.000 Euro; Tarifbeschäftigte 269.136.000 Euro; Versorgung 4.189.522.000 Euro)
+- ni 2023 ist: 14.585.802.352 Euro (Abgeordnete 44.146.623 Euro; Beamte 6.977.418.815 Euro; Beihilfe 1.159.281.703 Euro; sonstige Personalausgaben 57.700.265 Euro; Tarifbeschäftigte 2.061.475.078 Euro; Versorgung 4.285.779.868 Euro)
+- ni 2023 nachtrag: 4.437.799.000 Euro (Abgeordnete 18.048.000 Euro; Beamte 3.518.667.000 Euro; Beihilfe 245.545.000 Euro; sonstige Personalausgaben 655.037.000 Euro; Tarifbeschäftigte 502.000 Euro)
+- ni 2023 soll: 14.923.177.000 Euro (Abgeordnete 50.916.000 Euro; Beamte 8.821.609.000 Euro; Beihilfe 1.154.688.000 Euro; sonstige Personalausgaben 353.459.000 Euro; Tarifbeschäftigte 238.527.000 Euro; Versorgung 4.303.978.000 Euro)
+- ni 2024 ist: 16.133.265.966 Euro (Abgeordnete 45.442.507 Euro; Beamte 7.593.083.570 Euro; Beihilfe 1.276.780.569 Euro; sonstige Personalausgaben 57.762.546 Euro; Tarifbeschäftigte 2.135.898.876 Euro; Versorgung 5.024.297.898 Euro)
+- ni 2024 soll: 16.155.390.000 Euro (Abgeordnete 49.444.000 Euro; Beamte 9.047.062.000 Euro; Beihilfe 1.150.652.000 Euro; sonstige Personalausgaben 1.190.710.000 Euro; Tarifbeschäftigte 318.027.000 Euro; Versorgung 4.399.495.000 Euro)
+- ni 2025 ist: 16.367.414.000 Euro (Abgeordnete 48.017.000 Euro; Beamte 7.895.875.000 Euro; Beihilfe 1.418.760.000 Euro; sonstige Personalausgaben 59.759.000 Euro; Tarifbeschäftigte 2.227.770.000 Euro; Versorgung 4.717.233.000 Euro)
+- ni 2025 soll: 16.639.236.000 Euro (Abgeordnete 51.829.000 Euro; Beamte 9.942.736.000 Euro; Beihilfe 1.385.501.000 Euro; sonstige Personalausgaben 260.486.000 Euro; Tarifbeschäftigte 288.804.000 Euro; Versorgung 4.709.880.000 Euro)
+- ni 2026 soll: 17.570.995.000 Euro (Abgeordnete 52.487.000 Euro; Beamte 10.320.174.000 Euro; Beihilfe 1.530.276.000 Euro; sonstige Personalausgaben 483.621.000 Euro; Tarifbeschäftigte 337.776.000 Euro; Versorgung 4.846.661.000 Euro)
+- ni 2027 entwurf: 18.023.862.000 Euro (Abgeordnete 59.921.000 Euro; Beamte 10.387.485.000 Euro; Beihilfe 1.630.904.000 Euro; sonstige Personalausgaben 575.792.000 Euro; Tarifbeschäftigte 431.925.000 Euro; Versorgung 4.937.835.000 Euro)
+- ni 2028 entwurf: 18.945.650.000 Euro (Abgeordnete 69.060.000 Euro; Beamte 10.548.309.000 Euro; Beihilfe 1.743.522.000 Euro; sonstige Personalausgaben 1.147.182.000 Euro; Tarifbeschäftigte 425.918.000 Euro; Versorgung 5.011.659.000 Euro)
+- nw 2020 ist: 28.310.937.070 Euro (Abgeordnete 69.309.792 Euro; Beamte 12.983.757.217 Euro; Beihilfe 2.516.501.178 Euro; sonstige Personalausgaben 152.079.964 Euro; Tarifbeschäftigte 4.150.817.043 Euro; Versorgung 8.438.471.876 Euro)
+- nw 2020 nachtrag: 28.775.359.300 Euro (Abgeordnete 76.196.300 Euro; Beamte 14.103.043.100 Euro; Beihilfe 2.544.156.800 Euro; sonstige Personalausgaben 137.760.700 Euro; Tarifbeschäftigte 3.384.191.900 Euro; Versorgung 8.530.010.500 Euro)
+- nw 2020 soll: 28.775.359.300 Euro (Abgeordnete 76.196.300 Euro; Beamte 14.103.043.100 Euro; Beihilfe 2.544.156.800 Euro; sonstige Personalausgaben 137.760.700 Euro; Tarifbeschäftigte 3.384.191.900 Euro; Versorgung 8.530.010.500 Euro)
+- nw 2021 ist: 28.998.239.273 Euro (Abgeordnete 71.773.472 Euro; Beamte 13.359.924.036 Euro; Beihilfe 2.507.010.509 Euro; sonstige Personalausgaben 150.604.936 Euro; Tarifbeschäftigte 4.262.716.775 Euro; Versorgung 8.646.209.545 Euro)
+- nw 2021 nachtrag: 29.940.353.200 Euro (Abgeordnete 78.757.900 Euro; Beamte 14.162.684.500 Euro; Beihilfe 2.741.951.000 Euro; sonstige Personalausgaben 620.438.400 Euro; Tarifbeschäftigte 3.600.829.900 Euro; Versorgung 8.735.691.500 Euro)
+- nw 2021 soll: 29.940.353.200 Euro (Abgeordnete 78.757.900 Euro; Beamte 14.162.684.500 Euro; Beihilfe 2.741.951.000 Euro; sonstige Personalausgaben 620.438.400 Euro; Tarifbeschäftigte 3.600.829.900 Euro; Versorgung 8.735.691.500 Euro)
+- nw 2022 ist: 30.386.504.282 Euro (Abgeordnete 75.555.510 Euro; Beamte 14.232.542.585 Euro; Beihilfe 2.725.537.275 Euro; sonstige Personalausgaben 152.130.206 Euro; Tarifbeschäftigte 4.435.875.282 Euro; Versorgung 8.764.863.424 Euro)
+- nw 2022 nachtrag: 30.745.066.700 Euro (Abgeordnete 93.325.500 Euro; Beamte 14.300.089.900 Euro; Beihilfe 2.862.580.400 Euro; sonstige Personalausgaben 800.274.600 Euro; Tarifbeschäftigte 3.842.187.900 Euro; Versorgung 8.846.608.400 Euro)
+- nw 2022 soll: 30.988.472.200 Euro (Abgeordnete 93.325.500 Euro; Beamte 14.265.020.300 Euro; Beihilfe 2.862.582.000 Euro; sonstige Personalausgaben 1.080.274.600 Euro; Tarifbeschäftigte 3.840.661.400 Euro; Versorgung 8.846.608.400 Euro)
+- nw 2023 ist: 31.534.537.767 Euro (Abgeordnete 74.304.949 Euro; Beamte 14.558.363.329 Euro; Beihilfe 3.105.557.331 Euro; sonstige Personalausgaben 152.652.207 Euro; Tarifbeschäftigte 4.625.254.811 Euro; Versorgung 9.018.405.140 Euro)
+- nw 2023 soll: 32.067.813.500 Euro (Abgeordnete 82.179.000 Euro; Beamte 14.623.724.600 Euro; Beihilfe 2.829.892.600 Euro; sonstige Personalausgaben 1.468.009.100 Euro; Tarifbeschäftigte 3.956.210.700 Euro; Versorgung 9.107.797.500 Euro)
+- nw 2024 ist: 33.617.909.948 Euro (Abgeordnete 78.801.730 Euro; Beamte 15.673.492.370 Euro; Beihilfe 3.267.703.707 Euro; sonstige Personalausgaben 170.885.192 Euro; Tarifbeschäftigte 4.879.183.836 Euro; Versorgung 9.547.843.113 Euro)
+- nw 2024 nachtrag: 34.732.542.900 Euro (Abgeordnete 82.700.300 Euro; Beamte 14.950.963.700 Euro; Beihilfe 3.128.771.800 Euro; sonstige Personalausgaben 3.440.170.800 Euro; Tarifbeschäftigte 4.005.667.800 Euro; Versorgung 9.124.268.500 Euro)
+- nw 2024 soll: 34.478.914.300 Euro (Abgeordnete 82.700.300 Euro; Beamte 14.950.490.800 Euro; Beihilfe 3.128.771.800 Euro; sonstige Personalausgaben 3.203.170.800 Euro; Tarifbeschäftigte 3.989.512.100 Euro; Versorgung 9.124.268.500 Euro)
+- nw 2025 soll: 36.950.189.300 Euro (Abgeordnete 87.162.600 Euro; Beamte 16.009.363.600 Euro; Beihilfe 3.763.168.500 Euro; sonstige Personalausgaben 2.948.155.200 Euro; Tarifbeschäftigte 4.166.699.900 Euro; Versorgung 9.975.639.500 Euro)
+- nw 2026 soll: 38.277.960.000 Euro (Abgeordnete 88.909.100 Euro; Beamte 17.325.033.400 Euro; Beihilfe 3.952.530.400 Euro; sonstige Personalausgaben 2.254.511.200 Euro; Tarifbeschäftigte 4.609.931.400 Euro; Versorgung 10.047.044.500 Euro)
+- nw 2027 entwurf: 39.887.483.300 Euro (Abgeordnete 98.810.200 Euro; Beamte 17.334.790.900 Euro; Beihilfe 4.442.702.400 Euro; sonstige Personalausgaben 3.090.449.900 Euro; Tarifbeschäftigte 4.835.847.400 Euro; Versorgung 10.084.882.500 Euro)
+- rp 2020 nachtrag: 15.425.500 Euro (sonstige Personalausgaben 159.500 Euro; Tarifbeschäftigte 15.266.000 Euro)
+- rp 2020 soll: 7.171.316.100 Euro (Abgeordnete 19.881.500 Euro; Beamte 3.074.601.700 Euro; Beihilfe 605.490.800 Euro; sonstige Personalausgaben 718.244.800 Euro; Tarifbeschäftigte 922.020.900 Euro; Versorgung 1.831.076.400 Euro)
+- rp 2021 soll: 7.696.995.000 Euro (Abgeordnete 22.629.900 Euro; Beamte 3.495.622.700 Euro; Beihilfe 676.552.400 Euro; sonstige Personalausgaben 357.321.200 Euro; Tarifbeschäftigte 1.027.633.300 Euro; Versorgung 2.117.235.500 Euro)
+- rp 2022 soll: 7.922.879.100 Euro (Abgeordnete 20.639.300 Euro; Beamte 3.506.256.100 Euro; Beihilfe 690.863.500 Euro; sonstige Personalausgaben 484.394.500 Euro; Tarifbeschäftigte 1.060.302.500 Euro; Versorgung 2.160.423.200 Euro)
+- rp 2023 soll: 8.238.521.800 Euro (Abgeordnete 22.808.200 Euro; Beamte 3.605.718.600 Euro; Beihilfe 679.510.300 Euro; sonstige Personalausgaben 646.471.600 Euro; Tarifbeschäftigte 1.050.716.100 Euro; Versorgung 2.233.297.000 Euro)
+- rp 2024 soll: 8.517.853.700 Euro (Abgeordnete 23.949.200 Euro; Beamte 3.648.726.700 Euro; Beihilfe 708.191.700 Euro; sonstige Personalausgaben 788.962.800 Euro; Tarifbeschäftigte 1.061.959.100 Euro; Versorgung 2.286.064.200 Euro)
+- rp 2025 soll: 9.033.412.500 Euro (Abgeordnete 26.285.000 Euro; Beamte 4.031.674.200 Euro; Beihilfe 809.263.300 Euro; sonstige Personalausgaben 428.343.200 Euro; Tarifbeschäftigte 1.218.146.000 Euro; Versorgung 2.519.700.800 Euro)
+- rp 2026 soll: 9.504.590.900 Euro (Abgeordnete 28.807.200 Euro; Beamte 4.084.279.900 Euro; Beihilfe 850.422.400 Euro; sonstige Personalausgaben 708.887.000 Euro; Tarifbeschäftigte 1.242.144.200 Euro; Versorgung 2.590.050.200 Euro)
+- sh 2020 soll: 4.622.047.600 Euro (Abgeordnete 20.897.300 Euro; Beamte 1.835.248.100 Euro; Beihilfe 354.063.100 Euro; sonstige Personalausgaben 611.805.100 Euro; Tarifbeschäftigte 444.871.200 Euro; Versorgung 1.355.162.800 Euro)
+- sh 2021 ist: 4.646.787.100 Euro (Abgeordnete 18.842.800 Euro; Beamte 2.214.751.400 Euro; Beihilfe 356.812.900 Euro; sonstige Personalausgaben 10.458.300 Euro; Tarifbeschäftigte 634.932.700 Euro; Versorgung 1.410.989.000 Euro)
+- sh 2021 soll: 4.825.771.400 Euro (Abgeordnete 21.304.800 Euro; Beamte 1.923.569.000 Euro; Beihilfe 372.915.600 Euro; sonstige Personalausgaben 633.850.600 Euro; Tarifbeschäftigte 471.217.600 Euro; Versorgung 1.402.913.800 Euro)
+- sh 2022 ist: 4.841.932.400 Euro (Abgeordnete 19.554.200 Euro; Beamte 2.322.964.000 Euro; Beihilfe 379.466.900 Euro; sonstige Personalausgaben 9.760.700 Euro; Tarifbeschäftigte 674.126.200 Euro; Versorgung 1.436.060.400 Euro)
+- sh 2022 soll: 4.997.294.600 Euro (Abgeordnete 24.393.700 Euro; Beamte 2.028.147.800 Euro; Beihilfe 386.940.200 Euro; sonstige Personalausgaben 579.016.700 Euro; Tarifbeschäftigte 518.480.300 Euro; Versorgung 1.460.315.900 Euro)
+- sh 2023 ist: 5.012.688.800 Euro (Abgeordnete 19.519.600 Euro; Beamte 2.358.241.700 Euro; Beihilfe 423.111.100 Euro; sonstige Personalausgaben 11.074.000 Euro; Tarifbeschäftigte 705.069.900 Euro; Versorgung 1.495.672.500 Euro)
+- sh 2023 soll: 5.237.486.800 Euro (Abgeordnete 23.327.800 Euro; Beamte 2.359.427.600 Euro; Beihilfe 398.383.700 Euro; sonstige Personalausgaben 325.358.300 Euro; Tarifbeschäftigte 633.771.100 Euro; Versorgung 1.497.218.300 Euro)
+- sh 2024 ist: 5.398.239.400 Euro (Abgeordnete 19.108.100 Euro; Beamte 2.586.722.600 Euro; Beihilfe 457.715.900 Euro; sonstige Personalausgaben 11.182.900 Euro; Tarifbeschäftigte 729.635.400 Euro; Versorgung 1.593.874.500 Euro)
+- sh 2024 soll: 5.637.534.900 Euro (Abgeordnete 21.521.000 Euro; Beamte 2.488.592.400 Euro; Beihilfe 474.073.400 Euro; sonstige Personalausgaben 437.456.600 Euro; Tarifbeschäftigte 667.312.900 Euro; Versorgung 1.548.578.600 Euro)
+- sh 2025 ist: 5.595.725.400 Euro (Abgeordnete 19.584.900 Euro; Beamte 2.670.511.500 Euro; Beihilfe 473.300.600 Euro; sonstige Personalausgaben 11.641.800 Euro; Tarifbeschäftigte 775.487.500 Euro; Versorgung 1.645.199.100 Euro)
+- sh 2025 soll: 5.767.661.500 Euro (Abgeordnete 21.903.700 Euro; Beamte 2.499.573.600 Euro; Beihilfe 507.775.900 Euro; sonstige Personalausgaben 548.784.200 Euro; Tarifbeschäftigte 659.185.500 Euro; Versorgung 1.530.438.600 Euro)
+- sh 2026 soll: 6.299.875.000 Euro (Abgeordnete 23.276.400 Euro; Beamte 2.746.477.400 Euro; Beihilfe 519.934.900 Euro; sonstige Personalausgaben 564.551.100 Euro; Tarifbeschäftigte 739.641.300 Euro; Versorgung 1.705.993.900 Euro)
+- sh 2027 entwurf: 6.343.907.700 Euro (Abgeordnete 26.382.800 Euro; Beamte 2.756.342.300 Euro; Beihilfe 534.823.500 Euro; sonstige Personalausgaben 613.042.700 Euro; Tarifbeschäftigte 720.352.200 Euro; Versorgung 1.692.964.200 Euro)
+- sl 2020 ist: 1.690.188.953 Euro (Abgeordnete 8.971.724 Euro; Beamte 740.355.959 Euro; Beihilfe 144.708.081 Euro; sonstige Personalausgaben 8.802.065 Euro; Tarifbeschäftigte 215.896.768 Euro; Versorgung 571.454.356 Euro)
+- sl 2020 soll: 1.565.034.900 Euro (Abgeordnete 9.485.400 Euro; Beamte 724.611.200 Euro; Beihilfe 44.055.900 Euro; sonstige Personalausgaben 9.582.200 Euro; Tarifbeschäftigte 211.727.500 Euro; Versorgung 565.572.700 Euro)
+- sl 2021 ist: 1.896.709.728 Euro (Abgeordnete 9.207.450 Euro; Beamte 844.549.351 Euro; Beihilfe 149.218.321 Euro; sonstige Personalausgaben 9.372.695 Euro; Tarifbeschäftigte 269.796.011 Euro; Versorgung 614.565.900 Euro)
+- sl 2021 soll: 1.684.242.400 Euro (Abgeordnete 9.743.100 Euro; Beamte 793.080.500 Euro; Beihilfe 45.047.900 Euro; sonstige Personalausgaben 9.187.300 Euro; Tarifbeschäftigte 235.567.000 Euro; Versorgung 591.616.600 Euro)
+- sl 2022 ist: 1.938.659.667 Euro (Abgeordnete 10.928.345 Euro; Beamte 878.188.224 Euro; Beihilfe 156.305.123 Euro; sonstige Personalausgaben 8.686.423 Euro; Tarifbeschäftigte 289.648.531 Euro; Versorgung 594.903.021 Euro)
+- sl 2022 soll: 1.725.625.000 Euro (Abgeordnete 10.139.400 Euro; Beamte 811.298.400 Euro; Beihilfe 46.047.900 Euro; sonstige Personalausgaben 9.237.800 Euro; Tarifbeschäftigte 239.363.600 Euro; Versorgung 609.537.900 Euro)
+- sl 2023 ist: 1.846.334.006 Euro (Abgeordnete 10.013.171 Euro; Beamte 819.461.677 Euro; Beihilfe 174.917.729 Euro; sonstige Personalausgaben 5.759.109 Euro; Tarifbeschäftigte 230.269.724 Euro; Versorgung 605.912.596 Euro)
+- sl 2023 soll: 1.740.874.100 Euro (Abgeordnete 10.385.800 Euro; Beamte 819.780.100 Euro; Beihilfe 49.781.200 Euro; sonstige Personalausgaben 6.267.100 Euro; Tarifbeschäftigte 249.429.700 Euro; Versorgung 605.230.200 Euro)
+- sl 2024 ist: 810.851.000 Euro (Abgeordnete 9.830.000 Euro; Beamte 325.796.000 Euro; Beihilfe 48.733.000 Euro; sonstige Personalausgaben 4.203.000 Euro; Tarifbeschäftigte 137.526.000 Euro; Versorgung 284.763.000 Euro)
+- sl 2024 soll: 1.897.073.700 Euro (Abgeordnete 10.759.800 Euro; Beamte 910.063.800 Euro; Beihilfe 50.981.200 Euro; sonstige Personalausgaben 5.498.900 Euro; Tarifbeschäftigte 269.928.600 Euro; Versorgung 649.841.400 Euro)
+- sl 2025 soll: 1.983.484.300 Euro (Abgeordnete 11.011.400 Euro; Beamte 954.231.900 Euro; Beihilfe 53.181.200 Euro; sonstige Personalausgaben 5.304.500 Euro; Tarifbeschäftigte 282.903.900 Euro; Versorgung 676.851.400 Euro)
+- sl 2026 soll: 899.373.800 Euro (Abgeordnete 11.175.100 Euro; Beamte 374.160.700 Euro; Beihilfe 55.381.200 Euro; sonstige Personalausgaben 4.076.100 Euro; Tarifbeschäftigte 157.242.300 Euro; Versorgung 297.338.400 Euro)
+- sl 2027 soll: 933.813.700 Euro (Abgeordnete 12.562.100 Euro; Beamte 390.533.700 Euro; Beihilfe 57.581.200 Euro; sonstige Personalausgaben 4.096.900 Euro; Tarifbeschäftigte 161.011.400 Euro; Versorgung 308.028.400 Euro)
+- sn 2020 ist: 4.950.533.700 Euro (Abgeordnete 34.630.500 Euro; Beamte 1.799.050.000 Euro; Beihilfe 140.488.900 Euro; sonstige Personalausgaben 28.143.600 Euro; Tarifbeschäftigte 2.617.274.900 Euro; Versorgung 330.945.800 Euro)
+- sn 2020 nachtrag: 4.974.154.200 Euro (Abgeordnete 36.244.200 Euro; Beamte 2.212.247.000 Euro; Beihilfe 151.231.600 Euro; sonstige Personalausgaben -216.509.000 Euro; Tarifbeschäftigte 2.461.209.800 Euro; Versorgung 329.730.600 Euro)
+- sn 2020 soll: 5.239.154.200 Euro (Abgeordnete 36.244.200 Euro; Beamte 2.212.247.000 Euro; Beihilfe 151.231.600 Euro; sonstige Personalausgaben 48.491.000 Euro; Tarifbeschäftigte 2.461.209.800 Euro; Versorgung 329.730.600 Euro)
+- sn 2021 ist: 5.053.793.800 Euro (Abgeordnete 35.005.500 Euro; Beamte 1.908.619.200 Euro; Beihilfe 156.279.000 Euro; sonstige Personalausgaben 30.154.600 Euro; Tarifbeschäftigte 2.558.491.300 Euro; Versorgung 365.244.200 Euro)
+- sn 2021 soll: 5.173.025.400 Euro (Abgeordnete 38.513.300 Euro; Beamte 2.428.374.200 Euro; Beihilfe 164.131.100 Euro; sonstige Personalausgaben -223.403.200 Euro; Tarifbeschäftigte 2.391.630.000 Euro; Versorgung 373.780.000 Euro)
+- sn 2022 ist: 5.218.733.900 Euro (Abgeordnete 38.329.500 Euro; Beamte 2.029.999.800 Euro; Beihilfe 163.723.000 Euro; sonstige Personalausgaben 30.330.800 Euro; Tarifbeschäftigte 2.558.184.300 Euro; Versorgung 398.166.500 Euro)
+- sn 2022 soll: 5.489.161.400 Euro (Abgeordnete 41.336.300 Euro; Beamte 2.594.268.200 Euro; Beihilfe 174.193.100 Euro; sonstige Personalausgaben -198.030.900 Euro; Tarifbeschäftigte 2.469.214.700 Euro; Versorgung 408.180.000 Euro)
+- sn 2023 ist: 5.410.246.700 Euro (Abgeordnete 40.166.800 Euro; Beamte 2.176.452.100 Euro; Beihilfe 173.965.000 Euro; sonstige Personalausgaben 32.859.700 Euro; Tarifbeschäftigte 2.540.238.000 Euro; Versorgung 446.565.100 Euro)
+- sn 2023 soll: 5.571.310.900 Euro (Abgeordnete 41.866.100 Euro; Beamte 2.624.950.000 Euro; Beihilfe 250.798.100 Euro; sonstige Personalausgaben -157.810.000 Euro; Tarifbeschäftigte 2.375.776.700 Euro; Versorgung 435.730.000 Euro)
+- sn 2024 ist: 5.978.400.700 Euro (Abgeordnete 44.083.000 Euro; Beamte 2.500.342.900 Euro; Beihilfe 226.221.900 Euro; sonstige Personalausgaben 39.562.700 Euro; Tarifbeschäftigte 2.625.912.000 Euro; Versorgung 542.278.200 Euro)
+- sn 2024 soll: 5.793.714.100 Euro (Abgeordnete 48.690.300 Euro; Beamte 2.825.500.600 Euro; Beihilfe 236.810.600 Euro; sonstige Personalausgaben -156.716.600 Euro; Tarifbeschäftigte 2.360.449.200 Euro; Versorgung 478.980.000 Euro)
+- sn 2025 soll: 6.369.108.100 Euro (Abgeordnete 49.261.200 Euro; Beamte 3.341.228.700 Euro; Beihilfe 265.036.500 Euro; sonstige Personalausgaben -254.663.700 Euro; Tarifbeschäftigte 2.357.315.400 Euro; Versorgung 610.930.000 Euro)
+- sn 2026 soll: 6.659.928.600 Euro (Abgeordnete 49.189.300 Euro; Beamte 3.569.596.300 Euro; Beihilfe 289.166.000 Euro; sonstige Personalausgaben -265.463.100 Euro; Tarifbeschäftigte 2.339.360.100 Euro; Versorgung 678.080.000 Euro)
+- sn 2027 entwurf: 6.774.954.000 Euro (Abgeordnete 50.263.600 Euro; Beamte 3.599.382.100 Euro; Beihilfe 311.204.300 Euro; sonstige Personalausgaben -303.857.900 Euro; Tarifbeschäftigte 2.401.041.900 Euro; Versorgung 716.920.000 Euro)
+- sn 2028 entwurf: 7.053.584.800 Euro (Abgeordnete 52.275.500 Euro; Beamte 3.771.163.000 Euro; Beihilfe 344.698.500 Euro; sonstige Personalausgaben -340.675.200 Euro; Tarifbeschäftigte 2.426.853.000 Euro; Versorgung 799.270.000 Euro)
+- st 2020 ist: 2.744.600.835 Euro (Abgeordnete 20.587.766 Euro; Beamte 1.037.420.851 Euro; Beihilfe 111.694.516 Euro; sonstige Personalausgaben 15.988.240 Euro; Tarifbeschäftigte 1.267.168.561 Euro; Versorgung 291.740.901 Euro)
+- st 2020 nachtrag: 0 Euro (sonstige Personalausgaben 0 Euro)
+- st 2020 soll: 2.878.475.400 Euro (Abgeordnete 22.129.900 Euro; Beamte 1.093.678.200 Euro; Beihilfe 111.698.300 Euro; sonstige Personalausgaben 31.277.300 Euro; Tarifbeschäftigte 1.319.517.900 Euro; Versorgung 300.173.800 Euro)
+- st 2021 ist: 2.914.458.942 Euro (Abgeordnete 24.268.683 Euro; Beamte 1.169.177.528 Euro; Beihilfe 113.211.594 Euro; sonstige Personalausgaben 49.869.143 Euro; Tarifbeschäftigte 1.233.749.081 Euro; Versorgung 324.182.913 Euro)
+- st 2021 nachtrag: 34.406.500 Euro (sonstige Personalausgaben 34.406.500 Euro)
+- st 2021 soll: 2.981.555.900 Euro (Abgeordnete 24.656.900 Euro; Beamte 1.125.272.800 Euro; Beihilfe 119.517.600 Euro; sonstige Personalausgaben 44.148.100 Euro; Tarifbeschäftigte 1.344.016.500 Euro; Versorgung 323.944.000 Euro)
+- st 2022 ist: 2.897.786.485 Euro (Abgeordnete 25.404.768 Euro; Beamte 1.126.127.605 Euro; Beihilfe 126.407.385 Euro; sonstige Personalausgaben 56.935.098 Euro; Tarifbeschäftigte 1.220.986.707 Euro; Versorgung 341.924.922 Euro)
+- st 2022 soll: 3.007.663.300 Euro (Abgeordnete 28.023.700 Euro; Beamte 1.080.120.000 Euro; Beihilfe 143.100.800 Euro; sonstige Personalausgaben 143.134.900 Euro; Tarifbeschäftigte 1.268.425.400 Euro; Versorgung 344.858.500 Euro)
+- st 2023 ist: 3.050.017.543 Euro (Abgeordnete 26.624.184 Euro; Beamte 1.209.777.241 Euro; Beihilfe 138.418.369 Euro; sonstige Personalausgaben 29.925.931 Euro; Tarifbeschäftigte 1.263.073.161 Euro; Versorgung 382.198.657 Euro)
+- st 2023 soll: 3.050.862.400 Euro (Abgeordnete 26.972.900 Euro; Beamte 1.181.539.900 Euro; Beihilfe 147.933.800 Euro; sonstige Personalausgaben 108.463.000 Euro; Tarifbeschäftigte 1.220.109.300 Euro; Versorgung 365.843.500 Euro)
+- st 2024 ist: 3.073.409.880 Euro (Abgeordnete 27.554.033 Euro; Beamte 1.231.684.350 Euro; Beihilfe 149.509.539 Euro; sonstige Personalausgaben 24.416.952 Euro; Tarifbeschäftigte 1.241.901.488 Euro; Versorgung 398.343.518 Euro)
+- st 2024 soll: 3.337.112.200 Euro (Abgeordnete 28.491.300 Euro; Beamte 1.215.350.600 Euro; Beihilfe 171.619.900 Euro; sonstige Personalausgaben 333.256.500 Euro; Tarifbeschäftigte 1.200.685.200 Euro; Versorgung 387.708.700 Euro)
+- st 2025 soll: 3.353.164.300 Euro (Abgeordnete 30.826.000 Euro; Beamte 1.367.011.600 Euro; Beihilfe 173.617.400 Euro; sonstige Personalausgaben 70.133.500 Euro; Tarifbeschäftigte 1.255.256.000 Euro; Versorgung 456.319.800 Euro)
+- st 2026 soll: 3.418.012.300 Euro (Abgeordnete 34.547.800 Euro; Beamte 1.379.900.100 Euro; Beihilfe 186.505.200 Euro; sonstige Personalausgaben 108.653.700 Euro; Tarifbeschäftigte 1.219.583.600 Euro; Versorgung 488.821.900 Euro)
+
+## Besetzte Stellen
+
+Personen am 30. Juni aus der Personalstandstatistik, auf 5 gerundet. Das sind besetzte Stellen, keine genehmigten Planstellen. Ab 2022 nennt die Quelle die Anzahl in 1.000 Personen; gespeichert ist das Tausendfache. Berufs- und Zeitsoldaten stehen bei den Beamten und Richtern. 2020 und 2021 sind nach Einzelplänen des Bundes gespeichert, danach nur die Summe des Beschäftigungsbereichs. Die Zeilen der Art besetzt dürfen addiert werden. Genehmigt und besetzt liegen nicht nebeneinander vor.
+
+- bb 2023 Arbeitnehmer: 30.100 Personen
+- bb 2023 Beamte und Richter: 33.900 Personen
+- bb 2024 Arbeitnehmer: 31.300 Personen
+- bb 2024 Beamte und Richter: 33.900 Personen
+- be 2023 Arbeitnehmer: 161.200 Personen
+- be 2023 Beamte und Richter: 64.500 Personen
+- be 2024 Arbeitnehmer: 163.400 Personen
+- be 2024 Beamte und Richter: 67.500 Personen
+- bund 2020 Arbeitnehmer: 128.350 Personen
+- bund 2020 Beamte und Richter: 328.560 Personen
+- bund 2021 Arbeitnehmer: 134.330 Personen
+- bund 2021 Beamte und Richter: 335.960 Personen
+- bund 2022 Arbeitnehmer: 156.700 Personen
+- bund 2022 Beamte und Richter: 369.100 Personen
+- bund 2023 Arbeitnehmer: 154.200 Personen
+- bund 2023 Beamte und Richter: 370.500 Personen
+- bund 2024 Arbeitnehmer: 155.200 Personen
+- bund 2024 Beamte und Richter: 371.800 Personen
+- bw 2023 Arbeitnehmer: 152.800 Personen
+- bw 2023 Beamte und Richter: 192.700 Personen
+- bw 2024 Arbeitnehmer: 156.200 Personen
+- bw 2024 Beamte und Richter: 194.500 Personen
+- by 2023 Arbeitnehmer: 168.900 Personen
+- by 2023 Beamte und Richter: 227.100 Personen
+- by 2024 Arbeitnehmer: 170.300 Personen
+- by 2024 Beamte und Richter: 229.700 Personen
+- hb 2023 Arbeitnehmer: 22.300 Personen
+- hb 2023 Beamte und Richter: 16.700 Personen
+- hb 2024 Arbeitnehmer: 22.900 Personen
+- hb 2024 Beamte und Richter: 17.000 Personen
+- he 2023 Arbeitnehmer: 78.800 Personen
+- he 2023 Beamte und Richter: 107.200 Personen
+- he 2024 Arbeitnehmer: 81.800 Personen
+- he 2024 Beamte und Richter: 109.400 Personen
+- hh 2023 Arbeitnehmer: 61.700 Personen
+- hh 2023 Beamte und Richter: 45.600 Personen
+- hh 2024 Arbeitnehmer: 64.200 Personen
+- hh 2024 Beamte und Richter: 46.100 Personen
+- kommunal 2022 Arbeitnehmer: 1.513.200 Personen
+- kommunal 2022 Beamte und Richter: 188.400 Personen
+- kommunal 2023 Arbeitnehmer: 1.549.900 Personen
+- kommunal 2023 Beamte und Richter: 188.800 Personen
+- kommunal 2024 Arbeitnehmer: 1.609.800 Personen
+- kommunal 2024 Beamte und Richter: 189.700 Personen
+- laender 2022 Arbeitnehmer: 1.267.400 Personen
+- laender 2022 Beamte und Richter: 1.336.200 Personen
+- mv 2023 Arbeitnehmer: 31.100 Personen
+- mv 2023 Beamte und Richter: 18.400 Personen
+- mv 2024 Arbeitnehmer: 31.200 Personen
+- mv 2024 Beamte und Richter: 18.800 Personen
+- ni 2023 Arbeitnehmer: 92.400 Personen
+- ni 2023 Beamte und Richter: 135.300 Personen
+- ni 2024 Arbeitnehmer: 91.900 Personen
+- ni 2024 Beamte und Richter: 136.500 Personen
+- nw 2023 Arbeitnehmer: 218.800 Personen
+- nw 2023 Beamte und Richter: 276.700 Personen
+- nw 2024 Arbeitnehmer: 224.500 Personen
+- nw 2024 Beamte und Richter: 282.300 Personen
+- rp 2023 Arbeitnehmer: 52.200 Personen
+- rp 2023 Beamte und Richter: 70.100 Personen
+- rp 2024 Arbeitnehmer: 52.300 Personen
+- rp 2024 Beamte und Richter: 70.700 Personen
+- sh 2023 Arbeitnehmer: 43.000 Personen
+- sh 2023 Beamte und Richter: 45.700 Personen
+- sh 2024 Arbeitnehmer: 43.800 Personen
+- sh 2024 Beamte und Richter: 46.300 Personen
+- sl 2023 Arbeitnehmer: 14.800 Personen
+- sl 2023 Beamte und Richter: 16.400 Personen
+- sl 2024 Arbeitnehmer: 15.300 Personen
+- sl 2024 Beamte und Richter: 16.600 Personen
+- sn 2023 Arbeitnehmer: 81.000 Personen
+- sn 2023 Beamte und Richter: 42.300 Personen
+- sn 2024 Arbeitnehmer: 82.100 Personen
+- sn 2024 Beamte und Richter: 44.100 Personen
+- st 2023 Arbeitnehmer: 37.100 Personen
+- st 2023 Beamte und Richter: 25.700 Personen
+- st 2024 Arbeitnehmer: 36.900 Personen
+- st 2024 Beamte und Richter: 26.000 Personen
+- th 2023 Arbeitnehmer: 33.900 Personen
+- th 2023 Beamte und Richter: 30.600 Personen
+- th 2024 Arbeitnehmer: 34.400 Personen
+- th 2024 Beamte und Richter: 30.800 Personen
+
 ## Nicht enthalten
 
-- Gemeinden und Kreise, soweit sie nicht Teil des Landeshaushalts sind.
+- Gemeinden und Kreise, soweit sie nicht Teil des Landeshaushalts sind. Die Personalstandstatistik nennt nur die Summe des kommunalen Personals, keinen Haushaltsplan.
 - Eigene Haushalte einzelner Dienststellen, die nur als Kapitel der obersten Behörde erscheinen.
 - Interne Wirtschaftspläne einzelner Krankenkassen ohne zentrale amtliche Datei.
 - Prüfungsmitteilungen des Bundesrechnungshofs. Sie sind urheberrechtlich geschützt und werden nicht gespeichert.
+- ERP-Sondervermögen und Bundeseisenbahnvermögen. Ihre Wirtschaftspläne liegen als PDF vor und nicht als Titelzeilen in den CSV-Dateien des Bundeshaushalts.
+- Ist-Beträge der Sondervermögen in der Haushaltsrechnung 2025. Die Datei antwortet mit HTTP 503. In den Soll-Dateien sind die Fondskapitel enthalten.
+- Kreditermächtigungen, tatsächlich aufgenommene Kredite und noch nicht verwendete Mittel der Sondervermögen. Die gespeicherten Beträge sind Ansätze und Ist-Ausgaben der Titel.
+- Genehmigte Planstellen und der Unterschied zwischen genehmigten und besetzten Stellen.
+- Empfänger von Fördermitteln, Zuwendungen und Aufträgen. Eine Verknüpfung wird nur gespeichert, wenn Empfänger und Haushaltstitel in derselben amtlichen Zeile stehen. Der Förderkatalog des Bundes und die Vergabebekanntmachungen enthalten diese Stelle nicht.
